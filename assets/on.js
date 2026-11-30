@@ -57,7 +57,7 @@
     var li = el("li", "piece" + (it.image ? "" : " text") + (it.gone ? " gone" : ""));
     li.dataset.uid = it.uid;
     var a = el("a");
-    a.href = it.link;
+    if (!it.gone) a.href = it.link;   // removed from its site: content stays, the link goes
     if (it.image && it.source) {
       // Pictures open in On's viewer; Cmd/Ctrl-click still opens the original site.
       a.setAttribute("aria-haspopup", "dialog");
@@ -99,7 +99,7 @@
       a.appendChild(sum);
     }
     a.appendChild(el("span", "piece-more", !it.source ? "Open the link"
-      : it.gone ? "No longer on " + s.name
+      : it.gone ? (it.image ? "View larger" : "")
       : it.image ? "View larger"
       : "Read on " + s.name + " →"));
     if (it.source && !it.gone) a.appendChild(printLink(it.link));
@@ -168,16 +168,20 @@
       };
     });
     // From No. 1 on; No. 0 (the beta) keeps the pieces chosen by hand.
-    // A piece removed from its site is removed from On too (Yoso, 30 November 2026).
-    listed = listed.filter(function (it) { return it.inline || !it.gone; });
+    // A piece removed from its site keeps its place and content in the issue, but loses
+    // its link to that site (Yoso, 30 November 2026). Links nobody can find are dropped.
+    listed = listed.filter(function (it) { return it.inline || it.source || !it.gone; });
     if ((key && key !== "pieces") || !issue.opens || issue.number < 1) return listed;
     var have = {};
     listed.forEach(function (it) { if (it.link) have[it.link] = true; });
     var from = new Date((issue.since || issue.opens) + "T00:00:00+09:00");
     var to = issue.closes ? new Date(issue.closes + "T23:59:59+09:00") : null;
-    var moon = live.filter(function (it) {
+    // Removed pieces count too: they keep their place, without the link.
+    var moon = ITEMS.filter(function (it) {
       var t = new Date(it.date);
-      return !isNaN(t) && t >= from && (!to || t <= to) && !have[it.link];
+      if (isNaN(t) || t < from || (to && t > to) || have[it.link]) return false;
+      have[it.link] = true;
+      return true;
     });
     // Newest first (Yoso's choice, 30 November 2026); undated pieces lead.
     return listed.concat(moon).map(function (it, i) { return [it, i]; }).sort(function (a, b) {
@@ -313,7 +317,7 @@
       }
       var s = source[it.source];
       if (!s) return;          // a link On could not find stays out of the letter
-      md.push("## [" + it.title + "](" + it.link + ")", "");
+      md.push(it.gone ? "## " + it.title : "## [" + it.title + "](" + it.link + ")", "");
       if (it.image) md.push("![" + (it.alt || it.title) + "](" + it.image + ")", "");
       if (it.summary && it.summary !== it.title) md.push(it.summary.split("\n").join("  \n"), "");
       if (s) md.push("*From " + s.name + (it.note ? ", " + it.note : "") + "*", "");
