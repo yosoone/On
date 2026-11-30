@@ -86,8 +86,8 @@
       f.appendChild(img);
       a.appendChild(f);
     }
-    // River's texts show only the verse; their title is kept for screen readers.
-    var river = it.source === "river";
+    // River's texts and Seen's pictures show only their words; the title is kept for screen readers.
+    var river = it.source === "river" || it.source === "pics";
     a.appendChild(el("h3", river ? "visually-hidden" : null, it.title));
     if (it.summary && (river || it.summary !== it.title)) {
       var sum = el("p", "piece-summary", it.summary);

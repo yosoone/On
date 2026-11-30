@@ -1,7 +1,19 @@
 /* Made by build.py: do not edit by hand. */
-window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}];
-window.ON_UPDATED = "2026-11-09T16:07:07+09:00";
+window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/stream.html"}];
+window.ON_UPDATED = "2026-11-30T13:00:51+09:00";
 window.ON_ITEMS = [
+{
+"uid": "pics:2026-11-30-sacred-garden",
+"source": "pics",
+"title": "The sacred garden",
+"link": "https://on.yoso.one/pics/2026-11-30-sacred-garden.jpg",
+"summary": "The sacred garden. Available to those who have the patience and honesty. Blissful Sensation.\nYoso",
+"image": "https://on.yoso.one/pics/2026-11-30-sacred-garden-s.jpg",
+"full": "https://on.yoso.one/pics/2026-11-30-sacred-garden.jpg",
+"alt": "A moss garden seen past the trunks of a young maple: stepping stones lead to a round stone water basin and a stone lantern, with a bamboo fence, red autumn leaves and forested mountains under a blue sky.",
+"date": "2026-11-30T13:00:00+09:00",
+"gone": false
+},
 {
 "uid": "river:river-t294",
 "source": "river",

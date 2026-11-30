@@ -43,6 +43,10 @@ SOURCES = [
      "works_page": "https://shinsei.yoso.one/works.html"},
     {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/",
      "feed": "https://river.yoso.one/feed.xml"},
+    # Pictures posted straight to On: pics/posts.json plus the photos beside it
+    # (NAME-s.jpg for the stream, NAME.jpg for the viewer). Kept in this repository.
+    {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/stream.html",
+     "posts": "pics/posts.json"},
 ]
 # Hashtags for each site's pieces in On's feed (the Fediverse posts made from it).
 # They are written once, as a line of #tags at the bottom of each post. There are
@@ -52,6 +56,7 @@ TAGS = {
     "kuro":    ["Yoso", "Kuro", "Photography", "BlackAndWhite", "Japan"],
     "shinsei": ["Yoso", "Shinsei", "Painting", "AbstractArt"],
     "river":   ["Yoso", "River", "Poetry", "Mindfulness"],
+    "pics":    ["Yoso", "Photography", "Japan", "Miyazaki"],
 }
 FEED_ITEMS = 40          # pieces in On's own feed.xml
 FEED_PER_SOURCE = 12     # so one busy site cannot fill the feed
@@ -177,6 +182,22 @@ def read_works(src, data):
     return found
 
 
+def read_posts(src, data):
+    """On's own picture posts (pics/posts.json)."""
+    found = []
+    for p in json.loads(data):
+        found.append({
+            "id": p["id"], "title": p["title"],
+            "link": SITE + "pics/" + p["id"] + ".jpg",
+            "summary": p.get("text", ""),
+            "image": SITE + "pics/" + p["id"] + "-s.jpg",
+            "full": SITE + "pics/" + p["id"] + ".jpg",
+            "alt": p.get("alt") or p["title"],
+            "date": p["date"],
+        })
+    return found
+
+
 def dump(archive):
     return json.dumps(archive, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
 
@@ -189,9 +210,12 @@ def gather(local):
         try:
             if key in local:
                 data = Path(local[key]).read_bytes()
+            elif src.get("posts"):
+                data = (HERE / src["posts"]).read_bytes()
             else:
                 data = fetch(src.get("feed") or src["works"])
-            pieces = read_feed(src, data) if src.get("feed") else read_works(src, data)
+            pieces = (read_posts(src, data) if src.get("posts")
+                      else read_feed(src, data) if src.get("feed") else read_works(src, data))
         except Exception as e:  # noqa: BLE001 - one site failing must not stop the rest
             print(f"  {src['name']}: could not be read ({e}); keeping what was there")
             continue
