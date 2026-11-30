@@ -1,6 +1,6 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-11-30T13:41:47+09:00";
+window.ON_UPDATED = "2026-11-30T13:46:02+09:00";
 window.ON_ITEMS = [
 {
 "uid": "vault:https://one.yoso.one/unite-in-kokoro",
@@ -12,7 +12,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro - 心 - Generic Tone",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/the-gift-of-presence",
@@ -24,7 +25,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Gift of Presence",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/mushin",
@@ -36,7 +38,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mushin 無心",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/kokoro-word-and-range",
@@ -48,7 +51,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro 心 - The Word and Its Range",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/kokoro-japanese-buddhism",
@@ -60,7 +64,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro 心 - Japanese Buddhism - Heart-Mind in Doctrine and Practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/kokoro-in-practice",
@@ -72,7 +77,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro 心 - In Practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/kokoro-cultivation-merit-energy",
@@ -84,7 +90,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro 心 - Cultivation - Merit and Energy",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/kokoro",
@@ -96,7 +103,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro 心  -  Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/intention",
@@ -108,7 +116,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Intention",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/honour-each-cell-in-your-body",
@@ -120,7 +129,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Honour Each Cell in Your Body",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/consciousness",
@@ -132,7 +142,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Consciousness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/caught-in-plastic-paradise",
@@ -144,7 +155,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Caught in Plastic Paradise",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/bibliography",
@@ -156,7 +168,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Bibliography",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/asahi",
@@ -168,7 +181,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Asahi",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Upstream/Wind%E2%80%99s+Natural+Soul+-+Upstream",
@@ -180,7 +194,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wind’s Natural Soul - Upstream",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Upstream/Spring+Energy+-+Plum+Painting",
@@ -192,7 +207,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Spring Energy - Plum Painting",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Upstream/Like+a+petal+in+the+wind+-+Upstream",
@@ -204,7 +220,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Like a petal in the wind - Upstream",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Upstream/I+surrender+to+the+flow+-+Upstream",
@@ -216,7 +233,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I surrender to the flow - Upstream",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Upstream/Breathe+in+-+Upstream",
@@ -228,7 +246,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathe in - Upstream",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Upstream/A+Quiet+River",
@@ -240,7 +259,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A Quiet River",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Your+Mind+is+your+home",
@@ -252,7 +272,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Your Mind is your home",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/With+each+petal+in+the+wind",
@@ -264,7 +285,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "With each petal in the wind",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/With+each+blossom",
@@ -276,7 +298,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "With each blossom",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Wind%E2%80%99s+Natural+Soul",
@@ -288,7 +311,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wind’s Natural Soul",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Your+mind+is+your+home+(Japanese)",
@@ -300,7 +324,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Your mind is your home (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/With+each+blossom+(Japanese)",
@@ -312,7 +337,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "With each blossom (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Wind%E2%80%99s+Natural+Soul+(Japanese)",
@@ -324,7 +350,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wind’s Natural Soul (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/To+feel+with+opened+eyes+(Japanese)",
@@ -336,7 +363,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To feel with opened eyes (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/To+each+cell+(Japanese)",
@@ -348,7 +376,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To each cell (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/There+is+a+time+in+the+day+(Japanese)",
@@ -360,7 +389,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "There is a time in the day (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/The+spring+awakes+(Japanese)",
@@ -372,7 +402,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The spring awakes (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/The+light+reveals+the+shadows+of+the+ego+(Japanese)",
@@ -384,7 +415,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The light reveals the shadows of the ego (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Thank+you+for+always+being+by+my+side+(Japanese)",
@@ -396,7 +428,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Thank you for always being by my side (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Swallow+the+flesh+(Japanese)",
@@ -408,7 +441,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Swallow the flesh (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Submissiveness+(Japanese)",
@@ -420,7 +454,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Submissiveness (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Spring+Energy+(Japanese)",
@@ -432,7 +467,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Spring Energy (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Present%2C+mindful+now+(Japanese)",
@@ -444,7 +480,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Present, mindful now (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Open+my+chest+(Japanese)",
@@ -456,7 +493,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Open my chest (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Modern+times+(Japanese)",
@@ -468,7 +506,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Modern times (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Listen+(Japanese)",
@@ -480,7 +519,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Listen (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Life+itself+is+death+itself+(Japanese)",
@@ -492,7 +532,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Life itself is death itself (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Kind+loving+love+(Japanese)",
@@ -504,7 +545,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kind loving love (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/I+surrender+to+the+flow+(Japanese)",
@@ -516,7 +558,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I surrender to the flow (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/I+Dedicate+my+breath+(Japanese)",
@@ -528,7 +571,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I Dedicate my breath (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Heal+yourself+to+heal+others+(Japanese)",
@@ -540,7 +584,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Heal yourself to heal others (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/First+Love%2C+Then+Form+(Japanese)",
@@ -552,7 +597,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "First Love, Then Form (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Finally%2C+a+voice+(Japanese)",
@@ -564,7 +610,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Finally, a voice (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Eternal+wisdom+(Japanese)",
@@ -576,7 +623,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Eternal wisdom (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/End+of+Summer+Full+moon+(Japanese)",
@@ -588,7 +636,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "End of Summer Full moon (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Dragon+Chest+(Japanese)",
@@ -600,7 +649,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dragon Chest (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Do+not+love+Love+(Japanese)",
@@ -612,7 +662,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not love Love (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Do+not+judge+your+experiences+(Japanese)",
@@ -624,7 +675,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not judge your experiences (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Death+is+clemency+(Japanese)",
@@ -636,7 +688,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Death is clemency (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Breathe+in+(Japanese)",
@@ -648,7 +701,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathe in (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Beyond+Knowledge+(Japanese)",
@@ -660,7 +714,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Beyond Knowledge (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Being+One+(Japanese)",
@@ -672,7 +727,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Being One (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/Japanese/Before+reaching+the+shore+(Japanese)",
@@ -684,7 +740,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Before reaching the shore (Japanese)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Your+mind+is+your+home+(French)",
@@ -696,7 +753,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Your mind is your home (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/With+each+blossom+(French)",
@@ -708,7 +766,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "With each blossom (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Wind%E2%80%99s+Natural+Soul+(French)",
@@ -720,7 +779,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wind’s Natural Soul (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/To+each+cell+(French)",
@@ -732,7 +792,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To each cell (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/There+is+a+time+in+the+day+(French)",
@@ -744,7 +805,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "There is a time in the day (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/The+spring+awakes+(French)",
@@ -756,7 +818,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The spring awakes (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/The+light+reveals+the+shadows+of+the+ego+(French)",
@@ -768,7 +831,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The light reveals the shadows of the ego (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Thank+you+for+always+being+by+my+side+(French)",
@@ -780,7 +844,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Thank you for always being by my side (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Swallow+the+flesh+(French)",
@@ -792,7 +857,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Swallow the flesh (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Submissiveness+(French)",
@@ -804,7 +870,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Submissiveness (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Spring+Energy+(French)",
@@ -816,7 +883,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Spring Energy (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Present%2C+mindful+now+(French)",
@@ -828,7 +896,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Present, mindful now (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Open+my+chest+(French)",
@@ -840,7 +909,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Open my chest (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Modern+times+(French)",
@@ -852,7 +922,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Modern times (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Listen+(French)",
@@ -864,7 +935,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Listen (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Life+itself+is+death+itself+(French)",
@@ -876,7 +948,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Life itself is death itself (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Kind+loving+love+(French)",
@@ -888,7 +961,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kind loving love (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/I+surrender+to+the+flow+(French)",
@@ -900,7 +974,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I surrender to the flow (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/I+Dedicate+my+breath+(French)",
@@ -912,7 +987,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I Dedicate my breath (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Heal+yourself+to+heal+others+(French)",
@@ -924,7 +1000,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Heal yourself to heal others (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/First+Love%2C+Then+Form+(French)",
@@ -936,7 +1013,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "First Love, Then Form (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Finally%2C+a+voice+(French)",
@@ -948,7 +1026,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Finally, a voice (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Eternal+wisdom+(French)",
@@ -960,7 +1039,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Eternal wisdom (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/End+of+Summer+Full+moon+(French)",
@@ -972,7 +1052,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "End of Summer Full moon (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Dragon+Chest+(French)",
@@ -984,7 +1065,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dragon Chest (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Do+not+love+Love+(French)",
@@ -996,7 +1078,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not love Love (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Do+not+judge+your+experiences+(French)",
@@ -1008,7 +1091,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not judge your experiences (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Death+is+clemency+(French)",
@@ -1020,7 +1104,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Death is clemency (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Breathe+in+(French)",
@@ -1032,7 +1117,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathe in (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Beyond+Knowledge+(French)",
@@ -1044,7 +1130,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Beyond Knowledge (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Being+One+(French)",
@@ -1056,7 +1143,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Being One (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Translations/French/Before+reaching+the+shore+(French)",
@@ -1068,7 +1156,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Before reaching the shore (French)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/To+feel+with+open+eyes",
@@ -1080,7 +1169,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To feel with open eyes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/To+each+cell",
@@ -1092,7 +1182,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To each cell",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/There+is+no+greater+shock+in+life+than+birth",
@@ -1104,7 +1195,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "There is no greater shock in life than birth",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/There+is+a+time+in+the+day",
@@ -1116,7 +1208,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "There is a time in the day",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/The+spring+awakes",
@@ -1128,7 +1221,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The spring awakes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/The+light+reveals+the+shadows+of+the+ego",
@@ -1140,7 +1234,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The light reveals the shadows of the ego",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Submissiveness",
@@ -1152,7 +1247,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Submissiveness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Spring+Energy",
@@ -1164,7 +1260,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Spring Energy",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Present%2C+mindful+now",
@@ -1176,7 +1273,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Present, mindful now",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Like+a+petal+in+the+wind",
@@ -1188,7 +1286,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Like a petal in the wind",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Life+itself",
@@ -1200,7 +1299,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Life itself",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Leaving+It+As+It+Came",
@@ -1212,7 +1312,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Leaving It As It Came",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Kind+loving+love",
@@ -1224,7 +1325,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kind loving love",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/In+modern+times",
@@ -1236,7 +1338,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "In modern times",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/I+surrender+to+the+flow",
@@ -1248,7 +1351,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I surrender to the flow",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/I+Dedicate+my+breath",
@@ -1260,7 +1364,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I Dedicate my breath",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Heal+yourself+to+heal+others",
@@ -1272,7 +1377,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Heal yourself to heal others",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/First+Love%2C+Then+Form",
@@ -1284,7 +1390,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "First Love, Then Form",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Finally%2C+a+voice",
@@ -1296,7 +1403,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Finally, a voice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Eternal+wisdom",
@@ -1308,7 +1416,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Eternal wisdom",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/End+of+Summer+Full+moon",
@@ -1320,7 +1429,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "End of Summer Full moon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Do+not+love+Love",
@@ -1332,7 +1442,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not love Love",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Do+not+judge+your+experiences",
@@ -1344,7 +1455,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not judge your experiences",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Breathe+in",
@@ -1356,7 +1468,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathe in",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Being+is+beyond+knowledge",
@@ -1368,7 +1481,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Being is beyond knowledge",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Being+One",
@@ -1380,7 +1494,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Being One",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Before+reaching+the+shore",
@@ -1392,7 +1507,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Before reaching the shore",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/Awakening+Mind",
@@ -1404,7 +1520,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Awakening Mind",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/River+%E5%B7%9D/Published/A+quiet+river",
@@ -1416,7 +1533,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A quiet river",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/On/Love/Touching+You+With+My+Eyes",
@@ -1428,7 +1546,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Touching You With My Eyes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/On/Love/The+Heart+Sutra+as+a+Love+Letter",
@@ -1440,7 +1559,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Heart Sutra as a Love Letter",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/On/Love/Samsara",
@@ -1452,7 +1572,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Samsara",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/On/Love/00+Drafts/Touching+You+With+My+Eyes+1",
@@ -1464,7 +1585,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Touching You With My Eyes 1",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/On/Consciousness/Psychonaut",
@@ -1476,7 +1598,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Psychonaut",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/On/AI/On+the+Use+of+AI",
@@ -1488,7 +1611,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "On the Use of AI",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/On/AI/Jonathan+Pageau+(ARC+2026)",
@@ -1500,7 +1624,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Jonathan Pageau (ARC 2026)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/Haiku/251008+Small+Bird",
@@ -1512,7 +1637,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251008 Small Bird",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/Haiku/251007+Haiku+full+hunter+moon",
@@ -1524,7 +1650,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251007 Haiku full hunter moon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/Haiku/251006+Small+Blue+Butterflies",
@@ -1536,7 +1663,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251006 Small Blue Butterflies",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Writings/Haiku/251005+Hyperactive+Ants",
@@ -1548,7 +1676,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251005 Hyperactive Ants",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Welcome",
@@ -1560,7 +1689,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Welcome",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Ritual/marcel_mauss_techniques_of_the_body_comprehensive_notes",
@@ -1572,7 +1702,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "marcel_mauss_techniques_of_the_body_comprehensive_notes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Ritual/emile_durkheim_elementary_forms_comprehensive_notes",
@@ -1584,7 +1715,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "emile_durkheim_elementary_forms_comprehensive_notes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Ritual/catherine_bell_ritual_theory_comprehensive_notes-v3",
@@ -1596,7 +1728,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "catherine_bell_ritual_theory_comprehensive_notes-v3",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Ritual/Ritual+vs+Practice",
@@ -1608,7 +1741,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Ritual vs Practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Ritual/Durkheim+Mana+Review",
@@ -1620,7 +1754,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Durkheim Mana Review",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Origin+of+the+Japanese+Spirit",
@@ -1632,7 +1767,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Origin of the Japanese Spirit",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Unique+Notes/_Mind+Unique+Notes+Index",
@@ -1644,7 +1780,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Mind Unique Notes Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/The+Embodied+Mind",
@@ -1656,7 +1793,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Embodied Mind",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Subtle+Body+Across+Traditions",
@@ -1668,7 +1806,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Subtle Body Across Traditions",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Sources/01+Raw/The+Seeking+Mind+and+Its+Patterns",
@@ -1680,7 +1819,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Seeking Mind and Its Patterns",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Sources/01+Raw/How+Humans+Rewrite+Their+Own+Memories",
@@ -1692,7 +1832,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "How Humans Rewrite Their Own Memories",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Sources/01+Raw/Further+Reading%2C+Self",
@@ -1704,7 +1845,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Further Reading, Self",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Sources/00+Cleaned/Dzogchen+Pointing+Out+with+TULKU+URGYEN+as+told+by+Erik+Pema+Kunsang%2C+Transpript+Extract",
@@ -1716,7 +1858,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dzogchen Pointing Out with TULKU URGYEN as told by Erik Pema Kunsang, Transpript Extract",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Sources/00+Cleaned/Dhyana+-+Home+with+Dzongsar+Khyentse+Rinpoche+-+Transcript",
@@ -1728,7 +1871,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dhyana - Home with Dzongsar Khyentse Rinpoche - Transcript",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Mind/Chinese+Subtle+Body-1",
@@ -1740,7 +1884,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Chinese Subtle Body-1",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Ja+463+The+Birth+Story+about+(the+Wise+Mariner)+Supp%C4%81raka+(11s)",
@@ -1752,7 +1897,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Ja 463 The Birth Story about (the Wise Mariner) Suppāraka (11s)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/Zen+Schools+in+Japan",
@@ -1764,7 +1910,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Zen Schools in Japan",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/Zen",
@@ -1776,7 +1923,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Zen",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/Zazen+Near+Miyazaki",
@@ -1788,7 +1936,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Zazen Near Miyazaki",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/Soto+Zen/Genjokoan",
@@ -1800,7 +1949,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Genjokoan",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/Rinzai+Zen/Zazen+for+Beginners+Transcript",
@@ -1812,7 +1962,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Zazen for Beginners Transcript",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/From+Shaolin+to+Japan",
@@ -1824,7 +1975,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "From Shaolin to Japan",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Tibetan+Yoga/Tibetan+Yoga%2C+Ian+Baker",
@@ -1836,7 +1988,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Tibetan Yoga, Ian Baker",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/The+Path+of+the+Buddha",
@@ -1848,7 +2001,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Path of the Buddha",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Teachers/Guru+Rinpoche",
@@ -1860,7 +2014,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Guru Rinpoche",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Teachers/Dzongsar+Khyentse+Rinpoche",
@@ -1872,7 +2027,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dzongsar Khyentse Rinpoche",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Teachers/Dakinis+and+Dakinis+Power%2C+Tsultrim+Allione",
@@ -1884,7 +2040,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dakinis and Dakinis Power, Tsultrim Allione",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Sutras/naga_and_sutra_claude",
@@ -1896,7 +2053,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "naga_and_sutra_claude",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Sutras/Vimalakirti+Sutra",
@@ -1908,7 +2066,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Vimalakirti Sutra",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Sutras/Sutras",
@@ -1920,7 +2079,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sutras",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Sutras/Heart+Sutra/The+Heart+Sutra%2C+Also+known+as+the+PrajnaParamita",
@@ -1932,7 +2092,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Heart Sutra, Also known as the PrajnaParamita",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Sutras/Diamond+Sutra",
@@ -1944,7 +2105,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Diamond Sutra",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Practice/Consciousness+in+Buddhism%2C+Lemo",
@@ -1956,7 +2118,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Consciousness in Buddhism, Lemo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Practice/Claude+Dharma",
@@ -1968,7 +2131,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Claude Dharma",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Mantra/Om+Mani+Pad+Me+Hum/What+Om+Mani+Padme+Hum+Means%3F",
@@ -1980,7 +2144,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "What Om Mani Padme Hum Means?",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Mantra/Om+Mani+Pad+Me+Hum/The+Basket's+Display+The+Origins+of+Om+Mani+Padme+Hum",
@@ -1992,7 +2157,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Basket's Display The Origins of Om Mani Padme Hum",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Japan/Jodo+shinshu+sect+honganji+school",
@@ -2004,7 +2170,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Jodo shinshu sect honganji school",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/How+Buddhism+Is+Studied",
@@ -2016,7 +2183,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "How Buddhism Is Studied",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Vajrayana/Vajrayana+Subtle+Body",
@@ -2028,7 +2196,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Vajrayana Subtle Body",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Vajrayana/Tibetan+Demonology+and+Tantric+Technologies",
@@ -2040,7 +2209,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Tibetan Demonology and Tantric Technologies",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Vajrayana/The+Tibetan+Book+of+the+Dead",
@@ -2052,7 +2222,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Tibetan Book of the Dead",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Vajrayana/Dakini",
@@ -2064,7 +2235,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dakini",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Vajrayana/Bardo",
@@ -2076,7 +2248,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Bardo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Tantric",
@@ -2088,7 +2261,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Tantric",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Shingon/Shingon",
@@ -2100,7 +2274,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shingon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Shingon/Kukai%2C+the+Letter+A%2C+and+the+Dragon+Girl",
@@ -2112,7 +2287,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kukai, the Letter A, and the Dragon Girl",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Shingon+and+Vajrayana",
@@ -2124,7 +2300,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shingon and Vajrayana",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Mandala",
@@ -2136,7 +2313,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mandala",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Esoteric/Esoteric+Buddhism",
@@ -2148,7 +2326,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Esoteric Buddhism",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Emotion+and+Merit+Across+Buddhist+Traditions",
@@ -2160,7 +2339,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Emotion and Merit Across Buddhist Traditions",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Dharma",
@@ -2172,7 +2352,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dharma",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Demon's+Hands%2C+Buddha's+Heart",
@@ -2184,7 +2365,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Demon's Hands, Buddha's Heart",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/kundalini+and+Naga+-+Links",
@@ -2196,7 +2378,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "kundalini and Naga - Links",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Wheel+of+Life",
@@ -2208,7 +2391,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wheel of Life",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Trikaya",
@@ -2220,7 +2404,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Trikaya",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/The+Web+of+Dependent+Arising/The+Twelve+Links",
@@ -2232,7 +2417,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Twelve Links",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/The+Web+of+Dependent+Arising/Dependent+Origination+and+Vedic+Thought",
@@ -2244,7 +2430,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dependent Origination and Vedic Thought",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/The+Web+of+Dependent+Arising/Dependent+Origination+and+Emptiness",
@@ -2256,7 +2443,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dependent Origination and Emptiness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/The+Self-Wrought+Self",
@@ -2268,7 +2456,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Self-Wrought Self",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/The+Mind+as+Mirror",
@@ -2280,7 +2469,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Mind as Mirror",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/The+Merchant+and+the+Courtesan",
@@ -2292,7 +2482,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Merchant and the Courtesan",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Suffering",
@@ -2304,7 +2495,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Suffering",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Seed+Syllable+of+Compassion",
@@ -2316,7 +2508,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Seed Syllable of Compassion",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Samye+Debate+-+Method+and+Immediacy",
@@ -2328,7 +2521,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Samye Debate - Method and Immediacy",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Nagas+in+Buddhism",
@@ -2340,7 +2534,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Nagas in Buddhism",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Nagas",
@@ -2352,7 +2547,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Nagas",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Mindfulness",
@@ -2364,7 +2560,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mindfulness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Merit",
@@ -2376,7 +2573,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Merit",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Mental+and+Conceptual+Proliferation+-+prapa%C3%B1ca+-+papanca+-+Chaotic+Thoughts",
@@ -2388,7 +2586,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mental and Conceptual Proliferation - prapañca - papanca - Chaotic Thoughts",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Lungta",
@@ -2400,7 +2599,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Lungta",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Karma",
@@ -2412,7 +2612,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Karma",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Hungry+Ghosts",
@@ -2424,7 +2625,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Hungry Ghosts",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Dopamine+and+Dukkha%2C+the+Player's+Mind+in+Battlefield",
@@ -2436,7 +2638,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dopamine and Dukkha, the Player's Mind in Battlefield",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Compassion+Altruism+and+Empathy",
@@ -2448,7 +2651,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Compassion Altruism and Empathy",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Compassion",
@@ -2460,7 +2664,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Compassion",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/Bodhicitta",
@@ -2472,7 +2677,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Bodhicitta",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/03+The+Six+Perfections",
@@ -2484,7 +2690,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03 The Six Perfections",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Studies/Buddhism/Buddhism",
@@ -2496,7 +2703,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Buddhism",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/_to_delete/Shinsei+x+Kokoro+-+Exhibition+Concept+(Claude+proposal%2C+Soseki)",
@@ -2508,7 +2716,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shinsei x Kokoro - Exhibition Concept (Claude proposal, Soseki)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Unique+Notes/_Shinsei+Unique+Notes+Index",
@@ -2520,7 +2729,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Shinsei Unique Notes Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Shinsho+-+Mind-Nature",
@@ -2532,7 +2742,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shinsho - Mind-Nature",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Shinsei+by+Yoso",
@@ -2544,7 +2755,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shinsei by Yoso",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Shinsei",
@@ -2556,7 +2768,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shinsei",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/_Visual+Language+Chart",
@@ -2568,7 +2781,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Visual Language Chart",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/9+Placement+and+Direction",
@@ -2580,7 +2794,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "9 Placement and Direction",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/8+Yohaku+and+Ma",
@@ -2592,7 +2807,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "8 Yohaku and Ma",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/7+Gold+and+Indigo",
@@ -2604,7 +2820,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "7 Gold and Indigo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/6+Sized+Paper+and+Silk",
@@ -2616,7 +2833,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "6 Sized Paper and Silk",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/5+Spray%2C+Mist%2C+Rain",
@@ -2628,7 +2846,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "5 Spray, Mist, Rain",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/4+Absorbent+Washi",
@@ -2640,7 +2859,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "4 Absorbent Washi",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/3+Water",
@@ -2652,7 +2872,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "3 Water",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/2+Ink+Tone",
@@ -2664,7 +2885,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "2 Ink Tone",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/10+Seal+or+No+Seal",
@@ -2676,7 +2898,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "10 Seal or No Seal",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Visual+Language+Chart/1+Brushstroke+-+Trace",
@@ -2688,7 +2911,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "1 Brushstroke - Trace",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/On+the+use+of+gold/_On+the+use+of+gold",
@@ -2700,7 +2924,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_On the use of gold",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/On+the+use+of+gold/Gold+on+Indigo",
@@ -2712,7 +2937,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Gold on Indigo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/On+the+use+of+gold/Gold+in+Spiritual+Arts+and+Scriptures",
@@ -2724,7 +2950,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Gold in Spiritual Arts and Scriptures",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/On+the+use+of+gold/Gold+in+Art",
@@ -2736,7 +2963,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Gold in Art",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/On+the+use+of+gold/Gold+and+Indigo+in+Sacred+Art",
@@ -2748,7 +2976,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Gold and Indigo in Sacred Art",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Inks/_Inks",
@@ -2760,7 +2989,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Inks",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Inks/Usuzumi+Ink",
@@ -2772,7 +3002,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Usuzumi Ink",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/Inks/Ink+and+Indigo",
@@ -2784,7 +3015,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Ink and Indigo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Kakejiku",
@@ -2796,7 +3028,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kakejiku",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Sumi+Splash+with+Gold+Leaf",
@@ -2808,7 +3041,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sumi Splash with Gold Leaf",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+Gradations+of+Consciousness",
@@ -2820,7 +3054,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Series - Gradations of Consciousness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Rainbow+-+Light+Divided",
@@ -2832,7 +3067,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Rainbow - Light Divided",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Seasonal/02+Summer/Aoshima",
@@ -2844,7 +3080,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Aoshima",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Yosokuro/Yosozine/YO%7BSO%7DZINE",
@@ -2856,7 +3093,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "YO{SO}ZINE",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Yosokuro/Yosokuro+Index",
@@ -2868,7 +3106,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Yosokuro Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Yosokuro/Yosokuro",
@@ -2880,7 +3119,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Yosokuro",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Yosokuro/Peindre+au+rythme+de+la+nature",
@@ -2892,7 +3132,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Peindre au rythme de la nature",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Yosokuro/AI/Revealing+the+kami+with+photography%2C+artists",
@@ -2904,7 +3145,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Revealing the kami with photography, artists",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Yosokuro/AI/Ideas+for+a+photography+projects+based+on+impression%2C+the+japanese+landscape%2C+the+spirit+of+shinto",
@@ -2916,7 +3158,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Ideas for a photography projects based on impression, the japanese landscape, the spirit of shinto",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Synth3sis",
@@ -2928,7 +3171,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Synth3sis",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Projects+Index",
@@ -2940,7 +3184,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Projects Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Yo+Punk+2.0",
@@ -2952,7 +3197,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Yo Punk 2",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/We+Want+Your+Soul",
@@ -2964,7 +3210,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "We Want Your Soul",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/The+Lure+of+Stuff+-+Essay",
@@ -2976,7 +3223,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Lure of Stuff - Essay",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/The+Lure+of+Stuff",
@@ -2988,7 +3236,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Lure of Stuff",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Tamasii",
@@ -3000,7 +3249,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Tamasii",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Synth3sis",
@@ -3012,7 +3262,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Synth3sis",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Sue%C3%B1o",
@@ -3024,7 +3275,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sueño",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Rupture",
@@ -3036,7 +3288,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Rupture",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Past+Projects+Index",
@@ -3048,7 +3301,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Past Projects Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Past+Projects+%26+Collaborations+Highlight",
@@ -3060,7 +3314,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Past Projects & Collaborations Highlight",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Neotopia",
@@ -3072,7 +3327,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Neotopia",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Glitch+Punk",
@@ -3084,7 +3340,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Glitch Punk",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Dreams+%26+Conflicts",
@@ -3096,7 +3353,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dreams & Conflicts",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/China+Power+Off",
@@ -3108,7 +3366,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "China Power Off",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/CODEX",
@@ -3120,7 +3379,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "CODEX",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Aum+%E2%80%94+Home",
@@ -3132,7 +3392,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Aum — Home",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Past+Projects/Acid+Mario",
@@ -3144,7 +3405,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Acid Mario",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Installation/The+Calling+-+Installation",
@@ -3156,7 +3418,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Calling - Installation",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Git+Hub",
@@ -3168,7 +3431,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Git Hub",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Fractal",
@@ -3180,7 +3444,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Fractal",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Comet",
@@ -3192,7 +3457,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Comet",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Body+Suits",
@@ -3204,7 +3470,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Body Suits",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Asahi/Sunrise",
@@ -3216,7 +3483,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sunrise",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/Asahi/Asahi+arch",
@@ -3228,7 +3496,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Asahi arch",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Ripple",
@@ -3240,7 +3509,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Ripple",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Dialogue/Liquid+Reality",
@@ -3252,7 +3522,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Liquid Reality",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/What+are+some+examples+of+paintings+that+feature+nymphs+in+an+erotic+context",
@@ -3264,7 +3535,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "What are some examples of paintings that feature nymphs in an erotic context",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/The+Trident+Symbol%2C+Past%2C+Present%2C+and+Future+Applications",
@@ -3276,7 +3548,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Trident Symbol, Past, Present, and Future Applications",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/The+Etymological+and+Cultural+Relationship+Between+Nymph+and+Nymphomaniac",
@@ -3288,7 +3561,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Etymological and Cultural Relationship Between Nymph and Nymphomaniac",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/Nymphs%2C+Sacred+Sexuality%2C+Perplexity",
@@ -3300,7 +3574,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Nymphs, Sacred Sexuality, Perplexity",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/Dragons+and+Snakes/The+Serpentine+Path+-++Alchemical+Symbolism+of+the+Snake+in+Personal+Transformation",
@@ -3312,7 +3587,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Serpentine Path -  Alchemical Symbolism of the Snake in Personal Transformation",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/Dragons+and+Snakes/Human+inner+alchemy+and+snakes",
@@ -3324,7 +3600,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Human inner alchemy and snakes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/Dragons+and+Snakes/Dragon",
@@ -3336,7 +3613,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dragon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/Concept/srcs/A+Comprehensive+List+of+Art+Exploring+the+Concept+of+Nymphs",
@@ -3348,7 +3626,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A Comprehensive List of Art Exploring the Concept of Nymphs",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/108+pearls+-+srcs",
@@ -3360,7 +3639,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "108 pearls - srcs",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Projects/108+Drops+of+Consciousness/108+Drops+of+Consciousness",
@@ -3372,7 +3652,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "108 Drops of Consciousness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/02+References/Expand+Your+Energy+Vibration+to+Connect+With+Spirit+Guides",
@@ -3384,7 +3665,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Expand Your Energy Vibration to Connect With Spirit Guides",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/_Reiki+Clean+up!",
@@ -3396,7 +3678,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Reiki Clean up!",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92",
@@ -3408,7 +3691,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Reiki Principles - Gokai - 五戒",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/0a+Usui+Sensei",
@@ -3420,7 +3704,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "0a Usui Sensei",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/05+Distant+Healing",
@@ -3432,7 +3717,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "05 Distant Healing",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/04c+Reiki+Retreat",
@@ -3444,7 +3730,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "04c Reiki Retreat",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/04b+Reiki+Attuements",
@@ -3456,7 +3743,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "04b Reiki Attuements",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/04+Reiki+Sessions+and+Reiki+Sharing",
@@ -3468,7 +3756,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "04 Reiki Sessions and Reiki Sharing",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/03b+Reiki+Classes",
@@ -3480,7 +3769,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03b Reiki Classes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/03a+Learning+Reiki",
@@ -3492,7 +3782,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03a Learning Reiki",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/03+Initiation+and+Classes",
@@ -3504,7 +3795,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03 Initiation and Classes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Reiki/00+Online/01+A+Natural+Phenomenon",
@@ -3516,7 +3808,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "01 A Natural Phenomenon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Presence/Gassh%C5%8D+%E5%90%88%E6%8E%8C",
@@ -3528,7 +3821,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Gasshō 合掌",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Morning+Practice",
@@ -3540,7 +3834,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Morning Practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Mind/Mind",
@@ -3552,7 +3847,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mind",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Mind/Guarding+the+Senses",
@@ -3564,7 +3860,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Guarding the Senses",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Meditation/Sitting+Positions/Lotus+Position+-+Padmasana",
@@ -3576,7 +3873,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Lotus Position - Padmasana",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Intention/Prayer",
@@ -3588,7 +3886,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Prayer",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Cultivate+your+practice",
@@ -3600,7 +3899,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cultivate your practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Breath/Sources/01+Raw/Breath",
@@ -3612,7 +3912,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breath",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Breath/Sources/00+Cleaned/Breathing+Exercises+-+Techniques+and+Evidence",
@@ -3624,7 +3925,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathing Exercises - Techniques and Evidence",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Breath/Sources/00+Cleaned/Breath+Retention+in+Contemplative+Practice",
@@ -3636,7 +3938,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breath Retention in Contemplative Practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Breath/Haiku-Submissiveness",
@@ -3648,7 +3951,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Haiku-Submissiveness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Practice/Breath/Breath",
@@ -3660,7 +3964,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breath",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Other/Nodes/Reality",
@@ -3672,7 +3977,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Reality",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Other/Japan/Shinto/water",
@@ -3684,7 +3990,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "water",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Other/Japan/Shinto/Tori",
@@ -3696,7 +4003,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Tori",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Unite+in+kokoro+%E5%BF%83+-+Personal+Edit",
@@ -3708,7 +4016,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in kokoro 心 - Personal Edit",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/Edits/Unite+in+Kokoro%2C+intro+edits",
@@ -3720,7 +4029,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro, intro edits",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/artwork/Home+%E2%80%94+AUM",
@@ -3732,7 +4042,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Home — AUM",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Unite+in+Kokoro+-+Mindmap+b+0.1",
@@ -3744,7 +4055,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro - Mindmap b 0",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Unite+in+Kokoro+-+Flowchart+b+0.1",
@@ -3756,7 +4068,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro - Flowchart b 0",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Unite+in+Kokoro+Glitch",
@@ -3768,7 +4081,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro Glitch",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Unite+in+Kokoro+-+Essay+Test",
@@ -3780,7 +4094,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro - Essay Test",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Unite+in+Kokoro+-+%E5%BF%83+-+Personal",
@@ -3792,7 +4107,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro - 心 - Personal",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Kokoro+in+Buddhism+-+Perplexity",
@@ -3804,7 +4120,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro in Buddhism - Perplexity",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Kokoro+for+a+Liquid+Reality",
@@ -3816,7 +4133,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro for a Liquid Reality",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Kokoro+and+Spirit",
@@ -3828,7 +4146,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro and Spirit",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Kokoro+and+Shraddha",
@@ -3840,7 +4159,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro and Shraddha",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Kokoro+Bibliography",
@@ -3852,7 +4172,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro Bibliography",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Kokoro+-+Soseki+-+Union+Across+Three+Axes",
@@ -3864,7 +4185,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro - Soseki - Union Across Three Axes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Kokoro+%E5%BF%83+-+Cultivation+-+Models",
@@ -3876,7 +4198,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro 心 - Cultivation - Models",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/Imagining+Union+-+AI+Conversation",
@@ -3888,7 +4211,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Imagining Union - AI Conversation",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Kokoro/2026-09-02-1111-kokoro-shinsei-dojo-challenge",
@@ -3900,7 +4224,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "2026-09-02-1111-kokoro-shinsei-dojo-challenge",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Intention/The+Role+of+Intention+in+a+Quantum+World+-+Bridging+Consciousness+and+Physical+Reality++by+Perplexity",
@@ -3912,7 +4237,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Role of Intention in a Quantum World - Bridging Consciousness and Physical Reality  by Perplexity",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Intention/Heart%2C+Body+and+intention+as+one!+Manifest+and+experience+reality+simultaneously",
@@ -3924,7 +4250,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Heart, Body and intention as one! Manifest and experience reality simultaneously",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/01+Raw/Gassho/Gassho%2C+Bowing+and+Intention",
@@ -3936,7 +4263,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Gassho, Bowing and Intention",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Index+1",
@@ -3948,7 +4276,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Index 1",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Index",
@@ -3960,7 +4289,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Donate",
@@ -3972,7 +4302,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Donate",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Dhammapada 1-20 - Pairs",
@@ -3984,7 +4315,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dhammapada 1-20 - Pairs",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Contact",
@@ -3996,7 +4328,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Contact",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/_Cherry+blossoms+-+Sakura+to+clean+up",
@@ -4008,7 +4341,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Cherry blossoms - Sakura to clean up",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Sakura+in+Buddhist+Poetry+and+Haiku",
@@ -4020,7 +4354,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sakura in Buddhist Poetry and Haiku",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Sakura+Biology%2C+Flowering+and+Colour",
@@ -4032,7 +4367,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sakura Biology, Flowering and Colour",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Mono+no+Aware",
@@ -4044,7 +4380,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mono no Aware",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Hanami+and+the+April+Start",
@@ -4056,7 +4393,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Hanami and the April Start",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Cherry+Blossoms+and+it's+influence+on+Japanese+Culture",
@@ -4068,7 +4406,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms and it's influence on Japanese Culture",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Cherry+Blossoms+and+Bushido",
@@ -4080,7 +4419,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms and Bushido",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C+-+References",
@@ -4092,7 +4432,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms - Sakura - 桜 - References",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Books/The+Sound+of+Cherry+Blossoms",
@@ -4104,7 +4445,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Sound of Cherry Blossoms",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Books/Japanese+Color+Harmony+Dictionary",
@@ -4116,7 +4458,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Japanese Color Harmony Dictionary",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/References/Books/Cherry+blossoms+of+Kyoto%2C+a+seasonal+portfolio",
@@ -4128,7 +4471,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry blossoms of Kyoto, a seasonal portfolio",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/sakura+process+-+workshop",
@@ -4140,7 +4484,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "sakura process - workshop",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/sakura+-+Project+Flow",
@@ -4152,7 +4497,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "sakura - Project Flow",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/Rakkan+Seal",
@@ -4164,7 +4510,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Rakkan Seal",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/How+to+make+ink+with+cherry+blossoms+petals",
@@ -4176,7 +4523,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "How to make ink with cherry blossoms petals",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/Each+drop+is+consciousness",
@@ -4188,7 +4536,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Each drop is consciousness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/Cherry+Blossoms+Process+Blossoms+Rmk",
@@ -4200,7 +4549,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms Process Blossoms Rmk",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/Cherry+Blossoms+Materials",
@@ -4212,7 +4562,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms Materials",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/Cherry+Blossoms+Composition",
@@ -4224,7 +4575,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms Composition",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Painting+Process/360",
@@ -4236,7 +4588,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "360",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C",
@@ -4248,7 +4601,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms - Sakura - 桜",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/Cherry+Blossoms+-+Sakura+-+%E6%A1%9C/Artworks/Kakejiku/Cherry+Blossoms+Kakejiku",
@@ -4260,7 +4614,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms Kakejiku",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/About+Yoso/The+Role+of+the+artist",
@@ -4272,7 +4627,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Role of the artist",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "vault:https://one.yoso.one/About+Yoso/The+Bodhisattva+Vows",
@@ -4284,7 +4640,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Bodhisattva Vows",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false
+"gone": false,
+"backlog": true
 },
 {
 "uid": "pics:2026-11-30-sacred-garden",
@@ -4296,7 +4653,8 @@ window.ON_ITEMS = [
 "full": "https://on.yoso.one/pics/2026-11-30-sacred-garden.jpg",
 "alt": "A moss garden seen past the trunks of a young maple: stepping stones lead to a round stone water basin and a stone lantern, with a bamboo fence, red autumn leaves and forested mountains under a blue sky.",
 "date": "2026-11-30T13:00:00+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t294",
@@ -4308,7 +4666,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dragon Chest",
 "date": "2026-11-09T15:46:28+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t318",
@@ -4320,7 +4679,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Listen",
 "date": "2026-11-09T15:46:27+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t321",
@@ -4332,7 +4692,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Swallow the flesh",
 "date": "2026-11-09T15:46:26+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t320",
@@ -4344,7 +4705,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Open my chest",
 "date": "2026-11-09T15:46:20+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000725",
@@ -4356,7 +4718,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000725.jpg",
 "alt": "Night, frame R0000725",
 "date": "2026-10-28T17:45:00+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000786",
@@ -4368,7 +4731,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000786.jpg",
 "alt": "Night, frame R0000786",
 "date": "2026-10-28T17:44:59+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000845",
@@ -4380,7 +4744,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000845.jpg",
 "alt": "Street, frame R0000845",
 "date": "2026-10-28T17:44:58+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000755",
@@ -4392,7 +4757,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000755.jpg",
 "alt": "Street, frame R0000755",
 "date": "2026-10-28T17:44:57+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000727",
@@ -4404,7 +4770,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000727.jpg",
 "alt": "Street, frame R0000727",
 "date": "2026-10-28T17:44:56+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000492",
@@ -4416,7 +4783,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000492.jpg",
 "alt": "Words, frame R0000492",
 "date": "2026-10-28T17:44:55+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000679",
@@ -4428,7 +4796,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000679.jpg",
 "alt": "Words, frame R0000679",
 "date": "2026-10-28T17:44:54+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000702",
@@ -4440,7 +4809,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000702.jpg",
 "alt": "Words, frame R0000702",
 "date": "2026-10-28T17:44:53+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000983",
@@ -4452,7 +4822,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000983.jpg",
 "alt": "Words, frame R0000983",
 "date": "2026-10-28T17:44:52+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001318",
@@ -4464,7 +4835,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001318.jpg",
 "alt": "Words, frame R0001318",
 "date": "2026-10-28T17:44:51+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000764",
@@ -4476,7 +4848,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000764.jpg",
 "alt": "Words, frame R0000764",
 "date": "2026-10-28T17:44:50+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000773",
@@ -4488,7 +4861,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000773.jpg",
 "alt": "Words, frame R0000773",
 "date": "2026-10-28T17:44:49+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000705",
@@ -4500,7 +4874,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000705.jpg",
 "alt": "Words, frame R0000705",
 "date": "2026-10-28T17:44:48+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000572",
@@ -4512,7 +4887,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000572.jpg",
 "alt": "Faces, frame R0000572",
 "date": "2026-10-28T17:44:47+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000572-2",
@@ -4524,7 +4900,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000572-2.jpg",
 "alt": "Faces, frame R0000572-2",
 "date": "2026-10-28T17:44:46+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000572-3",
@@ -4536,7 +4913,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000572-3.jpg",
 "alt": "Faces, frame R0000572-3",
 "date": "2026-10-28T17:44:45+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000846",
@@ -4548,7 +4926,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000846.jpg",
 "alt": "Faces, frame R0000846",
 "date": "2026-10-28T17:44:44+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000489",
@@ -4560,7 +4939,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000489.jpg",
 "alt": "Faces, frame R0000489",
 "date": "2026-10-28T17:44:43+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024259",
@@ -4572,7 +4952,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024259.jpg",
 "alt": "Faces, frame _R024259",
 "date": "2026-10-28T17:44:42+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001081",
@@ -4584,7 +4965,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001081.jpg",
 "alt": "Cat, frame R0001081",
 "date": "2026-10-28T17:44:41+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001084",
@@ -4596,7 +4978,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001084.jpg",
 "alt": "Cat, frame R0001084",
 "date": "2026-10-28T17:44:40+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025298",
@@ -4608,7 +4991,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025298.jpg",
 "alt": "Fireworks, frame _R025298",
 "date": "2026-10-28T17:44:39+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t111",
@@ -4620,7 +5004,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mind the gap",
 "date": "2026-10-27T11:56:25+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t112",
@@ -4632,7 +5017,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The bow",
 "date": "2026-10-27T11:56:24+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t113",
@@ -4644,7 +5030,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Harvest moon",
 "date": "2026-10-27T11:56:23+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t114",
@@ -4656,7 +5043,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Intention",
 "date": "2026-10-27T11:56:22+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t69",
@@ -4668,7 +5056,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The vow",
 "date": "2026-10-22T16:22:10+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t64",
@@ -4680,7 +5069,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Thank you",
 "date": "2026-10-22T16:22:07+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t54",
@@ -4692,7 +5082,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A voice",
 "date": "2026-10-22T16:21:58+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t55",
@@ -4704,7 +5095,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not judge",
 "date": "2026-10-22T16:21:57+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t102",
@@ -4716,7 +5108,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "What is the time",
 "date": "2026-10-22T16:21:55+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t19",
@@ -4728,7 +5121,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Above knowledge",
 "date": "2026-10-22T16:21:54+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t106",
@@ -4740,7 +5134,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shadows",
 "date": "2026-10-22T16:21:52+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t50",
@@ -4752,7 +5147,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Intrinsic wisdom",
 "date": "2026-10-21T17:26:48+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021965",
@@ -4764,7 +5160,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021965.jpg",
 "alt": "Night, frame _R021965",
 "date": "2026-10-20T21:45:00+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001178",
@@ -4776,7 +5173,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001178.jpg",
 "alt": "Night, frame R0001178",
 "date": "2026-10-20T21:44:59+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000806",
@@ -4788,7 +5186,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000806.jpg",
 "alt": "Night, frame R0000806",
 "date": "2026-10-20T21:44:58+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000810",
@@ -4800,7 +5199,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000810.jpg",
 "alt": "Night, frame R0000810",
 "date": "2026-10-20T21:44:57+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000815",
@@ -4812,7 +5212,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000815.jpg",
 "alt": "Night, frame R0000815",
 "date": "2026-10-20T21:44:56+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000816",
@@ -4824,7 +5225,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000816.jpg",
 "alt": "Night, frame R0000816",
 "date": "2026-10-20T21:44:55+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000817",
@@ -4836,7 +5238,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000817.jpg",
 "alt": "Night, frame R0000817",
 "date": "2026-10-20T21:44:54+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001301",
@@ -4848,7 +5251,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001301.jpg",
 "alt": "Night, frame R0001301",
 "date": "2026-10-20T21:44:53+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001302",
@@ -4860,7 +5264,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001302.jpg",
 "alt": "Night, frame R0001302",
 "date": "2026-10-20T21:44:52+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001348",
@@ -4872,7 +5277,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001348.jpg",
 "alt": "Night, frame R0001348",
 "date": "2026-10-20T21:44:51+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001349",
@@ -4884,7 +5290,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001349.jpg",
 "alt": "Night, frame R0001349",
 "date": "2026-10-20T21:44:50+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001350",
@@ -4896,7 +5303,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001350.jpg",
 "alt": "Night, frame R0001350",
 "date": "2026-10-20T21:44:49+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021619",
@@ -4908,7 +5316,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021619.jpg",
 "alt": "Train, frame _R021619",
 "date": "2026-10-20T21:44:48+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021620",
@@ -4920,7 +5329,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021620.jpg",
 "alt": "Train, frame _R021620",
 "date": "2026-10-20T21:44:47+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021621",
@@ -4932,7 +5342,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021621.jpg",
 "alt": "Train, frame _R021621",
 "date": "2026-10-20T21:44:46+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r022923",
@@ -4944,7 +5355,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r022923.jpg",
 "alt": "Train, frame _R022923",
 "date": "2026-10-20T21:44:45+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023917",
@@ -4956,7 +5368,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023917.jpg",
 "alt": "Train, frame _R023917",
 "date": "2026-10-20T21:44:44+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021609",
@@ -4968,7 +5381,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021609.jpg",
 "alt": "Train, frame _R021609",
 "date": "2026-10-20T21:44:43+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023966",
@@ -4980,7 +5394,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023966.jpg",
 "alt": "Train, frame _R023966",
 "date": "2026-10-20T21:44:42+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025182",
@@ -4992,7 +5407,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025182.jpg",
 "alt": "Street, frame _R025182",
 "date": "2026-10-20T21:44:41+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025183",
@@ -5004,7 +5420,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025183.jpg",
 "alt": "Street, frame _R025183",
 "date": "2026-10-20T21:44:40+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025184",
@@ -5016,7 +5433,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025184.jpg",
 "alt": "Street, frame _R025184",
 "date": "2026-10-20T21:44:39+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025187",
@@ -5028,7 +5446,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025187.jpg",
 "alt": "Street, frame _R025187",
 "date": "2026-10-20T21:44:38+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025033",
@@ -5040,7 +5459,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025033.jpg",
 "alt": "Street, frame _R025033",
 "date": "2026-10-20T21:44:37+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000384",
@@ -5052,7 +5472,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000384.jpg",
 "alt": "Street, frame R0000384",
 "date": "2026-10-20T21:44:36+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000385",
@@ -5064,7 +5485,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000385.jpg",
 "alt": "Street, frame R0000385",
 "date": "2026-10-20T21:44:35+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001174",
@@ -5076,7 +5498,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001174.jpg",
 "alt": "Street, frame R0001174",
 "date": "2026-10-20T21:44:34+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001175",
@@ -5088,7 +5511,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001175.jpg",
 "alt": "Street, frame R0001175",
 "date": "2026-10-20T21:44:33+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001177",
@@ -5100,7 +5524,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001177.jpg",
 "alt": "Street, frame R0001177",
 "date": "2026-10-20T21:44:32+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024865",
@@ -5112,7 +5537,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024865.jpg",
 "alt": "Street, frame _R024865",
 "date": "2026-10-20T21:44:31+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024162",
@@ -5124,7 +5550,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024162.jpg",
 "alt": "Street, frame _R024162",
 "date": "2026-10-20T21:44:30+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024841",
@@ -5136,7 +5563,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024841.jpg",
 "alt": "Street, frame _R024841",
 "date": "2026-10-20T21:44:29+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024843",
@@ -5148,7 +5576,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024843.jpg",
 "alt": "Street, frame _R024843",
 "date": "2026-10-20T21:44:28+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024844",
@@ -5160,7 +5589,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024844.jpg",
 "alt": "Street, frame _R024844",
 "date": "2026-10-20T21:44:27+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021956",
@@ -5172,7 +5602,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021956.jpg",
 "alt": "People, frame _R021956",
 "date": "2026-10-20T21:44:26+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000693",
@@ -5184,7 +5615,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000693.jpg",
 "alt": "People, frame R0000693",
 "date": "2026-10-20T21:44:25+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000407",
@@ -5196,7 +5628,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000407.jpg",
 "alt": "People, frame R0000407",
 "date": "2026-10-20T21:44:24+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024299",
@@ -5208,7 +5641,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024299.jpg",
 "alt": "People, frame _R024299",
 "date": "2026-10-20T21:44:23+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024303",
@@ -5220,7 +5654,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024303.jpg",
 "alt": "People, frame _R024303",
 "date": "2026-10-20T21:44:22+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023061",
@@ -5232,7 +5667,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023061.jpg",
 "alt": "People, frame _R023061",
 "date": "2026-10-20T21:44:21+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024695",
@@ -5244,7 +5680,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024695.jpg",
 "alt": "People, frame _R024695",
 "date": "2026-10-20T21:44:20+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025173",
@@ -5256,7 +5693,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025173.jpg",
 "alt": "People, frame _R025173",
 "date": "2026-10-20T21:44:19+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025429",
@@ -5268,7 +5706,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025429.jpg",
 "alt": "People, frame _R025429",
 "date": "2026-10-20T21:44:18+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000170",
@@ -5280,7 +5719,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000170.jpg",
 "alt": "Faces, frame R0000170",
 "date": "2026-10-20T21:44:17+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001142",
@@ -5292,7 +5732,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001142.jpg",
 "alt": "Faces, frame R0001142",
 "date": "2026-10-20T21:44:16+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001143",
@@ -5304,7 +5745,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001143.jpg",
 "alt": "Faces, frame R0001143",
 "date": "2026-10-20T21:44:15+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001258",
@@ -5316,7 +5758,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001258.jpg",
 "alt": "Faces, frame R0001258",
 "date": "2026-10-20T21:44:14+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000718",
@@ -5328,7 +5771,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000718.jpg",
 "alt": "Faces, frame R0000718",
 "date": "2026-10-20T21:44:13+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000706",
@@ -5340,7 +5784,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000706.jpg",
 "alt": "Faces, frame R0000706",
 "date": "2026-10-20T21:44:12+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001112",
@@ -5352,7 +5797,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001112.jpg",
 "alt": "Faces, frame R0001112",
 "date": "2026-10-20T21:44:11+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024976",
@@ -5364,7 +5810,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024976.jpg",
 "alt": "Faces, frame _R024976",
 "date": "2026-10-20T21:44:10+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024977",
@@ -5376,7 +5823,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024977.jpg",
 "alt": "Faces, frame _R024977",
 "date": "2026-10-20T21:44:09+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024978",
@@ -5388,7 +5836,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024978.jpg",
 "alt": "Faces, frame _R024978",
 "date": "2026-10-20T21:44:08+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024981",
@@ -5400,7 +5849,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024981.jpg",
 "alt": "Faces, frame _R024981",
 "date": "2026-10-20T21:44:07+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025032",
@@ -5412,7 +5862,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025032.jpg",
 "alt": "Faces, frame _R025032",
 "date": "2026-10-20T21:44:06+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025395",
@@ -5424,7 +5875,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025395.jpg",
 "alt": "Faces, frame _R025395",
 "date": "2026-10-20T21:44:05+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025471",
@@ -5436,7 +5888,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025471.jpg",
 "alt": "Faces, frame _R025471",
 "date": "2026-10-20T21:44:04+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025472",
@@ -5448,7 +5901,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025472.jpg",
 "alt": "Faces, frame _R025472",
 "date": "2026-10-20T21:44:03+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025537",
@@ -5460,7 +5914,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025537.jpg",
 "alt": "Faces, frame _R025537",
 "date": "2026-10-20T21:44:02+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000262",
@@ -5472,7 +5927,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000262.jpg",
 "alt": "Kami, frame R0000262",
 "date": "2026-10-20T21:44:01+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000105",
@@ -5484,7 +5940,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000105.jpg",
 "alt": "Kami, frame R0000105",
 "date": "2026-10-20T21:44:00+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000267",
@@ -5496,7 +5953,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000267.jpg",
 "alt": "Kami, frame R0000267",
 "date": "2026-10-20T21:43:59+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000268",
@@ -5508,7 +5966,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000268.jpg",
 "alt": "Kami, frame R0000268",
 "date": "2026-10-20T21:43:58+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000269",
@@ -5520,7 +5979,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000269.jpg",
 "alt": "Kami, frame R0000269",
 "date": "2026-10-20T21:43:57+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000276",
@@ -5532,7 +5992,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000276.jpg",
 "alt": "Kami, frame R0000276",
 "date": "2026-10-20T21:43:56+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000277",
@@ -5544,7 +6005,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000277.jpg",
 "alt": "Kami, frame R0000277",
 "date": "2026-10-20T21:43:55+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000270",
@@ -5556,7 +6018,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000270.jpg",
 "alt": "Kami, frame R0000270",
 "date": "2026-10-20T21:43:54+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000278",
@@ -5568,7 +6031,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000278.jpg",
 "alt": "Kami, frame R0000278",
 "date": "2026-10-20T21:43:53+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000279",
@@ -5580,7 +6044,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000279.jpg",
 "alt": "Kami, frame R0000279",
 "date": "2026-10-20T21:43:52+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000368",
@@ -5592,7 +6057,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000368.jpg",
 "alt": "Kami, frame R0000368",
 "date": "2026-10-20T21:43:51+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000939",
@@ -5604,7 +6070,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000939.jpg",
 "alt": "Kami, frame R0000939",
 "date": "2026-10-20T21:43:50+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000940",
@@ -5616,7 +6083,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000940.jpg",
 "alt": "Kami, frame R0000940",
 "date": "2026-10-20T21:43:49+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024453",
@@ -5628,7 +6096,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024453.jpg",
 "alt": "Kami, frame _R024453",
 "date": "2026-10-20T21:43:48+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024454",
@@ -5640,7 +6109,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024454.jpg",
 "alt": "Kami, frame _R024454",
 "date": "2026-10-20T21:43:47+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024455",
@@ -5652,7 +6122,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024455.jpg",
 "alt": "Kami, frame _R024455",
 "date": "2026-10-20T21:43:46+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024456",
@@ -5664,7 +6135,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024456.jpg",
 "alt": "Kami, frame _R024456",
 "date": "2026-10-20T21:43:45+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024457",
@@ -5676,7 +6148,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024457.jpg",
 "alt": "Kami, frame _R024457",
 "date": "2026-10-20T21:43:44+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024458",
@@ -5688,7 +6161,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024458.jpg",
 "alt": "Kami, frame _R024458",
 "date": "2026-10-20T21:43:43+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025490",
@@ -5700,7 +6174,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025490.jpg",
 "alt": "Kami, frame _R025490",
 "date": "2026-10-20T21:43:42+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021585",
@@ -5712,7 +6187,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021585.jpg",
 "alt": "Kami, frame _R021585",
 "date": "2026-10-20T21:43:41+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023862",
@@ -5724,7 +6200,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023862.jpg",
 "alt": "Kami, frame _R023862",
 "date": "2026-10-20T21:43:40+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024801",
@@ -5736,7 +6213,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024801.jpg",
 "alt": "Shadow, frame _R024801",
 "date": "2026-10-20T21:43:39+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024802",
@@ -5748,7 +6226,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024802.jpg",
 "alt": "Shadow, frame _R024802",
 "date": "2026-10-20T21:43:38+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024804",
@@ -5760,7 +6239,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024804.jpg",
 "alt": "Shadow, frame _R024804",
 "date": "2026-10-20T21:43:37+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025100",
@@ -5772,7 +6252,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025100.jpg",
 "alt": "Shadow, frame _R025100",
 "date": "2026-10-20T21:43:36+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025101",
@@ -5784,7 +6265,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025101.jpg",
 "alt": "Shadow, frame _R025101",
 "date": "2026-10-20T21:43:35+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025102",
@@ -5796,7 +6278,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025102.jpg",
 "alt": "Shadow, frame _R025102",
 "date": "2026-10-20T21:43:34+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023951",
@@ -5808,7 +6291,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023951.jpg",
 "alt": "Water, frame _R023951",
 "date": "2026-10-20T21:43:33+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023952",
@@ -5820,7 +6304,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023952.jpg",
 "alt": "Water, frame _R023952",
 "date": "2026-10-20T21:43:32+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023954",
@@ -5832,7 +6317,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023954.jpg",
 "alt": "Water, frame _R023954",
 "date": "2026-10-20T21:43:31+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023958",
@@ -5844,7 +6330,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023958.jpg",
 "alt": "Water, frame _R023958",
 "date": "2026-10-20T21:43:30+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023957",
@@ -5856,7 +6343,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023957.jpg",
 "alt": "Water, frame _R023957",
 "date": "2026-10-20T21:43:29+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000141",
@@ -5868,7 +6356,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000141.jpg",
 "alt": "Water, frame R0000141",
 "date": "2026-10-20T21:43:28+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000976",
@@ -5880,7 +6369,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000976.jpg",
 "alt": "Water, frame R0000976",
 "date": "2026-10-20T21:43:27+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024739",
@@ -5892,7 +6382,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024739.jpg",
 "alt": "Water, frame _R024739",
 "date": "2026-10-20T21:43:26+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000508",
@@ -5904,7 +6395,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000508.jpg",
 "alt": "Fire, frame R0000508",
 "date": "2026-10-20T21:43:25+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000509",
@@ -5916,7 +6408,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000509.jpg",
 "alt": "Fire, frame R0000509",
 "date": "2026-10-20T21:43:24+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000510",
@@ -5928,7 +6421,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000510.jpg",
 "alt": "Fire, frame R0000510",
 "date": "2026-10-20T21:43:23+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000929",
@@ -5940,7 +6434,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000929.jpg",
 "alt": "Fire, frame R0000929",
 "date": "2026-10-20T21:43:22+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000930",
@@ -5952,7 +6447,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000930.jpg",
 "alt": "Fire, frame R0000930",
 "date": "2026-10-20T21:43:21+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000932",
@@ -5964,7 +6460,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000932.jpg",
 "alt": "Fire, frame R0000932",
 "date": "2026-10-20T21:43:20+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000933",
@@ -5976,7 +6473,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000933.jpg",
 "alt": "Fire, frame R0000933",
 "date": "2026-10-20T21:43:19+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000934",
@@ -5988,7 +6486,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000934.jpg",
 "alt": "Fire, frame R0000934",
 "date": "2026-10-20T21:43:18+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023934",
@@ -6000,7 +6499,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023934.jpg",
 "alt": "Cat, frame _R023934",
 "date": "2026-10-20T21:43:17+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024131",
@@ -6012,7 +6512,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024131.jpg",
 "alt": "Cat, frame _R024131",
 "date": "2026-10-20T21:43:16+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024132",
@@ -6024,7 +6525,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024132.jpg",
 "alt": "Cat, frame _R024132",
 "date": "2026-10-20T21:43:15+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024133",
@@ -6036,7 +6538,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024133.jpg",
 "alt": "Cat, frame _R024133",
 "date": "2026-10-20T21:43:14+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024134",
@@ -6048,7 +6551,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024134.jpg",
 "alt": "Cat, frame _R024134",
 "date": "2026-10-20T21:43:13+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024135",
@@ -6060,7 +6564,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024135.jpg",
 "alt": "Cat, frame _R024135",
 "date": "2026-10-20T21:43:12+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024136",
@@ -6072,7 +6577,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024136.jpg",
 "alt": "Cat, frame _R024136",
 "date": "2026-10-20T21:43:11+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024137",
@@ -6084,7 +6590,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024137.jpg",
 "alt": "Cat, frame _R024137",
 "date": "2026-10-20T21:43:10+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024138",
@@ -6096,7 +6603,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024138.jpg",
 "alt": "Cat, frame _R024138",
 "date": "2026-10-20T21:43:09+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024139",
@@ -6108,7 +6616,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024139.jpg",
 "alt": "Cat, frame _R024139",
 "date": "2026-10-20T21:43:08+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024140",
@@ -6120,7 +6629,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024140.jpg",
 "alt": "Cat, frame _R024140",
 "date": "2026-10-20T21:43:07+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0001331",
@@ -6132,7 +6642,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0001331.jpg",
 "alt": "Cat, frame R0001331",
 "date": "2026-10-20T21:43:06+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "river:river-t0",
@@ -6144,7 +6655,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A quiet sea of abstraction",
 "date": "2026-10-20T13:24:50+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t1",
@@ -6156,7 +6668,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To feel with opened eyes",
 "date": "2026-10-20T13:24:49+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t2",
@@ -6168,7 +6681,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wind’s natural soul",
 "date": "2026-10-20T13:24:48+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t3",
@@ -6180,7 +6694,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathe in",
 "date": "2026-10-20T13:24:47+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t4",
@@ -6192,7 +6707,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kind loving love",
 "date": "2026-10-20T13:24:46+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t5",
@@ -6204,7 +6720,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Submissiveness",
 "date": "2026-10-20T13:24:45+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t6",
@@ -6216,7 +6733,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I surrender to the flow",
 "date": "2026-10-20T13:24:44+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t7",
@@ -6228,7 +6746,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Spring energy",
 "date": "2026-10-20T13:24:43+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t17",
@@ -6240,7 +6759,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Awakening Mind",
 "date": "2026-10-20T13:24:42+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "river:river-t18",
@@ -6252,7 +6772,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Present, mindful now",
 "date": "2026-10-20T13:24:41+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t20",
@@ -6264,7 +6785,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Boundless",
 "date": "2026-10-20T13:24:39+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t21",
@@ -6276,7 +6798,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The other",
 "date": "2026-10-20T13:24:38+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t22",
@@ -6288,7 +6811,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "First love, then form",
 "date": "2026-10-20T13:24:37+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t23",
@@ -6300,7 +6824,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Death is clemency",
 "date": "2026-10-20T13:24:36+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t24",
@@ -6312,7 +6837,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Flirt",
 "date": "2026-10-20T13:24:35+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t25",
@@ -6324,7 +6850,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Modern times",
 "date": "2026-10-20T13:24:34+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t26",
@@ -6336,7 +6863,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "End of Summer Full moon",
 "date": "2026-10-20T13:24:33+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "river:river-t27",
@@ -6348,7 +6876,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "One",
 "date": "2026-10-20T13:24:32+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t28",
@@ -6360,7 +6889,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "With each petal in the wind",
 "date": "2026-10-20T13:24:31+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "river:river-t29",
@@ -6372,7 +6902,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Like a petal in the wind",
 "date": "2026-10-20T13:24:30+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "river:river-t30",
@@ -6384,7 +6915,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not",
 "date": "2026-10-20T13:24:29+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t31",
@@ -6396,7 +6928,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The spring awakes",
 "date": "2026-10-20T13:24:28+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t32",
@@ -6408,7 +6941,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Your mind is your home",
 "date": "2026-10-20T13:24:27+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t33",
@@ -6420,7 +6954,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Fragments",
 "date": "2026-10-20T13:24:26+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "river:river-t38",
@@ -6432,7 +6967,8 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A quiet river",
 "date": "2026-10-20T13:24:25+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000576",
@@ -6444,7 +6980,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000576.jpg",
 "alt": "Night, frame R0000576",
 "date": "2026-10-20T09:00:00+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000613",
@@ -6456,7 +6993,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000613.jpg",
 "alt": "Night, frame R0000613",
 "date": "2026-10-20T08:59:59+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000654",
@@ -6468,7 +7006,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000654.jpg",
 "alt": "Night, frame R0000654",
 "date": "2026-10-20T08:59:58+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0000681",
@@ -6480,7 +7019,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0000681.jpg",
 "alt": "Night, frame R0000681",
 "date": "2026-10-20T08:59:57+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025450",
@@ -6492,7 +7032,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025450.jpg",
 "alt": "Night, frame _R025450",
 "date": "2026-10-20T08:59:56+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025455",
@@ -6504,7 +7045,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025455.jpg",
 "alt": "Night, frame _R025455",
 "date": "2026-10-20T08:59:55+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021961",
@@ -6516,7 +7058,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021961.jpg",
 "alt": "Train, frame _R021961",
 "date": "2026-10-20T08:59:54+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021962",
@@ -6528,7 +7071,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021962.jpg",
 "alt": "Train, frame _R021962",
 "date": "2026-10-20T08:59:53+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021963",
@@ -6540,7 +7084,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021963.jpg",
 "alt": "Train, frame _R021963",
 "date": "2026-10-20T08:59:52+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021973",
@@ -6552,7 +7097,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021973.jpg",
 "alt": "Train, frame _R021973",
 "date": "2026-10-20T08:59:51+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021976",
@@ -6564,7 +7110,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021976.jpg",
 "alt": "Train, frame _R021976",
 "date": "2026-10-20T08:59:50+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r021978",
@@ -6576,7 +7123,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r021978.jpg",
 "alt": "Train, frame _R021978",
 "date": "2026-10-20T08:59:49+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025128",
@@ -6588,7 +7136,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025128.jpg",
 "alt": "Train, frame _R025128",
 "date": "2026-10-20T08:59:48+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025178",
@@ -6600,7 +7149,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025178.jpg",
 "alt": "Street, frame _R025178",
 "date": "2026-10-20T08:59:47+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025038",
@@ -6612,7 +7162,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025038.jpg",
 "alt": "Street, frame _R025038",
 "date": "2026-10-20T08:59:46+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024979",
@@ -6624,7 +7175,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024979.jpg",
 "alt": "Street, frame _R024979",
 "date": "2026-10-20T08:59:45+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024980",
@@ -6636,7 +7188,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024980.jpg",
 "alt": "Street, frame _R024980",
 "date": "2026-10-20T08:59:44+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025052",
@@ -6648,7 +7201,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025052.jpg",
 "alt": "Street, frame _R025052",
 "date": "2026-10-20T08:59:43+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025053",
@@ -6660,7 +7214,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025053.jpg",
 "alt": "Street, frame _R025053",
 "date": "2026-10-20T08:59:42+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025185",
@@ -6672,7 +7227,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025185.jpg",
 "alt": "Street, frame _R025185",
 "date": "2026-10-20T08:59:41+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025186",
@@ -6684,7 +7240,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025186.jpg",
 "alt": "Street, frame _R025186",
 "date": "2026-10-20T08:59:40+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025452",
@@ -6696,7 +7253,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025452.jpg",
 "alt": "Street, frame _R025452",
 "date": "2026-10-20T08:59:39+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025453",
@@ -6708,7 +7266,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025453.jpg",
 "alt": "Street, frame _R025453",
 "date": "2026-10-20T08:59:38+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0006178",
@@ -6720,7 +7279,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0006178.jpg",
 "alt": "Shadow, frame R0006178",
 "date": "2026-10-20T08:59:37+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0006180",
@@ -6732,7 +7292,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0006180.jpg",
 "alt": "Shadow, frame R0006180",
 "date": "2026-10-20T08:59:36+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r0006182",
@@ -6744,7 +7305,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r0006182.jpg",
 "alt": "Shadow, frame R0006182",
 "date": "2026-10-20T08:59:35+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024803",
@@ -6756,7 +7318,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024803.jpg",
 "alt": "Shadow, frame _R024803",
 "date": "2026-10-20T08:59:34+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024854",
@@ -6768,7 +7331,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024854.jpg",
 "alt": "Water, frame _R024854",
 "date": "2026-10-20T08:59:33+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024855",
@@ -6780,7 +7344,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024855.jpg",
 "alt": "Water, frame _R024855",
 "date": "2026-10-20T08:59:32+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024856",
@@ -6792,7 +7357,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024856.jpg",
 "alt": "Water, frame _R024856",
 "date": "2026-10-20T08:59:31+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024862",
@@ -6804,7 +7370,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024862.jpg",
 "alt": "Water, frame _R024862",
 "date": "2026-10-20T08:59:30+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024880",
@@ -6816,7 +7383,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024880.jpg",
 "alt": "Water, frame _R024880",
 "date": "2026-10-20T08:59:29+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023953",
@@ -6828,7 +7396,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023953.jpg",
 "alt": "Water, frame _R023953",
 "date": "2026-10-20T08:59:28+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023955",
@@ -6840,7 +7409,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023955.jpg",
 "alt": "Water, frame _R023955",
 "date": "2026-10-20T08:59:27+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023956",
@@ -6852,7 +7422,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023956.jpg",
 "alt": "Water, frame _R023956",
 "date": "2026-10-20T08:59:26+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024689",
@@ -6864,7 +7435,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024689.jpg",
 "alt": "Cat, frame _R024689",
 "date": "2026-10-20T08:59:25+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024690",
@@ -6876,7 +7448,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024690.jpg",
 "alt": "Cat, frame _R024690",
 "date": "2026-10-20T08:59:24+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024691",
@@ -6888,7 +7461,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024691.jpg",
 "alt": "Cat, frame _R024691",
 "date": "2026-10-20T08:59:23+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r024692",
@@ -6900,7 +7474,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r024692.jpg",
 "alt": "Cat, frame _R024692",
 "date": "2026-10-20T08:59:22+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023923",
@@ -6912,7 +7487,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023923.jpg",
 "alt": "Cat, frame _R023923",
 "date": "2026-10-20T08:59:21+09:00",
-"gone": true
+"gone": true,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r023924",
@@ -6924,7 +7500,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r023924.jpg",
 "alt": "Cat, frame _R023924",
 "date": "2026-10-20T08:59:20+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025243",
@@ -6936,7 +7513,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025243.jpg",
 "alt": "Fireworks, frame _R025243",
 "date": "2026-10-20T08:59:19+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025296",
@@ -6948,7 +7526,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025296.jpg",
 "alt": "Fireworks, frame _R025296",
 "date": "2026-10-20T08:59:18+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025300",
@@ -6960,7 +7539,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025300.jpg",
 "alt": "Fireworks, frame _R025300",
 "date": "2026-10-20T08:59:17+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025302",
@@ -6972,7 +7552,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025302.jpg",
 "alt": "Fireworks, frame _R025302",
 "date": "2026-10-20T08:59:16+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025308",
@@ -6984,7 +7565,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025308.jpg",
 "alt": "Fireworks, frame _R025308",
 "date": "2026-10-20T08:59:15+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025309",
@@ -6996,7 +7578,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025309.jpg",
 "alt": "Fireworks, frame _R025309",
 "date": "2026-10-20T08:59:14+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025310",
@@ -7008,7 +7591,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025310.jpg",
 "alt": "Fireworks, frame _R025310",
 "date": "2026-10-20T08:59:13+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025311",
@@ -7020,7 +7604,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025311.jpg",
 "alt": "Fireworks, frame _R025311",
 "date": "2026-10-20T08:59:12+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025312",
@@ -7032,7 +7617,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025312.jpg",
 "alt": "Fireworks, frame _R025312",
 "date": "2026-10-20T08:59:11+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025313",
@@ -7044,7 +7630,8 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025313.jpg",
 "alt": "Fireworks, frame _R025313",
 "date": "2026-10-20T08:59:10+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 },
 {
 "uid": "kuro:yosokuro-r025314",
@@ -7056,6 +7643,7 @@ window.ON_ITEMS = [
 "full": "https://kuro.yoso.one/img/full/r025314.jpg",
 "alt": "Fireworks, frame _R025314",
 "date": "2026-10-20T08:59:09+09:00",
-"gone": false
+"gone": false,
+"backlog": false
 }
 ];

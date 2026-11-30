@@ -179,7 +179,7 @@
     // Removed pieces count too: they keep their place, without the link.
     var moon = ITEMS.filter(function (it) {
       var t = new Date(it.date);
-      if (isNaN(t) || t < from || (to && t > to) || have[it.link]) return false;
+      if (it.backlog || isNaN(t) || t < from || (to && t > to) || have[it.link]) return false;
       have[it.link] = true;
       return true;
     });

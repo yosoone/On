@@ -290,6 +290,9 @@ def gather(local):
             print(f"  {src['name']}: could not be read ({e}); keeping what was there")
             continue
         reached.add(key)
+        # The first time a site is read, everything already on it is older work (backlog):
+        # kept in the archive, but not added to an issue or posted in the feed.
+        first_read = not any(q["source"] == key for q in archive.values())
         seen = set()
         new = 0
         for p in pieces:
@@ -299,8 +302,10 @@ def gather(local):
             if old is None:
                 new += 1
             first_seen = old["first_seen"] if old else iso(NOW)
-            archive[uid] = {**p, "source": key, "first_seen": first_seen,
-                            "date": p["date"] or first_seen, "gone": False}
+            backlog = old.get("backlog", False) if old else first_read
+            keep = {k: old[k] for k in ("kept_image", "kept_full") if old and k in old}
+            archive[uid] = {**p, **keep, "source": key, "first_seen": first_seen,
+                            "date": p["date"] or first_seen, "gone": False, "backlog": backlog}
         for uid, p in archive.items():
             if p["source"] == key and uid not in seen:
                 p["gone"] = True
@@ -319,7 +324,7 @@ def write(archive):
     ARCHIVE.write_text(dump(archive), encoding="utf-8")
     items = sorted((dict(p, uid=uid) for uid, p in archive.items()),
                    key=lambda p: (p["date"], p["uid"]), reverse=True)
-    public = [{k: shown_copy(p).get(k, "") for k in ("uid", "source", "title", "link", "summary", "image", "full", "alt", "date", "gone")}
+    public = [{k: shown_copy(p).get(k, "") for k in ("uid", "source", "title", "link", "summary", "image", "full", "alt", "date", "gone", "backlog")}
               for p in items]
     sources = [{k: s[k] for k in ("key", "name", "kanji", "site")} for s in SOURCES]
     js = ("/* Made by build.py: do not edit by hand. */\n"
@@ -331,7 +336,7 @@ def write(archive):
     names = {s["key"]: s["name"] for s in SOURCES}
     picked, count = [], {}
     for p in items:
-        if p["gone"] or count.get(p["source"], 0) >= FEED_PER_SOURCE:
+        if p["gone"] or p.get("backlog") or count.get(p["source"], 0) >= FEED_PER_SOURCE:
             continue
         count[p["source"]] = count.get(p["source"], 0) + 1
         picked.append(p)
