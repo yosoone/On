@@ -409,26 +409,37 @@
     var pieces = issuePieces(is);
     draw(list, pieces);
 
-    // At the foot of every issue: the next issue, or, for the latest, when it comes.
+    // At the foot of every issue: the previous issue and the next one (for the latest,
+    // when the next comes).
     var nextBox = document.getElementById("next-issue");
     if (nextBox) {
-      var newer = ISSUES.filter(function (x) { return x.number > is.number; })
-        .sort(function (a, b) { return a.number - b.number; })[0];
-      var box;
-      if (newer) {
-        box = el("a", "issue-feature");
-        box.href = issueLink(newer);
-        box.appendChild(el("span", "issue-no", "Next issue · No. " + newer.number + (newer.date ? " · " + date(newer.date) : "")));
-        box.appendChild(el("h3", "issue-title", newer.title || "Issue " + newer.number));
-        box.appendChild(el("span", "piece-more", "Read the issue →"));
-      } else if (is.closes) {
+      var byNo = ISSUES.slice().sort(function (a, b) { return a.number - b.number; });
+      var at = byNo.indexOf(is), older = byNo[at - 1], newer = byNo[at + 1];
+      var cells = [];
+      function linkTo(x, label, cls) {
+        var box = el("a", "issue-feature " + cls);
+        box.href = issueLink(x);
+        box.appendChild(el("span", "issue-no", label + " · No. " + x.number + (x.date ? " · " + date(x.date) : "")));
+        box.appendChild(el("h3", "issue-title", x.title || "Issue " + x.number));
+        box.appendChild(el("span", "piece-more", cls === "prev" ? "← Read the issue" : "Read the issue →"));
+        return box;
+      }
+      if (older) cells.push(linkTo(older, "Previous issue", "prev"));
+      if (newer) cells.push(linkTo(newer, "Next issue", "next"));
+      else if (is.closes) {
         var nm = new Date(is.closes + "T12:00:00+09:00");
         nm.setDate(nm.getDate() + 1);
-        box = el("div", "issue-feature");
+        var box = el("div", "issue-feature next");
         box.appendChild(el("span", "issue-no", "Next issue"));
         box.appendChild(el("p", "issue-intro", "With the new moon, " + date(nm.toISOString().slice(0, 10)) + "."));
+        cells.push(box);
       }
-      if (box) { nextBox.replaceChildren(box); nextBox.hidden = false; }
+      if (cells.length) {
+        var row = el("div", "issue-nav");
+        cells.forEach(function (c) { row.appendChild(c); });
+        nextBox.replaceChildren(row);
+        nextBox.hidden = false;
+      }
     }
 
     var past = issuePieces(is, "past");
