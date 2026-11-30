@@ -618,3 +618,7 @@ footer nav{display:block}
 .piece.inline .piece-sign{font-size:1.15rem;line-height:1.75;letter-spacing:normal}
 @media print{html:is([data-page="issue"],[data-page="current"]) .piece.inline .piece-sign{font-size:10.5pt;line-height:1.8}}
 .piece-summary .piece-sig{color:var(--ink-soft)}
+
+/* Seen: the words under a picture are set in the body text of the written pieces */
+.piece.seen .piece-summary{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:400;font-size:1.15rem;line-height:1.75;letter-spacing:normal;color:var(--ink)}
+@media print{html:is([data-page="issue"],[data-page="current"]) .piece.seen .piece-summary{font-size:10.5pt;line-height:1.8}}

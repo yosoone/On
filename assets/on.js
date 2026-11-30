@@ -54,7 +54,7 @@
 
   function piece(it) {
     var s = source[it.source] || { name: it.source, kanji: "" };
-    var li = el("li", "piece" + (it.image ? "" : " text") + (it.gone ? " gone" : ""));
+    var li = el("li", "piece" + (it.image ? "" : " text") + (it.source === "pics" ? " seen" : "") + (it.gone ? " gone" : ""));
     li.dataset.uid = it.uid;
     var a = el("a");
     if (!it.gone) a.href = it.link;   // removed from its site: content stays, the link goes
