@@ -198,6 +198,76 @@ def read_posts(src, data):
     return found
 
 
+# ---- pictures in issues: On keeps its own copy ----
+# Every picture that belongs to an issue (listed in issues.js, or published during
+# the moon of issue No. 1 or later) is copied into data/kept/, so it stays in the
+# issue even after it is removed from its own site (Yoso, 30 November 2026).
+KEPT = HERE / "data" / "kept"
+
+
+def issue_scope():
+    """(windows, links): the moons of issues from No. 1 on, and every link listed in issues.js."""
+    text = (HERE / "assets" / "issues.js").read_text(encoding="utf-8")
+    text = re.sub(r"/\*.*?\*/", "", text, flags=re.S)        # drop the instructions comment
+    text = "\n".join(l for l in text.splitlines() if not l.strip().startswith("//"))
+    windows = []
+    for block in re.split(r"\n\s*\{\s*\n\s*number:", text)[1:]:
+        num = re.match(r"\s*(\d+)", block)
+        get = lambda k: (re.search(k + r':\s*"(\d{4}-\d{2}-\d{2})"', block) or [None, None])[1]
+        start, end = get("since") or get("opens"), get("closes")
+        if num and int(num.group(1)) >= 1 and start:
+            windows.append((datetime.fromisoformat(start + "T00:00:00+09:00"),
+                            datetime.fromisoformat((end or "2999-12-31") + "T23:59:59+09:00")))
+    links = set(re.findall(r'"(https://[^"\s]+)"', text))
+    return windows, links
+
+
+def keep_pictures(archive):
+    try:
+        windows, links = issue_scope()
+    except Exception as e:  # noqa: BLE001
+        print(f"  Keeping pictures: issues.js could not be read ({e})")
+        return
+    kept = 0
+    for uid, p in archive.items():
+        if not p.get("image") or p["source"] == "pics":     # Seen's pictures already live in On
+            continue
+        try:
+            t = datetime.fromisoformat(p["date"])
+        except (TypeError, ValueError):
+            t = None
+        if not (p["link"] in links or uid in links or (t and any(a <= t <= b for a, b in windows))):
+            continue
+        for field in ("image", "full"):
+            url = p.get(field) or ""
+            if not url.startswith("https://") or p.get("kept_" + field):
+                continue
+            name = re.sub(r"[^A-Za-z0-9._-]+", "-", url.split("://", 1)[1]).strip("-")
+            path = KEPT / p["source"] / name
+            if not path.exists():
+                if p.get("gone"):
+                    continue                     # too late: the original is already gone
+                try:
+                    data = fetch(url)
+                except Exception as e:  # noqa: BLE001
+                    print(f"  Could not keep {url} ({e})")
+                    continue
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(data)
+                kept += 1
+            p["kept_" + field] = SITE + path.relative_to(HERE).as_posix()
+    print(f"  Pictures in issues: {kept} new copy(ies) kept in data/kept/")
+
+
+def shown_copy(p):
+    """What the pages see: once a piece is removed from its site, On's own copy of its picture."""
+    q = dict(p)
+    if q.get("gone"):
+        q["image"] = q.get("kept_image") or q.get("kept_full") or q["image"]
+        q["full"] = q.get("kept_full") or q.get("kept_image") or q["full"]
+    return q
+
+
 def dump(archive):
     return json.dumps(archive, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
 
@@ -249,7 +319,7 @@ def write(archive):
     ARCHIVE.write_text(dump(archive), encoding="utf-8")
     items = sorted((dict(p, uid=uid) for uid, p in archive.items()),
                    key=lambda p: (p["date"], p["uid"]), reverse=True)
-    public = [{k: p.get(k, "") for k in ("uid", "source", "title", "link", "summary", "image", "full", "alt", "date", "gone")}
+    public = [{k: shown_copy(p).get(k, "") for k in ("uid", "source", "title", "link", "summary", "image", "full", "alt", "date", "gone")}
               for p in items]
     sources = [{k: s[k] for k in ("key", "name", "kanji", "site")} for s in SOURCES]
     js = ("/* Made by build.py: do not edit by hand. */\n"
@@ -306,6 +376,7 @@ def main():
     print("Gathering:")
     before = ARCHIVE.read_text(encoding="utf-8") if ARCHIVE.exists() else ""
     archive = gather(local)
+    keep_pictures(archive)
     if dump(archive) == before and (HERE / "assets" / "items.js").exists() and (HERE / "feed.xml").exists():
         print("Nothing new: the files are left as they were.")
         return
