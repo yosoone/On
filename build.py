@@ -58,6 +58,10 @@ TAGS = {
     "river":   ["Yoso", "River", "Poetry", "Mindfulness"],
     "pics":    ["Yoso", "Photography", "Japan", "Miyazaki"],
 }
+# Sites whose pieces join On only by hand (listed in issues.js): One's posts are
+# added to an issue when they belong there (Yoso, 30 November 2026). They are kept
+# in the archive, but not posted in the feed or added to issues by themselves.
+MANUAL_ONLY = {"vault"}
 FEED_ITEMS = 40          # pieces in On's own feed.xml
 FEED_PER_SOURCE = 12     # so one busy site cannot fill the feed
 SUMMARY_CHARS = 220
@@ -232,6 +236,8 @@ def keep_pictures(archive):
     for uid, p in archive.items():
         if not p.get("image") or p["source"] == "pics":     # Seen's pictures already live in On
             continue
+        if p["source"] in MANUAL_ONLY and p["link"] not in links and uid not in links:
+            continue
         try:
             t = datetime.fromisoformat(p["date"])
         except (TypeError, ValueError):
@@ -336,7 +342,7 @@ def write(archive):
     names = {s["key"]: s["name"] for s in SOURCES}
     picked, count = [], {}
     for p in items:
-        if p["gone"] or p.get("backlog") or count.get(p["source"], 0) >= FEED_PER_SOURCE:
+        if p["gone"] or p.get("backlog") or p["source"] in MANUAL_ONLY or count.get(p["source"], 0) >= FEED_PER_SOURCE:
             continue
         count[p["source"]] = count.get(p["source"], 0) + 1
         picked.append(p)
