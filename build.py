@@ -44,8 +44,8 @@ SOURCES = [
     {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/",
      "feed": "https://river.yoso.one/feed.xml"},
     # Pictures posted straight to On: pics/posts.json plus the photos beside it
-    # (NAME-s.jpg for the stream, NAME.jpg for the viewer). Kept in this repository.
-    {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/stream.html",
+    # (NAME-s.jpg for the page, NAME.jpg for the lightbox). Kept in this repository.
+    {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/",
      "posts": "pics/posts.json"},
 ]
 # Hashtags for each site's pieces in On's feed (the Fediverse posts made from it).

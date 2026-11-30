@@ -35,7 +35,6 @@ Sites it reads (set at the top of `build.py`):
 ## Files
 
 - `index.html`: the front page, always the latest issue. Its 'This moon so far' section fills itself with new work dated between the issue's `opens` and `closes`; 'Moons ago' holds work from the same moon in earlier years
-- `stream.html`: the whole stream, by site
 - `moons.html`: the year of moons, one old lunar year per page (`moons.html?y=2027`), with a **Print** button for one A4 landscape sheet
 - `issues.html`, `issue.html`: the list of issues and a single issue (`issue.html?n=1`)
 - Texts chosen for an issue are kept in the vault, one folder per issue: `Writings/On/` (see `_ On Issues.md` there)
