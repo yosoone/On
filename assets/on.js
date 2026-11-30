@@ -168,6 +168,8 @@
       };
     });
     // From No. 1 on; No. 0 (the beta) keeps the pieces chosen by hand.
+    // A piece removed from its site is removed from On too (Yoso, 30 November 2026).
+    listed = listed.filter(function (it) { return it.inline || !it.gone; });
     if ((key && key !== "pieces") || !issue.opens || issue.number < 1) return listed;
     var have = {};
     listed.forEach(function (it) { if (it.link) have[it.link] = true; });
