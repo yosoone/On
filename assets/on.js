@@ -8,7 +8,6 @@
   var ISSUES = (window.ON_ISSUES || []).slice().sort(function (a, b) { return b.number - a.number; });
   var PER_SOURCE = 8;      // in the 'All' view, so no one site fills the page
   var PAGE = 24;           // pieces per 'Show more' when one site is chosen
-  var MOON_PER_SOURCE = 6; // in an issue's 'This moon so far', per site
 
   var source = {};
   SOURCES.forEach(function (s) { source[s.key] = s; });
@@ -153,8 +152,11 @@
     return li;
   }
 
+  // An issue holds everything published during its moon, from every site, newest
+  // first: the pieces listed in issues.js plus all new work dated
+  // between its new moon (opens, or since) and the day before the next (closes).
   function issuePieces(issue, key) {
-    return (issue[key || "pieces"] || []).map(function (ref, i) {
+    var listed = (issue[key || "pieces"] || []).map(function (ref, i) {
       if (ref && typeof ref === "object" && ref.ref) {
         var found = byLink[ref.ref] || byUid[ref.ref];
         return found ? Object.assign({}, found, { note: ref.note, label: ref.label }) : { uid: ref.ref, source: "", title: ref.ref, link: ref.ref, summary: "", image: "", gone: true };
@@ -165,6 +167,21 @@
         image: "", alt: "", date: "", gone: true
       };
     });
+    // From No. 1 on; No. 0 (the beta) keeps the pieces chosen by hand.
+    if ((key && key !== "pieces") || !issue.opens || issue.number < 1) return listed;
+    var have = {};
+    listed.forEach(function (it) { if (it.link) have[it.link] = true; });
+    var from = new Date((issue.since || issue.opens) + "T00:00:00+09:00");
+    var to = issue.closes ? new Date(issue.closes + "T23:59:59+09:00") : null;
+    var moon = live.filter(function (it) {
+      var t = new Date(it.date);
+      return !isNaN(t) && t >= from && (!to || t <= to) && !have[it.link];
+    });
+    // Newest first (Yoso's choice, 30 November 2026); undated pieces lead.
+    return listed.concat(moon).map(function (it, i) { return [it, i]; }).sort(function (a, b) {
+      var x = a[0].date ? new Date(a[0].date).getTime() : Infinity, y = b[0].date ? new Date(b[0].date).getTime() : Infinity;
+      return (y - x) || a[1] - b[1];
+    }).map(function (pair) { return pair[0]; });
   }
 
   /* ---------- home: latest issue and the stream ---------- */
@@ -384,27 +401,6 @@
     }
     var pieces = issuePieces(is);
     draw(list, pieces);
-
-    // This moon so far: everything the sites publish between this issue's new moon
-    // and the next one fills in by itself, a few per site, newest first.
-    var moonSec = document.getElementById("moon-section");
-    if (moonSec && is.opens) {
-      var shownLinks = {};
-      pieces.forEach(function (it) { if (it.link) shownLinks[it.link] = true; });
-      var from = new Date((is.since || is.opens) + "T00:00:00+09:00");
-      var to = is.closes ? new Date(is.closes + "T23:59:59+09:00") : null;
-      var count = {};
-      var fresh = live.filter(function (it) {
-        var t = new Date(it.date);
-        if (isNaN(t) || t < from || (to && t > to) || shownLinks[it.link]) return false;
-        count[it.source] = (count[it.source] || 0) + 1;
-        return count[it.source] <= MOON_PER_SOURCE;
-      });
-      if (fresh.length) {
-        moonSec.hidden = false;
-        draw(document.getElementById("moon-pieces"), fresh);
-      }
-    }
 
     var past = issuePieces(is, "past");
     var pastSec = document.getElementById("past-section");
