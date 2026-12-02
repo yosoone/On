@@ -1,7 +1,865 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-11-30T13:49:08+09:00";
+window.ON_UPDATED = "2026-12-02T11:42:22+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/welcome",
+"source": "vault",
+"title": "Welcome",
+"link": "https://one.yoso.one/welcome",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Welcome",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/tamasii-kanji",
+"source": "vault",
+"title": "Tamasii 魂",
+"link": "https://one.yoso.one/tamasii-kanji",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Tamasii 魂",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/soul",
+"source": "vault",
+"title": "Soul",
+"link": "https://one.yoso.one/soul",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Soul",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/site-map",
+"source": "vault",
+"title": "Site Map",
+"link": "https://one.yoso.one/site-map",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Site Map",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-yohaku-and-ma",
+"source": "vault",
+"title": "8 Yohaku and Ma",
+"link": "https://one.yoso.one/shinsei-visual-language-yohaku-and-ma",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "8 Yohaku and Ma",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-water",
+"source": "vault",
+"title": "3 Water",
+"link": "https://one.yoso.one/shinsei-visual-language-water",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "3 Water",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-spray-mist-rain",
+"source": "vault",
+"title": "5 Spray, Mist, Rain",
+"link": "https://one.yoso.one/shinsei-visual-language-spray-mist-rain",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "5 Spray, Mist, Rain",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-sized-paper-and-silk",
+"source": "vault",
+"title": "6 Sized Paper and Silk",
+"link": "https://one.yoso.one/shinsei-visual-language-sized-paper-and-silk",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "6 Sized Paper and Silk",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-seal-or-no-seal",
+"source": "vault",
+"title": "10 Seal or No Seal",
+"link": "https://one.yoso.one/shinsei-visual-language-seal-or-no-seal",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "10 Seal or No Seal",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-placement-and-direction",
+"source": "vault",
+"title": "9 Placement and Direction",
+"link": "https://one.yoso.one/shinsei-visual-language-placement-and-direction",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "9 Placement and Direction",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-ink-tone",
+"source": "vault",
+"title": "2 Ink Tone",
+"link": "https://one.yoso.one/shinsei-visual-language-ink-tone",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "2 Ink Tone",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-gold-and-indigo",
+"source": "vault",
+"title": "7 Gold and Indigo",
+"link": "https://one.yoso.one/shinsei-visual-language-gold-and-indigo",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "7 Gold and Indigo",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-chart",
+"source": "vault",
+"title": "_Visual Language Chart",
+"link": "https://one.yoso.one/shinsei-visual-language-chart",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "_Visual Language Chart",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-brushstroke-trace",
+"source": "vault",
+"title": "1 Brushstroke - Trace",
+"link": "https://one.yoso.one/shinsei-visual-language-brushstroke-trace",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "1 Brushstroke - Trace",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-visual-language-absorbent-washi",
+"source": "vault",
+"title": "4 Absorbent Washi",
+"link": "https://one.yoso.one/shinsei-visual-language-absorbent-washi",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "4 Absorbent Washi",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-your-mind-is-your-home",
+"source": "vault",
+"title": "Your Mind is your home",
+"link": "https://one.yoso.one/river-your-mind-is-your-home",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Your Mind is your home",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-with-each-blossom",
+"source": "vault",
+"title": "With each blossom",
+"link": "https://one.yoso.one/river-with-each-blossom",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "With each blossom",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-winds-natural-soul",
+"source": "vault",
+"title": "Wind’s Natural Soul",
+"link": "https://one.yoso.one/river-winds-natural-soul",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Wind’s Natural Soul",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-to-feel-with-open-eyes",
+"source": "vault",
+"title": "To feel with open eyes",
+"link": "https://one.yoso.one/river-to-feel-with-open-eyes",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "To feel with open eyes",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-to-each-cell",
+"source": "vault",
+"title": "To each cell",
+"link": "https://one.yoso.one/river-to-each-cell",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "To each cell",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-there-is-no-greater-shock-in-life-than-birth",
+"source": "vault",
+"title": "There is no greater shock in life than birth",
+"link": "https://one.yoso.one/river-there-is-no-greater-shock-in-life-than-birth",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "There is no greater shock in life than birth",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-there-is-a-time-in-the-day",
+"source": "vault",
+"title": "There is a time in the day",
+"link": "https://one.yoso.one/river-there-is-a-time-in-the-day",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "There is a time in the day",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-the-spring-awakes",
+"source": "vault",
+"title": "The spring awakes",
+"link": "https://one.yoso.one/river-the-spring-awakes",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The spring awakes",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-the-light-reveals-the-shadows-of-the-ego",
+"source": "vault",
+"title": "The light reveals the shadows of the ego",
+"link": "https://one.yoso.one/river-the-light-reveals-the-shadows-of-the-ego",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The light reveals the shadows of the ego",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-submissiveness",
+"source": "vault",
+"title": "Submissiveness",
+"link": "https://one.yoso.one/river-submissiveness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Submissiveness",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-spring-energy",
+"source": "vault",
+"title": "Spring Energy",
+"link": "https://one.yoso.one/river-spring-energy",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Spring Energy",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-present-mindful-now",
+"source": "vault",
+"title": "Present, mindful now",
+"link": "https://one.yoso.one/river-present-mindful-now",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Present, mindful now",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-life-itself",
+"source": "vault",
+"title": "Life itself",
+"link": "https://one.yoso.one/river-life-itself",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Life itself",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-kind-loving-love",
+"source": "vault",
+"title": "Kind loving love",
+"link": "https://one.yoso.one/river-kind-loving-love",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Kind loving love",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-in-modern-times",
+"source": "vault",
+"title": "In modern times",
+"link": "https://one.yoso.one/river-in-modern-times",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "In modern times",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-i-surrender-to-the-flow",
+"source": "vault",
+"title": "I surrender to the flow",
+"link": "https://one.yoso.one/river-i-surrender-to-the-flow",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "I surrender to the flow",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-i-dedicate-my-breath",
+"source": "vault",
+"title": "I Dedicate my breath",
+"link": "https://one.yoso.one/river-i-dedicate-my-breath",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "I Dedicate my breath",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-heal-yourself-to-heal-others",
+"source": "vault",
+"title": "Heal yourself to heal others",
+"link": "https://one.yoso.one/river-heal-yourself-to-heal-others",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Heal yourself to heal others",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-first-love-then-form",
+"source": "vault",
+"title": "First Love, Then Form",
+"link": "https://one.yoso.one/river-first-love-then-form",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "First Love, Then Form",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-finally-a-voice",
+"source": "vault",
+"title": "Finally, a voice",
+"link": "https://one.yoso.one/river-finally-a-voice",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Finally, a voice",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-eternal-wisdom",
+"source": "vault",
+"title": "Eternal wisdom",
+"link": "https://one.yoso.one/river-eternal-wisdom",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Eternal wisdom",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-do-not-love-love",
+"source": "vault",
+"title": "Do not love Love",
+"link": "https://one.yoso.one/river-do-not-love-love",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Do not love Love",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-do-not-judge-your-experiences",
+"source": "vault",
+"title": "Do not judge your experiences",
+"link": "https://one.yoso.one/river-do-not-judge-your-experiences",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Do not judge your experiences",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-breathe-in",
+"source": "vault",
+"title": "Breathe in",
+"link": "https://one.yoso.one/river-breathe-in",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Breathe in",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-being-one",
+"source": "vault",
+"title": "Being One",
+"link": "https://one.yoso.one/river-being-one",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Being One",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-before-reaching-the-shore",
+"source": "vault",
+"title": "Before reaching the shore",
+"link": "https://one.yoso.one/river-before-reaching-the-shore",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Before reaching the shore",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-a-quiet-river",
+"source": "vault",
+"title": "A quiet river",
+"link": "https://one.yoso.one/river-a-quiet-river",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "A quiet river",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/mind-unique-notes-index",
+"source": "vault",
+"title": "_Mind Unique Notes Index",
+"link": "https://one.yoso.one/mind-unique-notes-index",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "_Mind Unique Notes Index",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/koan-or-haiku",
+"source": "vault",
+"title": "Koan or Haiku",
+"link": "https://one.yoso.one/koan-or-haiku",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Koan or Haiku",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/how-humans-rewrite-their-own-memories",
+"source": "vault",
+"title": "How Humans Rewrite Their Own Memories",
+"link": "https://one.yoso.one/how-humans-rewrite-their-own-memories",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "How Humans Rewrite Their Own Memories",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/haiku-submissiveness",
+"source": "vault",
+"title": "Haiku-Submissiveness",
+"link": "https://one.yoso.one/haiku-submissiveness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Haiku-Submissiveness",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/haiku",
+"source": "vault",
+"title": "Haiku",
+"link": "https://one.yoso.one/haiku",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Haiku",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/further-reading-self",
+"source": "vault",
+"title": "Further Reading, Self",
+"link": "https://one.yoso.one/further-reading-self",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Further Reading, Self",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/breath-quotes",
+"source": "vault",
+"title": "Breath Quotes",
+"link": "https://one.yoso.one/breath-quotes",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Breath Quotes",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/breath",
+"source": "vault",
+"title": "Breath",
+"link": "https://one.yoso.one/breath",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Breath",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/aphorisms",
+"source": "vault",
+"title": "Aphorisms",
+"link": "https://one.yoso.one/aphorisms",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Aphorisms",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Subtle+Body/Subtle+Body+Across+Traditions",
+"source": "vault",
+"title": "Subtle Body Across Traditions",
+"link": "https://one.yoso.one/Studies/Subtle+Body/Subtle+Body+Across+Traditions",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Subtle Body Across Traditions",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Mind/Sources/The+Seeking+Mind+and+Its+Patterns",
+"source": "vault",
+"title": "The Seeking Mind and Its Patterns",
+"link": "https://one.yoso.one/Studies/Mind/Sources/The+Seeking+Mind+and+Its+Patterns",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Seeking Mind and Its Patterns",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Mind/Sources/The+Embodied+Mind",
+"source": "vault",
+"title": "The Embodied Mind",
+"link": "https://one.yoso.one/Studies/Mind/Sources/The+Embodied+Mind",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Embodied Mind",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Mind/Sources/Dzogchen+Pointing+Out+with+TULKU+URGYEN+as+told+by+Erik+Pema+Kunsang%2C+Transpript+Extract",
+"source": "vault",
+"title": "Dzogchen Pointing Out with TULKU URGYEN as told by Erik Pema Kunsang, Transpript Extract",
+"link": "https://one.yoso.one/Studies/Mind/Sources/Dzogchen+Pointing+Out+with+TULKU+URGYEN+as+told+by+Erik+Pema+Kunsang%2C+Transpript+Extract",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dzogchen Pointing Out with TULKU URGYEN as told by Erik Pema Kunsang, Transpript Extract",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Mind/Sources/Dhyana+-+Home+with+Dzongsar+Khyentse+Rinpoche+-+Transcript",
+"source": "vault",
+"title": "Dhyana - Home with Dzongsar Khyentse Rinpoche - Transcript",
+"link": "https://one.yoso.one/Studies/Mind/Sources/Dhyana+-+Home+with+Dzongsar+Khyentse+Rinpoche+-+Transcript",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dhyana - Home with Dzongsar Khyentse Rinpoche - Transcript",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Japan/Origin+of+the+Japanese+Spirit",
+"source": "vault",
+"title": "Origin of the Japanese Spirit",
+"link": "https://one.yoso.one/Studies/Japan/Origin+of+the+Japanese+Spirit",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Origin of the Japanese Spirit",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/Rinzai+Zen/How+to+Practice+Zazen+-+Isobe+R%C5%8Dshi",
+"source": "vault",
+"title": "How to Practice Zazen - Isobe Rōshi",
+"link": "https://one.yoso.one/Studies/Buddhism/Zen/Rinzai+Zen/How+to+Practice+Zazen+-+Isobe+R%C5%8Dshi",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "How to Practice Zazen - Isobe Rōshi",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Buddhism/Zen/Rinzai+Zen/Guided+by+Oneself+-+Isobe+R%C5%8Dshi",
+"source": "vault",
+"title": "Guided by Oneself - Isobe Rōshi",
+"link": "https://one.yoso.one/Studies/Buddhism/Zen/Rinzai+Zen/Guided+by+Oneself+-+Isobe+R%C5%8Dshi",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Guided by Oneself - Isobe Rōshi",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Practice/Compassion",
+"source": "vault",
+"title": "Compassion",
+"link": "https://one.yoso.one/Practice/Compassion",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Compassion",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Practice/Breath/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
+"source": "vault",
+"title": "Breathing Exercises - Techniques and Evidence",
+"link": "https://one.yoso.one/Practice/Breath/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Breathing Exercises - Techniques and Evidence",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Practice/Breath/Sources/Breath+Retention+in+Contemplative+Practice",
+"source": "vault",
+"title": "Breath Retention in Contemplative Practice",
+"link": "https://one.yoso.one/Practice/Breath/Sources/Breath+Retention+in+Contemplative+Practice",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Breath Retention in Contemplative Practice",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Unique+Notes/2026-11-29-liquid-mirror",
+"source": "vault",
+"title": "2026-11-29-liquid-mirror",
+"link": "https://one.yoso.one/Other/Unique+Notes/2026-11-29-liquid-mirror",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "2026-11-29-liquid-mirror",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Nodes/How+Your+Ego+Creates+Conflict+-+Eckhart+Tolle+Transcript",
+"source": "vault",
+"title": "How Your Ego Creates Conflict - Eckhart Tolle Transcript",
+"link": "https://one.yoso.one/Other/Nodes/How+Your+Ego+Creates+Conflict+-+Eckhart+Tolle+Transcript",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "How Your Ego Creates Conflict - Eckhart Tolle Transcript",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Nodes/Economy+of+genocide",
+"source": "vault",
+"title": "Economy of genocide",
+"link": "https://one.yoso.one/Other/Nodes/Economy+of+genocide",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Economy of genocide",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Nodes/Dogen+Zenji",
+"source": "vault",
+"title": "Dogen Zenji",
+"link": "https://one.yoso.one/Other/Nodes/Dogen+Zenji",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dogen Zenji",
+"date": "2026-12-02T11:42:22+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/unite-in-kokoro",
 "source": "vault",
@@ -96,12 +954,12 @@ window.ON_ITEMS = [
 {
 "uid": "vault:https://one.yoso.one/kokoro",
 "source": "vault",
-"title": "Kokoro 心  -  Index",
+"title": "Kokoro 心",
 "link": "https://one.yoso.one/kokoro",
 "summary": "",
 "image": "",
 "full": "",
-"alt": "Kokoro 心  -  Index",
+"alt": "Kokoro 心",
 "date": "2026-11-30T13:41:47+09:00",
 "gone": false,
 "backlog": true
@@ -272,7 +1130,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Your Mind is your home",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -298,7 +1156,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "With each blossom",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -311,7 +1169,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wind’s Natural Soul",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1169,7 +2027,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To feel with open eyes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1182,7 +2040,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "To each cell",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1195,7 +2053,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "There is no greater shock in life than birth",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1208,7 +2066,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "There is a time in the day",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1221,7 +2079,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The spring awakes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1234,7 +2092,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The light reveals the shadows of the ego",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1247,7 +2105,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Submissiveness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1260,7 +2118,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Spring Energy",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1273,7 +2131,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Present, mindful now",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1299,7 +2157,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Life itself",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1325,7 +2183,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kind loving love",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1338,7 +2196,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "In modern times",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1351,7 +2209,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I surrender to the flow",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1364,7 +2222,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "I Dedicate my breath",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1377,7 +2235,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Heal yourself to heal others",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1390,7 +2248,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "First Love, Then Form",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1403,7 +2261,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Finally, a voice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1416,7 +2274,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Eternal wisdom",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1442,7 +2300,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not love Love",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1455,7 +2313,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Do not judge your experiences",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1468,7 +2326,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathe in",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1494,7 +2352,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Being One",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1507,7 +2365,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Before reaching the shore",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1533,7 +2391,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A quiet river",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1689,7 +2547,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Welcome",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1767,7 +2625,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Origin of the Japanese Spirit",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1780,7 +2638,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Mind Unique Notes Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1793,7 +2651,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Embodied Mind",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1806,7 +2664,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Subtle Body Across Traditions",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1819,7 +2677,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Seeking Mind and Its Patterns",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1832,7 +2690,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "How Humans Rewrite Their Own Memories",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1845,7 +2703,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Further Reading, Self",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1858,7 +2716,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dzogchen Pointing Out with TULKU URGYEN as told by Erik Pema Kunsang, Transpript Extract",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1871,7 +2729,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dhyana - Home with Dzongsar Khyentse Rinpoche - Transcript",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1884,7 +2742,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Chinese Subtle Body-1",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -1897,7 +2755,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Ja 463 The Birth Story about (the Wise Mariner) Suppāraka (11s)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2664,7 +3522,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Compassion",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2781,7 +3639,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Visual Language Chart",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2794,7 +3652,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "9 Placement and Direction",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2807,7 +3665,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "8 Yohaku and Ma",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2820,7 +3678,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "7 Gold and Indigo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2833,7 +3691,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "6 Sized Paper and Silk",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2846,7 +3704,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "5 Spray, Mist, Rain",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2859,7 +3717,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "4 Absorbent Washi",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2872,7 +3730,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "3 Water",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2885,7 +3743,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "2 Ink Tone",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2898,7 +3756,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "10 Seal or No Seal",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -2911,7 +3769,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "1 Brushstroke - Trace",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3912,7 +4770,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breath",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3925,7 +4783,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathing Exercises - Techniques and Evidence",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3938,7 +4796,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breath Retention in Contemplative Practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3951,7 +4809,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Haiku-Submissiveness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3964,7 +4822,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breath",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4276,7 +5134,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Index 1",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4660,7 +5518,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t294",
 "source": "river",
 "title": "Dragon Chest",
-"link": "https://river.yoso.one/#t294",
+"link": "https://river.yoso.one/t/294/",
 "summary": "New moon rising —\nthe dragon they came to slay,\nasleep in his chest\nYoso",
 "image": "",
 "full": "",
@@ -4673,7 +5531,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t318",
 "source": "river",
 "title": "Listen",
-"link": "https://river.yoso.one/#t318",
+"link": "https://river.yoso.one/t/318/",
 "summary": "At the gates of consciousness,\nlisten.\nYoso",
 "image": "",
 "full": "",
@@ -4686,7 +5544,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t321",
 "source": "river",
 "title": "Swallow the flesh",
-"link": "https://river.yoso.one/#t321",
+"link": "https://river.yoso.one/t/321/",
 "summary": "To recognise the desires\nthat feed our needs.\nTo bite the apple,\nto swallow the flesh.\nYoso",
 "image": "",
 "full": "",
@@ -4699,7 +5557,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t320",
 "source": "river",
 "title": "Open my chest",
-"link": "https://river.yoso.one/#t320",
+"link": "https://river.yoso.one/t/320/",
 "summary": "Open my chest,\nsutures of a past reality.\nReveal the mask\nand set me free.\nYoso",
 "image": "",
 "full": "",
@@ -4998,7 +5856,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t111",
 "source": "river",
 "title": "Mind the gap",
-"link": "https://river.yoso.one/#t111",
+"link": "https://river.yoso.one/t/111/",
 "summary": "The space between thoughts,\nthe gap between each breath.\nEver closer to death.\nYoso",
 "image": "",
 "full": "",
@@ -5011,7 +5869,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t112",
 "source": "river",
 "title": "The bow",
-"link": "https://river.yoso.one/#t112",
+"link": "https://river.yoso.one/t/112/",
 "summary": "The gift of presence,\nthat honours your essence.\nYoso",
 "image": "",
 "full": "",
@@ -5024,7 +5882,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t113",
 "source": "river",
 "title": "Harvest moon",
-"link": "https://river.yoso.one/#t113",
+"link": "https://river.yoso.one/t/113/",
 "summary": "Harvest moon,\nbright in the East,\nbefore dawn, a cold wind.\nYoso",
 "image": "",
 "full": "",
@@ -5037,7 +5895,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t114",
 "source": "river",
 "title": "Intention",
-"link": "https://river.yoso.one/#t114",
+"link": "https://river.yoso.one/t/114/",
 "summary": "Cultivate intention,\nas seeds that feed your imagination.\nYoso",
 "image": "",
 "full": "",
@@ -5050,7 +5908,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t69",
 "source": "river",
 "title": "The vow",
-"link": "https://river.yoso.one/#t69",
+"link": "https://river.yoso.one/t/69/",
 "summary": "With each blossom,\nI vow to dedicate myself to the prosperity and harmony of sentience.\nYoso",
 "image": "",
 "full": "",
@@ -5063,7 +5921,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t64",
 "source": "river",
 "title": "Thank you",
-"link": "https://river.yoso.one/#t64",
+"link": "https://river.yoso.one/t/64/",
 "summary": "Thank you for always being by my side.\nWith you, my heart flows like a tranquil river.\nYoso",
 "image": "",
 "full": "",
@@ -5076,7 +5934,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t54",
 "source": "river",
 "title": "A voice",
-"link": "https://river.yoso.one/#t54",
+"link": "https://river.yoso.one/t/54/",
 "summary": "Finally, a voice.\nAll is light,\nTo those who awake.\nYoso",
 "image": "",
 "full": "",
@@ -5089,7 +5947,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t55",
 "source": "river",
 "title": "Do not judge",
-"link": "https://river.yoso.one/#t55",
+"link": "https://river.yoso.one/t/55/",
 "summary": "Do not judge your experiences,\nunion of presence, past and future;\nAll there is is now.\nYoso",
 "image": "",
 "full": "",
@@ -5102,7 +5960,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t102",
 "source": "river",
 "title": "What is the time",
-"link": "https://river.yoso.one/#t102",
+"link": "https://river.yoso.one/t/102/",
 "summary": "There is a time in the day,\nwhen the sun watches the moon;\nWhat is the time?\nYoso",
 "image": "",
 "full": "",
@@ -5115,7 +5973,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t19",
 "source": "river",
 "title": "Above knowledge",
-"link": "https://river.yoso.one/#t19",
+"link": "https://river.yoso.one/t/19/",
 "summary": "Above knowledge, integrity,\nbeyond judgement,\nawakening.\nYoso",
 "image": "",
 "full": "",
@@ -5128,7 +5986,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t106",
 "source": "river",
 "title": "Shadows",
-"link": "https://river.yoso.one/#t106",
+"link": "https://river.yoso.one/t/106/",
 "summary": "The light reveals the shadows of the ego.\nYoso",
 "image": "",
 "full": "",
@@ -5141,7 +5999,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t50",
 "source": "river",
 "title": "Intrinsic wisdom",
-"link": "https://river.yoso.one/#t50",
+"link": "https://river.yoso.one/t/50/",
 "summary": "Intrinsic wisdom,\nif only we listened.\nYoso",
 "image": "",
 "full": "",
@@ -6649,7 +7507,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t0",
 "source": "river",
 "title": "A quiet sea of abstraction",
-"link": "https://river.yoso.one/#t0",
+"link": "https://river.yoso.one/t/0/",
 "summary": "Before reaching the shore,\nin the quiet sea of abstraction;\nseize the mind.\nYoso",
 "image": "",
 "full": "",
@@ -6662,7 +7520,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t1",
 "source": "river",
 "title": "To feel with opened eyes",
-"link": "https://river.yoso.one/#t1",
+"link": "https://river.yoso.one/t/1/",
 "summary": "To feel with opened eyes,\nto listen with the heart,\nto speak with truth.\nYoso",
 "image": "",
 "full": "",
@@ -6675,7 +7533,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t2",
 "source": "river",
 "title": "Wind’s natural soul",
-"link": "https://river.yoso.one/#t2",
+"link": "https://river.yoso.one/t/2/",
 "summary": "Wind’s natural soul…\nLeading me into the unknown…\nTranscendental flow.\nYoso",
 "image": "",
 "full": "",
@@ -6688,7 +7546,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t3",
 "source": "river",
 "title": "Breathe in",
-"link": "https://river.yoso.one/#t3",
+"link": "https://river.yoso.one/t/3/",
 "summary": "Breathe in…\nBreathe out…\nThe energy that connects all forms…\nInfinite chains of chemical reactions…\nTrillions of cells living within…\nWhat am I?\nYoso",
 "image": "",
 "full": "",
@@ -6701,7 +7559,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t4",
 "source": "river",
 "title": "Kind loving love",
-"link": "https://river.yoso.one/#t4",
+"link": "https://river.yoso.one/t/4/",
 "summary": "Kind loving love,\nKind loving love,\nKind loving love.\nYoso",
 "image": "",
 "full": "",
@@ -6714,7 +7572,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t5",
 "source": "river",
 "title": "Submissiveness",
-"link": "https://river.yoso.one/#t5",
+"link": "https://river.yoso.one/t/5/",
 "summary": "Submissiveness,\nalien to the shining soul,\nbreathing union is.\nYoso",
 "image": "",
 "full": "",
@@ -6727,7 +7585,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t6",
 "source": "river",
 "title": "I surrender to the flow",
-"link": "https://river.yoso.one/#t6",
+"link": "https://river.yoso.one/t/6/",
 "summary": "I surrender to the flow…\nReaching the depths of my heart…\nUnion’s Embrace.\nYoso",
 "image": "",
 "full": "",
@@ -6740,7 +7598,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t7",
 "source": "river",
 "title": "Spring energy",
-"link": "https://river.yoso.one/#t7",
+"link": "https://river.yoso.one/t/7/",
 "summary": "Spring energy,\nblessing our hearts with auspicious light.\nEach blossom, a vow of harmony.\nWith gratitude, I am humbled by your transience.\nYoso",
 "image": "",
 "full": "",
@@ -6766,7 +7624,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t18",
 "source": "river",
 "title": "Present, mindful now",
-"link": "https://river.yoso.one/#t18",
+"link": "https://river.yoso.one/t/18/",
 "summary": "Present, mindful now.\nPeaceful heart, a quiet mind.\nHarmony’s embrace.\nYoso",
 "image": "",
 "full": "",
@@ -6779,7 +7637,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t20",
 "source": "river",
 "title": "Boundless",
-"link": "https://river.yoso.one/#t20",
+"link": "https://river.yoso.one/t/20/",
 "summary": "Hands in prayer,\nI bow respectfully to each cell in my body,\nand to the life in you.\nYoso",
 "image": "",
 "full": "",
@@ -6792,7 +7650,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t21",
 "source": "river",
 "title": "The other",
-"link": "https://river.yoso.one/#t21",
+"link": "https://river.yoso.one/t/21/",
 "summary": "Heal yourself to heal others,\nheal others to heal yourself.\nThere is no other.\nYoso",
 "image": "",
 "full": "",
@@ -6805,7 +7663,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t22",
 "source": "river",
 "title": "First love, then form",
-"link": "https://river.yoso.one/#t22",
+"link": "https://river.yoso.one/t/22/",
 "summary": "First love, then form.\nYoso",
 "image": "",
 "full": "",
@@ -6818,7 +7676,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t23",
 "source": "river",
 "title": "Death is clemency",
-"link": "https://river.yoso.one/#t23",
+"link": "https://river.yoso.one/t/23/",
 "summary": "There is no greater shock in life than birth,\nunable to survive alone,\nwe invest in independence.\nDeath is clemency.\nYoso",
 "image": "",
 "full": "",
@@ -6831,7 +7689,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t24",
 "source": "river",
 "title": "Flirt",
-"link": "https://river.yoso.one/#t24",
+"link": "https://river.yoso.one/t/24/",
 "summary": "Flirting with death…\nThere is no presence without breath.\nYoso",
 "image": "",
 "full": "",
@@ -6844,7 +7702,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t25",
 "source": "river",
 "title": "Modern times",
-"link": "https://river.yoso.one/#t25",
+"link": "https://river.yoso.one/t/25/",
 "summary": "Scanning for knowledge,\nseeking distractions,\nfearing impulse.\nYoso",
 "image": "",
 "full": "",
@@ -6870,7 +7728,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t27",
 "source": "river",
 "title": "One",
-"link": "https://river.yoso.one/#t27",
+"link": "https://river.yoso.one/t/27/",
 "summary": "Becoming One.\nBeing One.\nAll is One.\nYoso",
 "image": "",
 "full": "",
@@ -6909,7 +7767,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t30",
 "source": "river",
 "title": "Do not",
-"link": "https://river.yoso.one/#t30",
+"link": "https://river.yoso.one/t/30/",
 "summary": "Do not love Love,\nbe love,\nsimply love.\nYoso",
 "image": "",
 "full": "",
@@ -6922,7 +7780,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t31",
 "source": "river",
 "title": "The spring awakes",
-"link": "https://river.yoso.one/#t31",
+"link": "https://river.yoso.one/t/31/",
 "summary": "The spring awakens,\ngolden heart,\npure Consciousness.\nYoso",
 "image": "",
 "full": "",
@@ -6935,7 +7793,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t32",
 "source": "river",
 "title": "Your mind is your home",
-"link": "https://river.yoso.one/#t32",
+"link": "https://river.yoso.one/t/32/",
 "summary": "Your mind is your home.\nBring it light,\nbring it air,\nbring it love,\nbring it you.\nYoso",
 "image": "",
 "full": "",
@@ -6948,7 +7806,7 @@ window.ON_ITEMS = [
 "uid": "river:river-t33",
 "source": "river",
 "title": "Fragments",
-"link": "https://river.yoso.one/#t33",
+"link": "https://river.yoso.one/t/33/",
 "summary": "Fragments of consciousness?\nBreathing harmony.\nYoso",
 "image": "",
 "full": "",
