@@ -1,7 +1,566 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-02T11:42:22+09:00";
+window.ON_UPDATED = "2026-12-03T16:31:29+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/yuasa-yasuo",
+"source": "vault",
+"title": "Yuasa Yasuo",
+"link": "https://one.yoso.one/yuasa-yasuo",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Yuasa Yasuo",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/way-of-the-ink",
+"source": "vault",
+"title": "Way of the ink",
+"link": "https://one.yoso.one/way-of-the-ink",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Way of the ink",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/vimalakirti-sutra",
+"source": "vault",
+"title": "Vimalakirti Sutra",
+"link": "https://one.yoso.one/vimalakirti-sutra",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Vimalakirti Sutra",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-tattoo-journey-v02",
+"source": "vault",
+"title": "The Tattoo Journey V 02 - Uncomplete See Scriv",
+"link": "https://one.yoso.one/the-tattoo-journey-v02",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Tattoo Journey V 02 - Uncomplete See Scriv",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-tattoo-journey",
+"source": "vault",
+"title": "The Tattoo Journey",
+"link": "https://one.yoso.one/the-tattoo-journey",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Tattoo Journey",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-role-of-the-artist",
+"source": "vault",
+"title": "The Role of the artist",
+"link": "https://one.yoso.one/the-role-of-the-artist",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Role of the artist",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-bodhisattva-vows",
+"source": "vault",
+"title": "The Bodhisattva Vows",
+"link": "https://one.yoso.one/the-bodhisattva-vows",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Bodhisattva Vows",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-baskets-display-origins-of-om-mani-padme-hum",
+"source": "vault",
+"title": "The Basket's Display The Origins of Om Mani Padme Hum",
+"link": "https://one.yoso.one/the-baskets-display-origins-of-om-mani-padme-hum",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Basket's Display The Origins of Om Mani Padme Hum",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/tattoo-testimonials",
+"source": "vault",
+"title": "Testimonials",
+"link": "https://one.yoso.one/tattoo-testimonials",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Testimonials",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/tattoo-new-concept",
+"source": "vault",
+"title": "Tattoo new concept",
+"link": "https://one.yoso.one/tattoo-new-concept",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Tattoo new concept",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/tattoo-haiku",
+"source": "vault",
+"title": "Tattoo_Haiku_260614",
+"link": "https://one.yoso.one/tattoo-haiku",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Tattoo_Haiku_260614",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/tattoo",
+"source": "vault",
+"title": "Tattoo",
+"link": "https://one.yoso.one/tattoo",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Tattoo",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/subtle-body-across-traditions",
+"source": "vault",
+"title": "Subtle Body Across Traditions",
+"link": "https://one.yoso.one/subtle-body-across-traditions",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Subtle Body Across Traditions",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/shinsei-rebirth",
+"source": "vault",
+"title": "Shinsei",
+"link": "https://one.yoso.one/shinsei-rebirth",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Shinsei",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/secondary-nature",
+"source": "vault",
+"title": "Secondary Nature - The Made World and the Body",
+"link": "https://one.yoso.one/secondary-nature",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Secondary Nature - The Made World and the Body",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/river-the-bow",
+"source": "vault",
+"title": "The bow",
+"link": "https://one.yoso.one/river-the-bow",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The bow",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/rhythm-media-and-the-human-body",
+"source": "vault",
+"title": "Rhythm, Media and the Human Body",
+"link": "https://one.yoso.one/rhythm-media-and-the-human-body",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Rhythm, Media and the Human Body",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/reiki",
+"source": "vault",
+"title": "Reiki",
+"link": "https://one.yoso.one/reiki",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Reiki",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/privacy-and-the-safe-space",
+"source": "vault",
+"title": "Privacy and the Safe Space",
+"link": "https://one.yoso.one/privacy-and-the-safe-space",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Privacy and the Safe Space",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/palm-healing",
+"source": "vault",
+"title": "Palm Healing",
+"link": "https://one.yoso.one/palm-healing",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Palm Healing",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/omoto",
+"source": "vault",
+"title": "Ōmoto 大本",
+"link": "https://one.yoso.one/omoto",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Ōmoto 大本",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/om-mani-padme-hum-meaning",
+"source": "vault",
+"title": "What Om Mani Padme Hum Means?",
+"link": "https://one.yoso.one/om-mani-padme-hum-meaning",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "What Om Mani Padme Hum Means?",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/morning-practice",
+"source": "vault",
+"title": "Morning Practice",
+"link": "https://one.yoso.one/morning-practice",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Morning Practice",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/mindfulness-meditation-and-sleep",
+"source": "vault",
+"title": "Mindfulness Meditation and Sleep",
+"link": "https://one.yoso.one/mindfulness-meditation-and-sleep",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Mindfulness Meditation and Sleep",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/mindfulness",
+"source": "vault",
+"title": "Mindfulness",
+"link": "https://one.yoso.one/mindfulness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Mindfulness",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/mikao-usui",
+"source": "vault",
+"title": "0a Usui Sensei",
+"link": "https://one.yoso.one/mikao-usui",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "0a Usui Sensei",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/mani-mantra",
+"source": "vault",
+"title": "mani mantra",
+"link": "https://one.yoso.one/mani-mantra",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "mani mantra",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/kougenji-mind",
+"source": "vault",
+"title": "2026-11-21-kougenji-mind",
+"link": "https://one.yoso.one/kougenji-mind",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "2026-11-21-kougenji-mind",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/kougenji",
+"source": "vault",
+"title": "Kougenji",
+"link": "https://one.yoso.one/kougenji",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Kougenji",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/kaji-kito",
+"source": "vault",
+"title": "kaji kito",
+"link": "https://one.yoso.one/kaji-kito",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "kaji kito",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/index",
+"source": "vault",
+"title": "Index",
+"link": "https://one.yoso.one/index",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Index",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/evening-e-readers-and-sleep",
+"source": "vault",
+"title": "Evening E-Readers and Sleep",
+"link": "https://one.yoso.one/evening-e-readers-and-sleep",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Evening E-Readers and Sleep",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/daily-ritual",
+"source": "vault",
+"title": "Daily Ritual",
+"link": "https://one.yoso.one/daily-ritual",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Daily Ritual",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/compassion-practice",
+"source": "vault",
+"title": "Compassion",
+"link": "https://one.yoso.one/compassion-practice",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Compassion",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/circadian-rhythm-and-natural-light",
+"source": "vault",
+"title": "Circadian Rhythm and Natural Light",
+"link": "https://one.yoso.one/circadian-rhythm-and-natural-light",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Circadian Rhythm and Natural Light",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/breath-retention-in-contemplative-practice",
+"source": "vault",
+"title": "Breath Retention in Contemplative Practice",
+"link": "https://one.yoso.one/breath-retention-in-contemplative-practice",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Breath Retention in Contemplative Practice",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/bodhicitta",
+"source": "vault",
+"title": "Bodhicitta",
+"link": "https://one.yoso.one/bodhicitta",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Bodhicitta",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/bed-stretch",
+"source": "vault",
+"title": "Bed stretch",
+"link": "https://one.yoso.one/bed-stretch",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Bed stretch",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/ai-studies",
+"source": "vault",
+"title": "AI Studies",
+"link": "https://one.yoso.one/ai-studies",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "AI Studies",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/ai-chatbots-loneliness-and-dependence",
+"source": "vault",
+"title": "AI Chatbots, Loneliness and Dependence",
+"link": "https://one.yoso.one/ai-chatbots-loneliness-and-dependence",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "AI Chatbots, Loneliness and Dependence",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Buddhism/Concepts/The+Six+Perfections",
+"source": "vault",
+"title": "The Six Perfections",
+"link": "https://one.yoso.one/Studies/Buddhism/Concepts/The+Six+Perfections",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Six Perfections",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Nodes/Kokoro+-+Quotes+%26+Passages",
+"source": "vault",
+"title": "Kokoro - Quotes & Passages",
+"link": "https://one.yoso.one/Other/Nodes/Kokoro+-+Quotes+%26+Passages",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Kokoro - Quotes & Passages",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Kokoro+%E5%BF%83/Sources/Kokoro+for+a+Liquid+Reality",
+"source": "vault",
+"title": "Kokoro for a Liquid Reality",
+"link": "https://one.yoso.one/Kokoro+%E5%BF%83/Sources/Kokoro+for+a+Liquid+Reality",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Kokoro for a Liquid Reality",
+"date": "2026-12-03T16:31:29+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/welcome",
 "source": "vault",
@@ -675,7 +1234,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Subtle Body Across Traditions",
 "date": "2026-12-02T11:42:22+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -779,7 +1338,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Compassion",
 "date": "2026-12-02T11:42:22+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -805,7 +1364,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breath Retention in Contemplative Practice",
 "date": "2026-12-02T11:42:22+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -2924,7 +3483,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Vimalakirti Sutra",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3002,7 +3561,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "What Om Mani Padme Hum Means?",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3015,7 +3574,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Basket's Display The Origins of Om Mani Padme Hum",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3418,7 +3977,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Mindfulness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3535,7 +4094,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Bodhicitta",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3548,7 +4107,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03 The Six Perfections",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3626,7 +4185,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shinsei",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4523,7 +5082,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Expand Your Energy Vibration to Connect With Spirit Guides",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4536,7 +5095,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Reiki Clean up!",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4562,7 +5121,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "0a Usui Sensei",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4575,7 +5134,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "05 Distant Healing",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4588,7 +5147,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "04c Reiki Retreat",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4601,7 +5160,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "04b Reiki Attuements",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4614,7 +5173,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "04 Reiki Sessions and Reiki Sharing",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4627,7 +5186,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03b Reiki Classes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4640,7 +5199,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03a Learning Reiki",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4653,7 +5212,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "03 Initiation and Classes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4666,7 +5225,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "01 A Natural Phenomenon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4692,7 +5251,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Morning Practice",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4744,7 +5303,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Prayer",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4991,7 +5550,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kokoro for a Liquid Reality",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5147,7 +5706,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5485,7 +6044,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Role of the artist",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5498,7 +6057,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Bodhisattva Vows",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
