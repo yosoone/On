@@ -3947,13 +3947,27 @@
   "date": "2026-12-04T16:58:04+09:00",
   "first_seen": "2026-12-04T16:58:04+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki",
   "image": "",
   "link": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki",
   "source": "vault",
   "summary": "",
   "title": "ki"
+ },
+ "vault:https://one.yoso.one/Other/Japan/Japanese+Concepts/ki+%E6%B0%97": {
+  "alt": "ki 気",
+  "backlog": false,
+  "date": "2026-12-05T05:54:25+09:00",
+  "first_seen": "2026-12-05T05:54:25+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki+%E6%B0%97",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki+%E6%B0%97",
+  "source": "vault",
+  "summary": "",
+  "title": "ki 気"
  },
  "vault:https://one.yoso.one/Other/Japan/Shinto/Tori": {
   "alt": "Tori",
@@ -4010,6 +4024,20 @@
   "source": "vault",
   "summary": "",
   "title": "Economy of genocide"
+ },
+ "vault:https://one.yoso.one/Other/Nodes/Esoteric+Buddhism+and+Energy": {
+  "alt": "Esoteric Buddhism and Energy",
+  "backlog": false,
+  "date": "2026-12-05T05:54:25+09:00",
+  "first_seen": "2026-12-05T05:54:25+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Nodes/Esoteric+Buddhism+and+Energy",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Nodes/Esoteric+Buddhism+and+Energy",
+  "source": "vault",
+  "summary": "",
+  "title": "Esoteric Buddhism and Energy"
  },
  "vault:https://one.yoso.one/Other/Nodes/How+Your+Ego+Creates+Conflict+-+Eckhart+Tolle+Transcript": {
   "alt": "How Your Ego Creates Conflict - Eckhart Tolle Transcript",
@@ -8673,6 +8701,20 @@
   "summary": "",
   "title": "Intention"
  },
+ "vault:https://one.yoso.one/jing": {
+  "alt": "Jing",
+  "backlog": false,
+  "date": "2026-12-05T05:54:25+09:00",
+  "first_seen": "2026-12-05T05:54:25+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/jing",
+  "image": "",
+  "link": "https://one.yoso.one/jing",
+  "source": "vault",
+  "summary": "",
+  "title": "Jing"
+ },
  "vault:https://one.yoso.one/kaji-kito": {
   "alt": "kaji kito",
   "backlog": false,
@@ -8938,6 +8980,20 @@
   "source": "vault",
   "summary": "",
   "title": "Palm Healing"
+ },
+ "vault:https://one.yoso.one/prana": {
+  "alt": "prana",
+  "backlog": false,
+  "date": "2026-12-05T05:54:25+09:00",
+  "first_seen": "2026-12-05T05:54:25+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/prana",
+  "image": "",
+  "link": "https://one.yoso.one/prana",
+  "source": "vault",
+  "summary": "",
+  "title": "prana"
  },
  "vault:https://one.yoso.one/privacy-and-the-safe-space": {
   "alt": "Privacy and the Safe Space",

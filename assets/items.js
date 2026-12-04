@@ -1,7 +1,59 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-04T16:58:04+09:00";
+window.ON_UPDATED = "2026-12-05T05:54:25+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/prana",
+"source": "vault",
+"title": "prana",
+"link": "https://one.yoso.one/prana",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "prana",
+"date": "2026-12-05T05:54:25+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/jing",
+"source": "vault",
+"title": "Jing",
+"link": "https://one.yoso.one/jing",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Jing",
+"date": "2026-12-05T05:54:25+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Nodes/Esoteric+Buddhism+and+Energy",
+"source": "vault",
+"title": "Esoteric Buddhism and Energy",
+"link": "https://one.yoso.one/Other/Nodes/Esoteric+Buddhism+and+Energy",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Esoteric Buddhism and Energy",
+"date": "2026-12-05T05:54:25+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Japan/Japanese+Concepts/ki+%E6%B0%97",
+"source": "vault",
+"title": "ki 気",
+"link": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki+%E6%B0%97",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "ki 気",
+"date": "2026-12-05T05:54:25+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/chinkon",
 "source": "vault",
@@ -51,7 +103,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "ki",
 "date": "2026-12-04T16:58:04+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
