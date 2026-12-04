@@ -3941,6 +3941,20 @@
   "summary": "",
   "title": "Unite in kokoro 心 - Personal Edit"
  },
+ "vault:https://one.yoso.one/Other/Japan/Japanese+Concepts/ki": {
+  "alt": "ki",
+  "backlog": false,
+  "date": "2026-12-04T16:58:04+09:00",
+  "first_seen": "2026-12-04T16:58:04+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki",
+  "source": "vault",
+  "summary": "",
+  "title": "ki"
+ },
  "vault:https://one.yoso.one/Other/Japan/Shinto/Tori": {
   "alt": "Tori",
   "backlog": true,
@@ -4053,6 +4067,20 @@
   "summary": "",
   "title": "2026-11-29-liquid-mirror"
  },
+ "vault:https://one.yoso.one/Practice/Breath+%E5%91%BC%E5%90%B8/Sources/Breathing+Exercises+-+Techniques+and+Evidence": {
+  "alt": "Breathing Exercises - Techniques and Evidence",
+  "backlog": false,
+  "date": "2026-12-04T16:58:04+09:00",
+  "first_seen": "2026-12-04T16:58:04+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Practice/Breath+%E5%91%BC%E5%90%B8/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
+  "image": "",
+  "link": "https://one.yoso.one/Practice/Breath+%E5%91%BC%E5%90%B8/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
+  "source": "vault",
+  "summary": "",
+  "title": "Breathing Exercises - Techniques and Evidence"
+ },
  "vault:https://one.yoso.one/Practice/Breath/Breath": {
   "alt": "Breath",
   "backlog": true,
@@ -4143,7 +4171,7 @@
   "date": "2026-12-02T11:42:22+09:00",
   "first_seen": "2026-12-02T11:42:22+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Practice/Breath/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
   "image": "",
   "link": "https://one.yoso.one/Practice/Breath/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
@@ -4262,6 +4290,20 @@
   "source": "vault",
   "summary": "",
   "title": "Gasshō 合掌"
+ },
+ "vault:https://one.yoso.one/Practice/Reiki+%E9%9C%8A%E6%B0%97/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92": {
+  "alt": "The Reiki Principles - Gokai - 五戒",
+  "backlog": false,
+  "date": "2026-12-04T16:58:04+09:00",
+  "first_seen": "2026-12-04T16:58:04+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Practice/Reiki+%E9%9C%8A%E6%B0%97/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92",
+  "image": "",
+  "link": "https://one.yoso.one/Practice/Reiki+%E9%9C%8A%E6%B0%97/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92",
+  "source": "vault",
+  "summary": "",
+  "title": "The Reiki Principles - Gokai - 五戒"
  },
  "vault:https://one.yoso.one/Practice/Reiki/00+Online/01+A+Natural+Phenomenon": {
   "alt": "01 A Natural Phenomenon",
@@ -4395,7 +4437,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Practice/Reiki/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92",
   "image": "",
   "link": "https://one.yoso.one/Practice/Reiki/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92",
@@ -8394,7 +8436,7 @@
   "title": "Bodhicitta"
  },
  "vault:https://one.yoso.one/breath": {
-  "alt": "Breath",
+  "alt": "Breath 呼吸",
   "backlog": false,
   "date": "2026-12-02T11:42:22+09:00",
   "first_seen": "2026-12-02T11:42:22+09:00",
@@ -8405,7 +8447,7 @@
   "link": "https://one.yoso.one/breath",
   "source": "vault",
   "summary": "",
-  "title": "Breath"
+  "title": "Breath 呼吸"
  },
  "vault:https://one.yoso.one/breath-quotes": {
   "alt": "Breath Quotes",
@@ -8448,6 +8490,20 @@
   "source": "vault",
   "summary": "",
   "title": "Caught in Plastic Paradise"
+ },
+ "vault:https://one.yoso.one/chinkon": {
+  "alt": "chinkon 鎮魂",
+  "backlog": false,
+  "date": "2026-12-04T16:58:04+09:00",
+  "first_seen": "2026-12-04T16:58:04+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/chinkon",
+  "image": "",
+  "link": "https://one.yoso.one/chinkon",
+  "source": "vault",
+  "summary": "",
+  "title": "chinkon 鎮魂"
  },
  "vault:https://one.yoso.one/circadian-rhythm-and-natural-light": {
   "alt": "Circadian Rhythm and Natural Light",
@@ -8898,7 +8954,7 @@
   "title": "Privacy and the Safe Space"
  },
  "vault:https://one.yoso.one/reiki": {
-  "alt": "Reiki",
+  "alt": "Reiki 霊気",
   "backlog": false,
   "date": "2026-12-03T16:31:29+09:00",
   "first_seen": "2026-12-03T16:31:29+09:00",
@@ -8909,7 +8965,7 @@
   "link": "https://one.yoso.one/reiki",
   "source": "vault",
   "summary": "",
-  "title": "Reiki"
+  "title": "Reiki 霊気"
  },
  "vault:https://one.yoso.one/rhythm-media-and-the-human-body": {
   "alt": "Rhythm, Media and the Human Body",

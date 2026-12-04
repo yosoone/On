@@ -1,7 +1,59 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-03T16:31:29+09:00";
+window.ON_UPDATED = "2026-12-04T16:58:04+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/chinkon",
+"source": "vault",
+"title": "chinkon 鎮魂",
+"link": "https://one.yoso.one/chinkon",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "chinkon 鎮魂",
+"date": "2026-12-04T16:58:04+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Practice/Reiki+%E9%9C%8A%E6%B0%97/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92",
+"source": "vault",
+"title": "The Reiki Principles - Gokai - 五戒",
+"link": "https://one.yoso.one/Practice/Reiki+%E9%9C%8A%E6%B0%97/00+Online/The+Reiki+Principles+-+Gokai+-+%E4%BA%94%E6%88%92",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Reiki Principles - Gokai - 五戒",
+"date": "2026-12-04T16:58:04+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Practice/Breath+%E5%91%BC%E5%90%B8/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
+"source": "vault",
+"title": "Breathing Exercises - Techniques and Evidence",
+"link": "https://one.yoso.one/Practice/Breath+%E5%91%BC%E5%90%B8/Sources/Breathing+Exercises+-+Techniques+and+Evidence",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Breathing Exercises - Techniques and Evidence",
+"date": "2026-12-04T16:58:04+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Japan/Japanese+Concepts/ki",
+"source": "vault",
+"title": "ki",
+"link": "https://one.yoso.one/Other/Japan/Japanese+Concepts/ki",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "ki",
+"date": "2026-12-04T16:58:04+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/yuasa-yasuo",
 "source": "vault",
@@ -226,12 +278,12 @@ window.ON_ITEMS = [
 {
 "uid": "vault:https://one.yoso.one/reiki",
 "source": "vault",
-"title": "Reiki",
+"title": "Reiki 霊気",
 "link": "https://one.yoso.one/reiki",
 "summary": "",
 "image": "",
 "full": "",
-"alt": "Reiki",
+"alt": "Reiki 霊気",
 "date": "2026-12-03T16:31:29+09:00",
 "gone": false,
 "backlog": false
@@ -1201,12 +1253,12 @@ window.ON_ITEMS = [
 {
 "uid": "vault:https://one.yoso.one/breath",
 "source": "vault",
-"title": "Breath",
+"title": "Breath 呼吸",
 "link": "https://one.yoso.one/breath",
 "summary": "",
 "image": "",
 "full": "",
-"alt": "Breath",
+"alt": "Breath 呼吸",
 "date": "2026-12-02T11:42:22+09:00",
 "gone": false,
 "backlog": false
@@ -1351,7 +1403,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Breathing Exercises - Techniques and Evidence",
 "date": "2026-12-02T11:42:22+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -5108,7 +5160,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Reiki Principles - Gokai - 五戒",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
