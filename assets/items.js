@@ -1,7 +1,85 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-05T05:54:25+09:00";
+window.ON_UPDATED = "2026-12-06T05:33:39+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/the-embodied-mind",
+"source": "vault",
+"title": "The Embodied Mind",
+"link": "https://one.yoso.one/the-embodied-mind",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Embodied Mind",
+"date": "2026-12-06T05:33:39+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/soft-edges-fuzzy-boundaries",
+"source": "vault",
+"title": "soft edges - fuzzy boundaries",
+"link": "https://one.yoso.one/soft-edges-fuzzy-boundaries",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "soft edges - fuzzy boundaries",
+"date": "2026-12-06T05:33:39+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/gradients-the-edges-of-consciousness",
+"source": "vault",
+"title": "Gradients - The Edges of Consciousness",
+"link": "https://one.yoso.one/gradients-the-edges-of-consciousness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Gradients - The Edges of Consciousness",
+"date": "2026-12-06T05:33:39+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/embodiment",
+"source": "vault",
+"title": "Embodiment 身体",
+"link": "https://one.yoso.one/embodiment",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Embodiment 身体",
+"date": "2026-12-06T05:33:39+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-timeline",
+"source": "vault",
+"title": "Consciousness Timeline",
+"link": "https://one.yoso.one/consciousness-timeline",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness Timeline",
+"date": "2026-12-06T05:33:39+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-resources",
+"source": "vault",
+"title": "Consciousness Resources",
+"link": "https://one.yoso.one/consciousness-resources",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness Resources",
+"date": "2026-12-06T05:33:39+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/prana",
 "source": "vault",
@@ -389,7 +467,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "What Om Mani Padme Hum Means?",
 "date": "2026-12-03T16:31:29+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -1364,7 +1442,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Embodied Mind",
 "date": "2026-12-02T11:42:22+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {

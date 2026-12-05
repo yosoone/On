@@ -6579,7 +6579,7 @@
   "date": "2026-12-02T11:42:22+09:00",
   "first_seen": "2026-12-02T11:42:22+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Studies/Mind/Sources/The+Embodied+Mind",
   "image": "",
   "link": "https://one.yoso.one/Studies/Mind/Sources/The+Embodied+Mind",
@@ -8575,6 +8575,34 @@
   "summary": "",
   "title": "Consciousness"
  },
+ "vault:https://one.yoso.one/consciousness-resources": {
+  "alt": "Consciousness Resources",
+  "backlog": false,
+  "date": "2026-12-06T05:33:39+09:00",
+  "first_seen": "2026-12-06T05:33:39+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-resources",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-resources",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness Resources"
+ },
+ "vault:https://one.yoso.one/consciousness-timeline": {
+  "alt": "Consciousness Timeline",
+  "backlog": false,
+  "date": "2026-12-06T05:33:39+09:00",
+  "first_seen": "2026-12-06T05:33:39+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-timeline",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-timeline",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness Timeline"
+ },
  "vault:https://one.yoso.one/daily-ritual": {
   "alt": "Daily Ritual",
   "backlog": false,
@@ -8588,6 +8616,20 @@
   "source": "vault",
   "summary": "",
   "title": "Daily Ritual"
+ },
+ "vault:https://one.yoso.one/embodiment": {
+  "alt": "Embodiment 身体",
+  "backlog": false,
+  "date": "2026-12-06T05:33:39+09:00",
+  "first_seen": "2026-12-06T05:33:39+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/embodiment",
+  "image": "",
+  "link": "https://one.yoso.one/embodiment",
+  "source": "vault",
+  "summary": "",
+  "title": "Embodiment 身体"
  },
  "vault:https://one.yoso.one/evening-e-readers-and-sleep": {
   "alt": "Evening E-Readers and Sleep",
@@ -8616,6 +8658,20 @@
   "source": "vault",
   "summary": "",
   "title": "Further Reading, Self"
+ },
+ "vault:https://one.yoso.one/gradients-the-edges-of-consciousness": {
+  "alt": "Gradients - The Edges of Consciousness",
+  "backlog": false,
+  "date": "2026-12-06T05:33:39+09:00",
+  "first_seen": "2026-12-06T05:33:39+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/gradients-the-edges-of-consciousness",
+  "image": "",
+  "link": "https://one.yoso.one/gradients-the-edges-of-consciousness",
+  "source": "vault",
+  "summary": "",
+  "title": "Gradients - The Edges of Consciousness"
  },
  "vault:https://one.yoso.one/haiku": {
   "alt": "Haiku",
@@ -8945,7 +9001,7 @@
   "date": "2026-12-03T16:31:29+09:00",
   "first_seen": "2026-12-03T16:31:29+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/om-mani-padme-hum-meaning",
   "image": "",
   "link": "https://one.yoso.one/om-mani-padme-hum-meaning",
@@ -9625,6 +9681,20 @@
   "summary": "",
   "title": "Site Map"
  },
+ "vault:https://one.yoso.one/soft-edges-fuzzy-boundaries": {
+  "alt": "soft edges - fuzzy boundaries",
+  "backlog": false,
+  "date": "2026-12-06T05:33:39+09:00",
+  "first_seen": "2026-12-06T05:33:39+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/soft-edges-fuzzy-boundaries",
+  "image": "",
+  "link": "https://one.yoso.one/soft-edges-fuzzy-boundaries",
+  "source": "vault",
+  "summary": "",
+  "title": "soft edges - fuzzy boundaries"
+ },
  "vault:https://one.yoso.one/soul": {
   "alt": "Soul",
   "backlog": false,
@@ -9750,6 +9820,20 @@
   "source": "vault",
   "summary": "",
   "title": "The Bodhisattva Vows"
+ },
+ "vault:https://one.yoso.one/the-embodied-mind": {
+  "alt": "The Embodied Mind",
+  "backlog": false,
+  "date": "2026-12-06T05:33:39+09:00",
+  "first_seen": "2026-12-06T05:33:39+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/the-embodied-mind",
+  "image": "",
+  "link": "https://one.yoso.one/the-embodied-mind",
+  "source": "vault",
+  "summary": "",
+  "title": "The Embodied Mind"
  },
  "vault:https://one.yoso.one/the-gift-of-presence": {
   "alt": "The Gift of Presence",
