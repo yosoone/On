@@ -1,7 +1,124 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-06T05:33:39+09:00";
+window.ON_UPDATED = "2026-12-07T17:20:22+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/origins-of-life-and-consciousness",
+"source": "vault",
+"title": "Origins of Life and Consciousness",
+"link": "https://one.yoso.one/origins-of-life-and-consciousness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Origins of Life and Consciousness",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/future-of-consciousness",
+"source": "vault",
+"title": "The Future of Consciousness",
+"link": "https://one.yoso.one/future-of-consciousness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Future of Consciousness",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-one-word-four-histories",
+"source": "vault",
+"title": "Consciousness - One Word, Four Histories",
+"link": "https://one.yoso.one/consciousness-one-word-four-histories",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness - One Word, Four Histories",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-map",
+"source": "vault",
+"title": "Consciousness Studies Map",
+"link": "https://one.yoso.one/consciousness-map",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness Studies Map",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-in-traditions",
+"source": "vault",
+"title": "Consciousness in Religious and Contemplative Traditions",
+"link": "https://one.yoso.one/consciousness-in-traditions",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness in Religious and Contemplative Traditions",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-in-philosophy",
+"source": "vault",
+"title": "Consciousness in Philosophy",
+"link": "https://one.yoso.one/consciousness-in-philosophy",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness in Philosophy",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-in-neuroscience",
+"source": "vault",
+"title": "Consciousness in Psychology and Neuroscience",
+"link": "https://one.yoso.one/consciousness-in-neuroscience",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness in Psychology and Neuroscience",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-in-literature",
+"source": "vault",
+"title": "Consciousness in Literature",
+"link": "https://one.yoso.one/consciousness-in-literature",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness in Literature",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/collective-consciousness",
+"source": "vault",
+"title": "Collective Consciousness",
+"link": "https://one.yoso.one/collective-consciousness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Collective Consciousness",
+"date": "2026-12-07T17:20:22+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/the-embodied-mind",
 "source": "vault",

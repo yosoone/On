@@ -8547,6 +8547,20 @@
   "summary": "",
   "title": "Circadian Rhythm and Natural Light"
  },
+ "vault:https://one.yoso.one/collective-consciousness": {
+  "alt": "Collective Consciousness",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/collective-consciousness",
+  "image": "",
+  "link": "https://one.yoso.one/collective-consciousness",
+  "source": "vault",
+  "summary": "",
+  "title": "Collective Consciousness"
+ },
  "vault:https://one.yoso.one/compassion-practice": {
   "alt": "Compassion",
   "backlog": false,
@@ -8574,6 +8588,90 @@
   "source": "vault",
   "summary": "",
   "title": "Consciousness"
+ },
+ "vault:https://one.yoso.one/consciousness-in-literature": {
+  "alt": "Consciousness in Literature",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-in-literature",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-in-literature",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness in Literature"
+ },
+ "vault:https://one.yoso.one/consciousness-in-neuroscience": {
+  "alt": "Consciousness in Psychology and Neuroscience",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-in-neuroscience",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-in-neuroscience",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness in Psychology and Neuroscience"
+ },
+ "vault:https://one.yoso.one/consciousness-in-philosophy": {
+  "alt": "Consciousness in Philosophy",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-in-philosophy",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-in-philosophy",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness in Philosophy"
+ },
+ "vault:https://one.yoso.one/consciousness-in-traditions": {
+  "alt": "Consciousness in Religious and Contemplative Traditions",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-in-traditions",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-in-traditions",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness in Religious and Contemplative Traditions"
+ },
+ "vault:https://one.yoso.one/consciousness-map": {
+  "alt": "Consciousness Studies Map",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-map",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-map",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness Studies Map"
+ },
+ "vault:https://one.yoso.one/consciousness-one-word-four-histories": {
+  "alt": "Consciousness - One Word, Four Histories",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/consciousness-one-word-four-histories",
+  "image": "",
+  "link": "https://one.yoso.one/consciousness-one-word-four-histories",
+  "source": "vault",
+  "summary": "",
+  "title": "Consciousness - One Word, Four Histories"
  },
  "vault:https://one.yoso.one/consciousness-resources": {
   "alt": "Consciousness Resources",
@@ -8658,6 +8756,20 @@
   "source": "vault",
   "summary": "",
   "title": "Further Reading, Self"
+ },
+ "vault:https://one.yoso.one/future-of-consciousness": {
+  "alt": "The Future of Consciousness",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/future-of-consciousness",
+  "image": "",
+  "link": "https://one.yoso.one/future-of-consciousness",
+  "source": "vault",
+  "summary": "",
+  "title": "The Future of Consciousness"
  },
  "vault:https://one.yoso.one/gradients-the-edges-of-consciousness": {
   "alt": "Gradients - The Edges of Consciousness",
@@ -9022,6 +9134,20 @@
   "source": "vault",
   "summary": "",
   "title": "Ōmoto 大本"
+ },
+ "vault:https://one.yoso.one/origins-of-life-and-consciousness": {
+  "alt": "Origins of Life and Consciousness",
+  "backlog": false,
+  "date": "2026-12-07T17:20:22+09:00",
+  "first_seen": "2026-12-07T17:20:22+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/origins-of-life-and-consciousness",
+  "image": "",
+  "link": "https://one.yoso.one/origins-of-life-and-consciousness",
+  "source": "vault",
+  "summary": "",
+  "title": "Origins of Life and Consciousness"
  },
  "vault:https://one.yoso.one/palm-healing": {
   "alt": "Palm Healing",
