@@ -1,7 +1,1203 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-08T11:05:47+09:00";
+window.ON_UPDATED = "2026-12-09T03:34:51+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/zen",
+"source": "vault",
+"title": "Zen",
+"link": "https://one.yoso.one/zen",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Zen",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/yosokuro",
+"source": "vault",
+"title": "Yosokuro",
+"link": "https://one.yoso.one/yosokuro",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Yosokuro",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/yo-so-zine",
+"source": "vault",
+"title": "YO{SO}ZINE",
+"link": "https://one.yoso.one/yo-so-zine",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "YO{SO}ZINE",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/yo-punk-2-0",
+"source": "vault",
+"title": "Yo Punk 2",
+"link": "https://one.yoso.one/yo-punk-2-0",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Yo Punk 2",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/wheel-of-life",
+"source": "vault",
+"title": "Wheel of Life",
+"link": "https://one.yoso.one/wheel-of-life",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Wheel of Life",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/what-are-some-examples-of-paintings-that-feature-nymphs-in-an-erotic-context",
+"source": "vault",
+"title": "What are some examples of paintings that feature nymphs in an erotic context",
+"link": "https://one.yoso.one/what-are-some-examples-of-paintings-that-feature-nymphs-in-an-erotic-context",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "What are some examples of paintings that feature nymphs in an erotic context",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/we-want-your-soul",
+"source": "vault",
+"title": "We Want Your Soul",
+"link": "https://one.yoso.one/we-want-your-soul",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "We Want Your Soul",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/untying-the-knot-of-samsaric-mind-transcript",
+"source": "vault",
+"title": "Untying the Knot of Samsaric Mind - Transcript",
+"link": "https://one.yoso.one/untying-the-knot-of-samsaric-mind-transcript",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Untying the Knot of Samsaric Mind - Transcript",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/unite-in-kokoro-personal-edit",
+"source": "vault",
+"title": "Unite in kokoro 心 - Personal Edit",
+"link": "https://one.yoso.one/unite-in-kokoro-personal-edit",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Unite in kokoro 心 - Personal Edit",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/unite-in-kokoro-personal",
+"source": "vault",
+"title": "Unite in Kokoro - 心 - Personal",
+"link": "https://one.yoso.one/unite-in-kokoro-personal",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Unite in Kokoro - 心 - Personal",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/unite-in-kokoro-mindmap-b-0-1",
+"source": "vault",
+"title": "Unite in Kokoro - Mindmap b 0",
+"link": "https://one.yoso.one/unite-in-kokoro-mindmap-b-0-1",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Unite in Kokoro - Mindmap b 0",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/unite-in-kokoro-intro-edits",
+"source": "vault",
+"title": "Unite in Kokoro, intro edits",
+"link": "https://one.yoso.one/unite-in-kokoro-intro-edits",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Unite in Kokoro, intro edits",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/unite-in-kokoro-glitch",
+"source": "vault",
+"title": "Unite in Kokoro Glitch",
+"link": "https://one.yoso.one/unite-in-kokoro-glitch",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Unite in Kokoro Glitch",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-trident-symbol-past-present-and-future-applications",
+"source": "vault",
+"title": "The Trident Symbol, Past, Present, and Future Applications",
+"link": "https://one.yoso.one/the-trident-symbol-past-present-and-future-applications",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Trident Symbol, Past, Present, and Future Applications",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-tibetan-book-of-the-dead",
+"source": "vault",
+"title": "The Tibetan Book of the Dead",
+"link": "https://one.yoso.one/the-tibetan-book-of-the-dead",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Tibetan Book of the Dead",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-sound-of-cherry-blossoms",
+"source": "vault",
+"title": "The Sound of Cherry Blossoms",
+"link": "https://one.yoso.one/the-sound-of-cherry-blossoms",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Sound of Cherry Blossoms",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-serpentine-path-alchemical-symbolism-of-the-snake-in-personal-transformation",
+"source": "vault",
+"title": "The Serpentine Path -  Alchemical Symbolism of the Snake in Personal Transformation",
+"link": "https://one.yoso.one/the-serpentine-path-alchemical-symbolism-of-the-snake-in-personal-transformation",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Serpentine Path -  Alchemical Symbolism of the Snake in Personal Transformation",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-lure-of-stuff",
+"source": "vault",
+"title": "The Lure of Stuff",
+"link": "https://one.yoso.one/the-lure-of-stuff",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Lure of Stuff",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-etymological-and-cultural-relationship-between-nymph-and-nymphomaniac",
+"source": "vault",
+"title": "The Etymological and Cultural Relationship Between Nymph and Nymphomaniac",
+"link": "https://one.yoso.one/the-etymological-and-cultural-relationship-between-nymph-and-nymphomaniac",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Etymological and Cultural Relationship Between Nymph and Nymphomaniac",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/the-calling-installation",
+"source": "vault",
+"title": "The Calling - Installation",
+"link": "https://one.yoso.one/the-calling-installation",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Calling - Installation",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/tantric",
+"source": "vault",
+"title": "Tantric",
+"link": "https://one.yoso.one/tantric",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Tantric",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/tamasii",
+"source": "vault",
+"title": "Tamasii",
+"link": "https://one.yoso.one/tamasii",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Tamasii",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/synth3sis-plan",
+"source": "vault",
+"title": "Synth3sis",
+"link": "https://one.yoso.one/synth3sis-plan",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Synth3sis",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/synth3sis",
+"source": "vault",
+"title": "Synth3sis",
+"link": "https://one.yoso.one/synth3sis",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Synth3sis",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/sutras",
+"source": "vault",
+"title": "Sutras",
+"link": "https://one.yoso.one/sutras",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Sutras",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/sunrise",
+"source": "vault",
+"title": "Sunrise",
+"link": "https://one.yoso.one/sunrise",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Sunrise",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/suffering",
+"source": "vault",
+"title": "Suffering",
+"link": "https://one.yoso.one/suffering",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Suffering",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/sueno",
+"source": "vault",
+"title": "Sueño",
+"link": "https://one.yoso.one/sueno",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Sueño",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/self-cultivation",
+"source": "vault",
+"title": "self-cultivation",
+"link": "https://one.yoso.one/self-cultivation",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "self-cultivation",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/seed-syllable-of-compassion",
+"source": "vault",
+"title": "Seed Syllable of Compassion",
+"link": "https://one.yoso.one/seed-syllable-of-compassion",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Seed Syllable of Compassion",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/sakura-project-flow",
+"source": "vault",
+"title": "sakura - Project Flow",
+"link": "https://one.yoso.one/sakura-project-flow",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "sakura - Project Flow",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/sakura-process-workshop",
+"source": "vault",
+"title": "sakura process - workshop",
+"link": "https://one.yoso.one/sakura-process-workshop",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "sakura process - workshop",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/rupture",
+"source": "vault",
+"title": "Rupture",
+"link": "https://one.yoso.one/rupture",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Rupture",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/revealing-the-kami-with-photography-artists",
+"source": "vault",
+"title": "Revealing the kami with photography, artists",
+"link": "https://one.yoso.one/revealing-the-kami-with-photography-artists",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Revealing the kami with photography, artists",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/reiki-principles-gokai",
+"source": "vault",
+"title": "The Reiki Principles - Gokai - 五戒",
+"link": "https://one.yoso.one/reiki-principles-gokai",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Reiki Principles - Gokai - 五戒",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/peindre-au-rythme-de-la-nature",
+"source": "vault",
+"title": "Peindre au rythme de la nature",
+"link": "https://one.yoso.one/peindre-au-rythme-de-la-nature",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Peindre au rythme de la nature",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/past-projects-index",
+"source": "vault",
+"title": "Past Projects Index",
+"link": "https://one.yoso.one/past-projects-index",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Past Projects Index",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/past-projects-collaborations-highlight",
+"source": "vault",
+"title": "Past Projects & Collaborations Highlight",
+"link": "https://one.yoso.one/past-projects-collaborations-highlight",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Past Projects & Collaborations Highlight",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/nymphs-sacred-sexuality-perplexity",
+"source": "vault",
+"title": "Nymphs, Sacred Sexuality, Perplexity",
+"link": "https://one.yoso.one/nymphs-sacred-sexuality-perplexity",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Nymphs, Sacred Sexuality, Perplexity",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/neotopia",
+"source": "vault",
+"title": "Neotopia",
+"link": "https://one.yoso.one/neotopia",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Neotopia",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/nagas-in-buddhism",
+"source": "vault",
+"title": "Nagas in Buddhism",
+"link": "https://one.yoso.one/nagas-in-buddhism",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Nagas in Buddhism",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/nagas",
+"source": "vault",
+"title": "Nagas",
+"link": "https://one.yoso.one/nagas",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Nagas",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/naga-and-sutra-claude",
+"source": "vault",
+"title": "naga_and_sutra_claude",
+"link": "https://one.yoso.one/naga-and-sutra-claude",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "naga_and_sutra_claude",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/microcosm-360",
+"source": "vault",
+"title": "360",
+"link": "https://one.yoso.one/microcosm-360",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "360",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/memory",
+"source": "vault",
+"title": "memory",
+"link": "https://one.yoso.one/memory",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "memory",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/meditation",
+"source": "vault",
+"title": "Meditation",
+"link": "https://one.yoso.one/meditation",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Meditation",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/lotus-position-padmasana",
+"source": "vault",
+"title": "Lotus Position - Padmasana",
+"link": "https://one.yoso.one/lotus-position-padmasana",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Lotus Position - Padmasana",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/kundalini-and-naga-links",
+"source": "vault",
+"title": "kundalini and Naga - Links",
+"link": "https://one.yoso.one/kundalini-and-naga-links",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "kundalini and Naga - Links",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/ki",
+"source": "vault",
+"title": "ki 気",
+"link": "https://one.yoso.one/ki",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "ki 気",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/jodo-shinshu-sect-honganji-school",
+"source": "vault",
+"title": "Jodo shinshu sect honganji school",
+"link": "https://one.yoso.one/jodo-shinshu-sect-honganji-school",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Jodo shinshu sect honganji school",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/japanese-color-harmony-dictionary",
+"source": "vault",
+"title": "Japanese Color Harmony Dictionary",
+"link": "https://one.yoso.one/japanese-color-harmony-dictionary",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Japanese Color Harmony Dictionary",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/ideas-for-a-photography-projects-based-on-impression-the-japanese-land",
+"source": "vault",
+"title": "Ideas for a photography projects based on impression, the japanese landscape, the spirit of shinto",
+"link": "https://one.yoso.one/ideas-for-a-photography-projects-based-on-impression-the-japanese-land",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Ideas for a photography projects based on impression, the japanese landscape, the spirit of shinto",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/hungry-ghosts",
+"source": "vault",
+"title": "Hungry Ghosts",
+"link": "https://one.yoso.one/hungry-ghosts",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Hungry Ghosts",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/human-inner-alchemy-and-snakes",
+"source": "vault",
+"title": "Human inner alchemy and snakes",
+"link": "https://one.yoso.one/human-inner-alchemy-and-snakes",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Human inner alchemy and snakes",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/how-to-make-ink-with-cherry-blossoms-petals",
+"source": "vault",
+"title": "How to make ink with cherry blossoms petals",
+"link": "https://one.yoso.one/how-to-make-ink-with-cherry-blossoms-petals",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "How to make ink with cherry blossoms petals",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/home-aum",
+"source": "vault",
+"title": "Home — AUM",
+"link": "https://one.yoso.one/home-aum",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Home — AUM",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/heart-sutra",
+"source": "vault",
+"title": "The Heart Sutra, Also known as the PrajnaParamita",
+"link": "https://one.yoso.one/heart-sutra",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Heart Sutra, Also known as the PrajnaParamita",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/guru-rinpoche",
+"source": "vault",
+"title": "Guru Rinpoche",
+"link": "https://one.yoso.one/guru-rinpoche",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Guru Rinpoche",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/glitch-punk",
+"source": "vault",
+"title": "Glitch Punk",
+"link": "https://one.yoso.one/glitch-punk",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Glitch Punk",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/git-hub",
+"source": "vault",
+"title": "Git Hub",
+"link": "https://one.yoso.one/git-hub",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Git Hub",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/fractal",
+"source": "vault",
+"title": "Fractal",
+"link": "https://one.yoso.one/fractal",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Fractal",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/each-drop-is-consciousness",
+"source": "vault",
+"title": "Each drop is consciousness",
+"link": "https://one.yoso.one/each-drop-is-consciousness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Each drop is consciousness",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/dzongsar-khyentse-rinpoche",
+"source": "vault",
+"title": "Dzongsar Khyentse Rinpoche",
+"link": "https://one.yoso.one/dzongsar-khyentse-rinpoche",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dzongsar Khyentse Rinpoche",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/dreams-conflicts",
+"source": "vault",
+"title": "Dreams & Conflicts",
+"link": "https://one.yoso.one/dreams-conflicts",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dreams & Conflicts",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/dragon",
+"source": "vault",
+"title": "Dragon",
+"link": "https://one.yoso.one/dragon",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dragon",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/donate",
+"source": "vault",
+"title": "Donate",
+"link": "https://one.yoso.one/donate",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Donate",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/diamond-sutra",
+"source": "vault",
+"title": "Diamond Sutra",
+"link": "https://one.yoso.one/diamond-sutra",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Diamond Sutra",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/dharma",
+"source": "vault",
+"title": "Dharma",
+"link": "https://one.yoso.one/dharma",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dharma",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/dakinis-and-dakinis-power-tsultrim-allione",
+"source": "vault",
+"title": "Dakinis and Dakinis Power, Tsultrim Allione",
+"link": "https://one.yoso.one/dakinis-and-dakinis-power-tsultrim-allione",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dakinis and Dakinis Power, Tsultrim Allione",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/dakini",
+"source": "vault",
+"title": "Dakini",
+"link": "https://one.yoso.one/dakini",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Dakini",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/consciousness-in-buddhism-lemo",
+"source": "vault",
+"title": "Consciousness in Buddhism, Lemo",
+"link": "https://one.yoso.one/consciousness-in-buddhism-lemo",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Consciousness in Buddhism, Lemo",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/comet",
+"source": "vault",
+"title": "Comet",
+"link": "https://one.yoso.one/comet",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Comet",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/codex",
+"source": "vault",
+"title": "CODEX",
+"link": "https://one.yoso.one/codex",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "CODEX",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/claude-dharma",
+"source": "vault",
+"title": "Claude Dharma",
+"link": "https://one.yoso.one/claude-dharma",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Claude Dharma",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/china-power-off",
+"source": "vault",
+"title": "China Power Off",
+"link": "https://one.yoso.one/china-power-off",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "China Power Off",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/cherry-blossoms-sakura-to-clean-up",
+"source": "vault",
+"title": "_Cherry blossoms - Sakura to clean up",
+"link": "https://one.yoso.one/cherry-blossoms-sakura-to-clean-up",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "_Cherry blossoms - Sakura to clean up",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/cherry-blossoms-process-blossoms-rmk",
+"source": "vault",
+"title": "Cherry Blossoms Process Blossoms Rmk",
+"link": "https://one.yoso.one/cherry-blossoms-process-blossoms-rmk",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Cherry Blossoms Process Blossoms Rmk",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/cherry-blossoms-of-kyoto-a-seasonal-portfolio",
+"source": "vault",
+"title": "Cherry blossoms of Kyoto, a seasonal portfolio",
+"link": "https://one.yoso.one/cherry-blossoms-of-kyoto-a-seasonal-portfolio",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Cherry blossoms of Kyoto, a seasonal portfolio",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/cherry-blossoms-kakejiku",
+"source": "vault",
+"title": "Cherry Blossoms Kakejiku",
+"link": "https://one.yoso.one/cherry-blossoms-kakejiku",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Cherry Blossoms Kakejiku",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/body-suits",
+"source": "vault",
+"title": "Body Suits",
+"link": "https://one.yoso.one/body-suits",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Body Suits",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/bardo",
+"source": "vault",
+"title": "Bardo",
+"link": "https://one.yoso.one/bardo",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Bardo",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/aum-home",
+"source": "vault",
+"title": "Aum — Home",
+"link": "https://one.yoso.one/aum-home",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Aum — Home",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/asahi-arch",
+"source": "vault",
+"title": "Asahi arch",
+"link": "https://one.yoso.one/asahi-arch",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Asahi arch",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/aoshima",
+"source": "vault",
+"title": "Aoshima",
+"link": "https://one.yoso.one/aoshima",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Aoshima",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/acid-mario",
+"source": "vault",
+"title": "Acid Mario",
+"link": "https://one.yoso.one/acid-mario",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Acid Mario",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/a-quiet-river",
+"source": "vault",
+"title": "A Quiet River",
+"link": "https://one.yoso.one/a-quiet-river",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "A Quiet River",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/a-comprehensive-list-of-art-exploring-the-concept-of-nymphs",
+"source": "vault",
+"title": "A Comprehensive List of Art Exploring the Concept of Nymphs",
+"link": "https://one.yoso.one/a-comprehensive-list-of-art-exploring-the-concept-of-nymphs",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "A Comprehensive List of Art Exploring the Concept of Nymphs",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/251008-small-bird",
+"source": "vault",
+"title": "251008 Small Bird",
+"link": "https://one.yoso.one/251008-small-bird",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "251008 Small Bird",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/251007-haiku-full-hunter-moon",
+"source": "vault",
+"title": "251007 Haiku full hunter moon",
+"link": "https://one.yoso.one/251007-haiku-full-hunter-moon",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "251007 Haiku full hunter moon",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/251006-small-blue-butterflies",
+"source": "vault",
+"title": "251006 Small Blue Butterflies",
+"link": "https://one.yoso.one/251006-small-blue-butterflies",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "251006 Small Blue Butterflies",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/251005-hyperactive-ants",
+"source": "vault",
+"title": "251005 Hyperactive Ants",
+"link": "https://one.yoso.one/251005-hyperactive-ants",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "251005 Hyperactive Ants",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/108-drops-of-consciousness",
+"source": "vault",
+"title": "108 Drops of Consciousness",
+"link": "https://one.yoso.one/108-drops-of-consciousness",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "108 Drops of Consciousness",
+"date": "2026-12-09T03:34:51+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/wa-research",
 "source": "vault",
@@ -441,7 +1637,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "ki 気",
 "date": "2026-12-05T05:54:25+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -467,7 +1663,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Reiki Principles - Gokai - 五戒",
 "date": "2026-12-04T16:58:04+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -896,7 +2092,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Index",
 "date": "2026-12-03T16:31:29+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {
@@ -2170,7 +3366,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A Quiet River",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3548,7 +4744,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251008 Small Bird",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3561,7 +4757,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251007 Haiku full hunter moon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3574,7 +4770,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251006 Small Blue Butterflies",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3587,7 +4783,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "251005 Hyperactive Ants",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3834,7 +5030,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Zen",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3925,7 +5121,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Guru Rinpoche",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3938,7 +5134,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dzongsar Khyentse Rinpoche",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3951,7 +5147,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dakinis and Dakinis Power, Tsultrim Allione",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3964,7 +5160,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "naga_and_sutra_claude",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -3990,7 +5186,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sutras",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4003,7 +5199,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Heart Sutra, Also known as the PrajnaParamita",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4016,7 +5212,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Diamond Sutra",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4029,7 +5225,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Consciousness in Buddhism, Lemo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4042,7 +5238,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Claude Dharma",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4081,7 +5277,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Jodo shinshu sect honganji school",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4133,7 +5329,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Tibetan Book of the Dead",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4146,7 +5342,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dakini",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4159,7 +5355,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Bardo",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4172,7 +5368,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Tantric",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4263,7 +5459,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dharma",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4289,7 +5485,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "kundalini and Naga - Links",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4302,7 +5498,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Wheel of Life",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4406,7 +5602,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Suffering",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4419,7 +5615,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Seed Syllable of Compassion",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4445,7 +5641,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Nagas in Buddhism",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4458,7 +5654,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Nagas",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4536,7 +5732,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Hungry Ghosts",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -4991,7 +6187,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Aoshima",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5004,7 +6200,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "YO{SO}ZINE",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5030,7 +6226,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Yosokuro",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5043,7 +6239,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Peindre au rythme de la nature",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5056,7 +6252,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Revealing the kami with photography, artists",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5069,7 +6265,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Ideas for a photography projects based on impression, the japanese landscape, the spirit of shinto",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5082,7 +6278,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Synth3sis",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5108,7 +6304,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Yo Punk 2",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5121,7 +6317,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "We Want Your Soul",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5147,7 +6343,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Lure of Stuff",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5160,7 +6356,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Tamasii",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5173,7 +6369,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Synth3sis",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5186,7 +6382,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sueño",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5199,7 +6395,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Rupture",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5212,7 +6408,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Past Projects Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5225,7 +6421,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Past Projects & Collaborations Highlight",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5238,7 +6434,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Neotopia",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5251,7 +6447,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Glitch Punk",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5264,7 +6460,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dreams & Conflicts",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5277,7 +6473,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "China Power Off",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5290,7 +6486,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "CODEX",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5303,7 +6499,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Aum — Home",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5316,7 +6512,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Acid Mario",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5329,7 +6525,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Calling - Installation",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5342,7 +6538,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Git Hub",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5355,7 +6551,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Fractal",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5368,7 +6564,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Comet",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5381,7 +6577,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Body Suits",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5394,7 +6590,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Sunrise",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5407,7 +6603,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Asahi arch",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5446,7 +6642,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "What are some examples of paintings that feature nymphs in an erotic context",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5459,7 +6655,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Trident Symbol, Past, Present, and Future Applications",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5472,7 +6668,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Etymological and Cultural Relationship Between Nymph and Nymphomaniac",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5485,7 +6681,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Nymphs, Sacred Sexuality, Perplexity",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5498,7 +6694,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Serpentine Path -  Alchemical Symbolism of the Snake in Personal Transformation",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5511,7 +6707,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Human inner alchemy and snakes",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5524,7 +6720,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Dragon",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5537,7 +6733,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "A Comprehensive List of Art Exploring the Concept of Nymphs",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5563,7 +6759,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "108 Drops of Consciousness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5784,7 +6980,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Lotus Position - Padmasana",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5927,7 +7123,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in kokoro 心 - Personal Edit",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5940,7 +7136,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro, intro edits",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5953,7 +7149,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Home — AUM",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5966,7 +7162,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro - Mindmap b 0",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -5992,7 +7188,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro Glitch",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6018,7 +7214,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Unite in Kokoro - 心 - Personal",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6200,7 +7396,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Index",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": true,
+"gone": false,
 "backlog": true
 },
 {
@@ -6213,7 +7409,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Donate",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6252,7 +7448,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_Cherry blossoms - Sakura to clean up",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6356,7 +7552,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Sound of Cherry Blossoms",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6369,7 +7565,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Japanese Color Harmony Dictionary",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6382,7 +7578,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry blossoms of Kyoto, a seasonal portfolio",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6395,7 +7591,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "sakura process - workshop",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6408,7 +7604,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "sakura - Project Flow",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6434,7 +7630,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "How to make ink with cherry blossoms petals",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6447,7 +7643,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Each drop is consciousness",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6460,7 +7656,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms Process Blossoms Rmk",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6499,7 +7695,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "360",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
@@ -6525,7 +7721,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Cherry Blossoms Kakejiku",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
