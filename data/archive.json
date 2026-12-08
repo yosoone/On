@@ -3969,6 +3969,20 @@
   "summary": "",
   "title": "ki 気"
  },
+ "vault:https://one.yoso.one/Other/Japan/Shinto/Shinto+Index": {
+  "alt": "Shinto Index",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Japan/Shinto/Shinto+Index",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Japan/Shinto/Shinto+Index",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinto Index"
+ },
  "vault:https://one.yoso.one/Other/Japan/Shinto/Tori": {
   "alt": "Tori",
   "backlog": true,
@@ -3996,6 +4010,20 @@
   "source": "vault",
   "summary": "",
   "title": "water"
+ },
+ "vault:https://one.yoso.one/Other/Nodes/Circle": {
+  "alt": "Circle",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Nodes/Circle",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Nodes/Circle",
+  "source": "vault",
+  "summary": "",
+  "title": "Circle"
  },
  "vault:https://one.yoso.one/Other/Nodes/Dogen+Zenji": {
   "alt": "Dogen Zenji",
@@ -4080,6 +4108,20 @@
   "source": "vault",
   "summary": "",
   "title": "Reality"
+ },
+ "vault:https://one.yoso.one/Other/Unique+Notes/2026-09-13-shinsei-visual-practice": {
+  "alt": "2026-09-13-shinsei-visual-practice",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Unique+Notes/2026-09-13-shinsei-visual-practice",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Unique+Notes/2026-09-13-shinsei-visual-practice",
+  "source": "vault",
+  "summary": "",
+  "title": "2026-09-13-shinsei-visual-practice"
  },
  "vault:https://one.yoso.one/Other/Unique+Notes/2026-11-29-liquid-mirror": {
   "alt": "2026-11-29-liquid-mirror",
@@ -4206,6 +4248,34 @@
   "source": "vault",
   "summary": "",
   "title": "Breathing Exercises - Techniques and Evidence"
+ },
+ "vault:https://one.yoso.one/Practice/Centre/Centre": {
+  "alt": "Centre",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Practice/Centre/Centre",
+  "image": "",
+  "link": "https://one.yoso.one/Practice/Centre/Centre",
+  "source": "vault",
+  "summary": "",
+  "title": "Centre"
+ },
+ "vault:https://one.yoso.one/Practice/Centre/Centre-Research": {
+  "alt": "Centre-Research",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Practice/Centre/Centre-Research",
+  "image": "",
+  "link": "https://one.yoso.one/Practice/Centre/Centre-Research",
+  "source": "vault",
+  "summary": "",
+  "title": "Centre-Research"
  },
  "vault:https://one.yoso.one/Practice/Compassion": {
   "alt": "Compassion",
@@ -5473,7 +5543,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Shinsei+by+Yoso",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Shinsei+by+Yoso",
@@ -6299,7 +6369,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Studies/Buddhism/The+Path+of+the+Buddha",
   "image": "",
   "link": "https://one.yoso.one/Studies/Buddhism/The+Path+of+the+Buddha",
@@ -8715,6 +8785,20 @@
   "summary": "",
   "title": "Daily Ritual"
  },
+ "vault:https://one.yoso.one/deguchi-onisaburo-study": {
+  "alt": "Deguchi Onisaburō 出口王仁三郎 - Study",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/deguchi-onisaburo-study",
+  "image": "",
+  "link": "https://one.yoso.one/deguchi-onisaburo-study",
+  "source": "vault",
+  "summary": "",
+  "title": "Deguchi Onisaburō 出口王仁三郎 - Study"
+ },
  "vault:https://one.yoso.one/embodiment": {
   "alt": "Embodiment 身体",
   "backlog": false,
@@ -8728,6 +8812,20 @@
   "source": "vault",
   "summary": "",
   "title": "Embodiment 身体"
+ },
+ "vault:https://one.yoso.one/etheric-body": {
+  "alt": "Etheric Body",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/etheric-body",
+  "image": "",
+  "link": "https://one.yoso.one/etheric-body",
+  "source": "vault",
+  "summary": "",
+  "title": "Etheric Body"
  },
  "vault:https://one.yoso.one/evening-e-readers-and-sleep": {
   "alt": "Evening E-Readers and Sleep",
@@ -8812,6 +8910,62 @@
   "source": "vault",
   "summary": "",
   "title": "Haiku-Submissiveness"
+ },
+ "vault:https://one.yoso.one/harmony-and-nature-full-study": {
+  "alt": "Harmony and Nature - Full Study",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/harmony-and-nature-full-study",
+  "image": "",
+  "link": "https://one.yoso.one/harmony-and-nature-full-study",
+  "source": "vault",
+  "summary": "",
+  "title": "Harmony and Nature - Full Study"
+ },
+ "vault:https://one.yoso.one/harmony-philosophy-science": {
+  "alt": "Harmony - Philosophy and Science",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/harmony-philosophy-science",
+  "image": "",
+  "link": "https://one.yoso.one/harmony-philosophy-science",
+  "source": "vault",
+  "summary": "",
+  "title": "Harmony - Philosophy and Science"
+ },
+ "vault:https://one.yoso.one/harmony-ritual-practice": {
+  "alt": "Harmony as Ritual Practice",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/harmony-ritual-practice",
+  "image": "",
+  "link": "https://one.yoso.one/harmony-ritual-practice",
+  "source": "vault",
+  "summary": "",
+  "title": "Harmony as Ritual Practice"
+ },
+ "vault:https://one.yoso.one/harmony-wa": {
+  "alt": "Harmony 和",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/harmony-wa",
+  "image": "",
+  "link": "https://one.yoso.one/harmony-wa",
+  "source": "vault",
+  "summary": "",
+  "title": "Harmony 和"
  },
  "vault:https://one.yoso.one/honour-each-cell-in-your-body": {
   "alt": "Honour Each Cell in Your Body",
@@ -9078,6 +9232,20 @@
   "source": "vault",
   "summary": "",
   "title": "Mindfulness Meditation and Sleep"
+ },
+ "vault:https://one.yoso.one/miteshiro-otoritsugi": {
+  "alt": "miteshiro otoritsugi み手代お取次",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/miteshiro-otoritsugi",
+  "image": "",
+  "link": "https://one.yoso.one/miteshiro-otoritsugi",
+  "source": "vault",
+  "summary": "",
+  "title": "miteshiro otoritsugi み手代お取次"
  },
  "vault:https://one.yoso.one/morning-practice": {
   "alt": "Morning Practice",
@@ -9625,8 +9793,22 @@
   "summary": "",
   "title": "Secondary Nature - The Made World and the Body"
  },
+ "vault:https://one.yoso.one/shinsei": {
+  "alt": "Shinsei video teaser",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei video teaser"
+ },
  "vault:https://one.yoso.one/shinsei-rebirth": {
-  "alt": "Shinsei",
+  "alt": "Shinsei 心性",
   "backlog": false,
   "date": "2026-12-03T16:31:29+09:00",
   "first_seen": "2026-12-03T16:31:29+09:00",
@@ -9637,7 +9819,7 @@
   "link": "https://one.yoso.one/shinsei-rebirth",
   "source": "vault",
   "summary": "",
-  "title": "Shinsei"
+  "title": "Shinsei 心性"
  },
  "vault:https://one.yoso.one/shinsei-visual-language-absorbent-washi": {
   "alt": "4 Absorbent Washi",
@@ -9975,6 +10157,20 @@
   "summary": "",
   "title": "The Gift of Presence"
  },
+ "vault:https://one.yoso.one/the-path-of-the-buddha": {
+  "alt": "The Path of the Buddha",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/the-path-of-the-buddha",
+  "image": "",
+  "link": "https://one.yoso.one/the-path-of-the-buddha",
+  "source": "vault",
+  "summary": "",
+  "title": "The Path of the Buddha"
+ },
  "vault:https://one.yoso.one/the-role-of-the-artist": {
   "alt": "The Role of the artist",
   "backlog": false,
@@ -10044,6 +10240,20 @@
   "source": "vault",
   "summary": "",
   "title": "Vimalakirti Sutra"
+ },
+ "vault:https://one.yoso.one/wa-research": {
+  "alt": "Wa 和 - Research",
+  "backlog": false,
+  "date": "2026-12-08T11:05:47+09:00",
+  "first_seen": "2026-12-08T11:05:47+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/wa-research",
+  "image": "",
+  "link": "https://one.yoso.one/wa-research",
+  "source": "vault",
+  "summary": "",
+  "title": "Wa 和 - Research"
  },
  "vault:https://one.yoso.one/way-of-the-ink": {
   "alt": "Way of the ink",
