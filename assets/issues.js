@@ -56,6 +56,12 @@ window.ON_ISSUES = [
     intro: "",
     pieces: [
       {
+        title: "The White Butterfly",
+        date: "2026-12-08",
+        text: "Spirit of embodiment...\nThe White butterfly...\nharmony in movement...",
+        sign: "Yoso"
+      },
+      {
         title: "Psychonaut Monk – The Alchemist of Stillness",
         wide: true,
         date: "2026-11-09",
