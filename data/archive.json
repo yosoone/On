@@ -5963,7 +5963,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Studies/Buddhism/Concepts/The+Web+of+Dependent+Arising/Dependent+Origination+and+Emptiness",
   "image": "",
   "link": "https://one.yoso.one/Studies/Buddhism/Concepts/The+Web+of+Dependent+Arising/Dependent+Origination+and+Emptiness",
@@ -6103,7 +6103,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Studies/Buddhism/Esoteric/Mandala",
   "image": "",
   "link": "https://one.yoso.one/Studies/Buddhism/Esoteric/Mandala",
@@ -6117,7 +6117,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Studies/Buddhism/Esoteric/Shingon+and+Vajrayana",
   "image": "",
   "link": "https://one.yoso.one/Studies/Buddhism/Esoteric/Shingon+and+Vajrayana",
@@ -6971,7 +6971,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Writings/On/AI/On+the+Use+of+AI",
   "image": "",
   "link": "https://one.yoso.one/Writings/On/AI/On+the+Use+of+AI",
@@ -8603,6 +8603,20 @@
   "summary": "",
   "title": "Aphorisms"
  },
+ "vault:https://one.yoso.one/artists": {
+  "alt": "Artists",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/artists",
+  "image": "",
+  "link": "https://one.yoso.one/artists",
+  "source": "vault",
+  "summary": "",
+  "title": "Artists"
+ },
  "vault:https://one.yoso.one/asahi": {
   "alt": "Asahi",
   "backlog": true,
@@ -8757,6 +8771,20 @@
   "summary": "",
   "title": "Breath Retention in Contemplative Practice"
  },
+ "vault:https://one.yoso.one/buddhism-resources": {
+  "alt": "Buddhism Resources",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/buddhism-resources",
+  "image": "",
+  "link": "https://one.yoso.one/buddhism-resources",
+  "source": "vault",
+  "summary": "",
+  "title": "Buddhism Resources"
+ },
  "vault:https://one.yoso.one/caught-in-plastic-paradise": {
   "alt": "Caught in Plastic Paradise",
   "backlog": true,
@@ -8910,6 +8938,20 @@
   "source": "vault",
   "summary": "",
   "title": "Collective Consciousness"
+ },
+ "vault:https://one.yoso.one/colophon": {
+  "alt": "Colophon",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/colophon",
+  "image": "",
+  "link": "https://one.yoso.one/colophon",
+  "source": "vault",
+  "summary": "",
+  "title": "Colophon"
  },
  "vault:https://one.yoso.one/comet": {
   "alt": "Comet",
@@ -9135,6 +9177,20 @@
   "summary": "",
   "title": "Deguchi Onisaburō 出口王仁三郎 - Study"
  },
+ "vault:https://one.yoso.one/dependent-origination-and-emptiness": {
+  "alt": "Dependent Origination and Emptiness",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/dependent-origination-and-emptiness",
+  "image": "",
+  "link": "https://one.yoso.one/dependent-origination-and-emptiness",
+  "source": "vault",
+  "summary": "",
+  "title": "Dependent Origination and Emptiness"
+ },
  "vault:https://one.yoso.one/dharma": {
   "alt": "Dharma",
   "backlog": false,
@@ -9162,6 +9218,20 @@
   "source": "vault",
   "summary": "",
   "title": "Diamond Sutra"
+ },
+ "vault:https://one.yoso.one/disclaimer": {
+  "alt": "Disclaimer",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/disclaimer",
+  "image": "",
+  "link": "https://one.yoso.one/disclaimer",
+  "source": "vault",
+  "summary": "",
+  "title": "Disclaimer"
  },
  "vault:https://one.yoso.one/donate": {
   "alt": "Donate",
@@ -9247,6 +9317,62 @@
   "summary": "",
   "title": "Embodiment 身体"
  },
+ "vault:https://one.yoso.one/esoteric": {
+  "alt": "Esoteric",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/esoteric",
+  "image": "",
+  "link": "https://one.yoso.one/esoteric",
+  "source": "vault",
+  "summary": "",
+  "title": "Esoteric"
+ },
+ "vault:https://one.yoso.one/esoteric-experience-and-language": {
+  "alt": "Esoteric Experience and Language",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/esoteric-experience-and-language",
+  "image": "",
+  "link": "https://one.yoso.one/esoteric-experience-and-language",
+  "source": "vault",
+  "summary": "",
+  "title": "Esoteric Experience and Language"
+ },
+ "vault:https://one.yoso.one/esoteric-knowledge-as-practice": {
+  "alt": "Esoteric Knowledge as Practice",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/esoteric-knowledge-as-practice",
+  "image": "",
+  "link": "https://one.yoso.one/esoteric-knowledge-as-practice",
+  "source": "vault",
+  "summary": "",
+  "title": "Esoteric Knowledge as Practice"
+ },
+ "vault:https://one.yoso.one/esoteric-vs-exoteric": {
+  "alt": "Esoteric vs Exoteric",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/esoteric-vs-exoteric",
+  "image": "",
+  "link": "https://one.yoso.one/esoteric-vs-exoteric",
+  "source": "vault",
+  "summary": "",
+  "title": "Esoteric vs Exoteric"
+ },
  "vault:https://one.yoso.one/etheric-body": {
   "alt": "Etheric Body",
   "backlog": false,
@@ -9274,6 +9400,20 @@
   "source": "vault",
   "summary": "",
   "title": "Evening E-Readers and Sleep"
+ },
+ "vault:https://one.yoso.one/exoteric": {
+  "alt": "Exoteric",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/exoteric",
+  "image": "",
+  "link": "https://one.yoso.one/exoteric",
+  "source": "vault",
+  "summary": "",
+  "title": "Exoteric"
  },
  "vault:https://one.yoso.one/fractal": {
   "alt": "Fractal",
@@ -9471,6 +9611,20 @@
   "summary": "",
   "title": "The Heart Sutra, Also known as the PrajnaParamita"
  },
+ "vault:https://one.yoso.one/hn": {
+  "alt": "HN",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/hn",
+  "image": "",
+  "link": "https://one.yoso.one/hn",
+  "source": "vault",
+  "summary": "",
+  "title": "HN"
+ },
  "vault:https://one.yoso.one/home-aum": {
   "alt": "Home — AUM",
   "backlog": false,
@@ -9512,6 +9666,20 @@
   "source": "vault",
   "summary": "",
   "title": "How Humans Rewrite Their Own Memories"
+ },
+ "vault:https://one.yoso.one/how-the-notes-work": {
+  "alt": "How the Notes Work",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/how-the-notes-work",
+  "image": "",
+  "link": "https://one.yoso.one/how-the-notes-work",
+  "source": "vault",
+  "summary": "",
+  "title": "How the Notes Work"
  },
  "vault:https://one.yoso.one/how-to-make-ink-with-cherry-blossoms-petals": {
   "alt": "How to make ink with cherry blossoms petals",
@@ -9652,6 +9820,20 @@
   "source": "vault",
   "summary": "",
   "title": "kaji kito"
+ },
+ "vault:https://one.yoso.one/kenmitsu": {
+  "alt": "Kenmitsu 顕密",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/kenmitsu",
+  "image": "",
+  "link": "https://one.yoso.one/kenmitsu",
+  "source": "vault",
+  "summary": "",
+  "title": "Kenmitsu 顕密"
  },
  "vault:https://one.yoso.one/ki": {
   "alt": "ki 気",
@@ -9806,6 +9988,20 @@
   "source": "vault",
   "summary": "",
   "title": "Lotus Position - Padmasana"
+ },
+ "vault:https://one.yoso.one/mandala": {
+  "alt": "Mandala",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/mandala",
+  "image": "",
+  "link": "https://one.yoso.one/mandala",
+  "source": "vault",
+  "summary": "",
+  "title": "Mandala"
  },
  "vault:https://one.yoso.one/mani-mantra": {
   "alt": "mani mantra",
@@ -10058,6 +10254,34 @@
   "source": "vault",
   "summary": "",
   "title": "Ōmoto 大本"
+ },
+ "vault:https://one.yoso.one/on-the-use-of-ai": {
+  "alt": "On the Use of AI",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/on-the-use-of-ai",
+  "image": "",
+  "link": "https://one.yoso.one/on-the-use-of-ai",
+  "source": "vault",
+  "summary": "",
+  "title": "On the Use of AI"
+ },
+ "vault:https://one.yoso.one/online-resources": {
+  "alt": "Online Resources",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/online-resources",
+  "image": "",
+  "link": "https://one.yoso.one/online-resources",
+  "source": "vault",
+  "summary": "",
+  "title": "Online Resources"
  },
  "vault:https://one.yoso.one/origins-of-life-and-consciousness": {
   "alt": "Origins of Life and Consciousness",
@@ -10689,6 +10913,20 @@
   "summary": "",
   "title": "self-cultivation"
  },
+ "vault:https://one.yoso.one/shingon-and-vajrayana": {
+  "alt": "Shingon and Vajrayana",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shingon-and-vajrayana",
+  "image": "",
+  "link": "https://one.yoso.one/shingon-and-vajrayana",
+  "source": "vault",
+  "summary": "",
+  "title": "Shingon and Vajrayana"
+ },
  "vault:https://one.yoso.one/shinsei": {
   "alt": "Shinsei video teaser",
   "backlog": false,
@@ -10899,6 +11137,20 @@
   "summary": "",
   "title": "soft edges - fuzzy boundaries"
  },
+ "vault:https://one.yoso.one/somatic-exercises": {
+  "alt": "Somatic Exercises",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/somatic-exercises",
+  "image": "",
+  "link": "https://one.yoso.one/somatic-exercises",
+  "source": "vault",
+  "summary": "",
+  "title": "Somatic Exercises"
+ },
  "vault:https://one.yoso.one/soul": {
   "alt": "Soul",
   "backlog": false,
@@ -10912,6 +11164,20 @@
   "source": "vault",
   "summary": "",
   "title": "Soul"
+ },
+ "vault:https://one.yoso.one/spirit": {
+  "alt": "Spirit",
+  "backlog": false,
+  "date": "2026-12-09T20:31:23+09:00",
+  "first_seen": "2026-12-09T20:31:23+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/spirit",
+  "image": "",
+  "link": "https://one.yoso.one/spirit",
+  "source": "vault",
+  "summary": "",
+  "title": "Spirit"
  },
  "vault:https://one.yoso.one/subtle-body-across-traditions": {
   "alt": "Subtle Body Across Traditions",
