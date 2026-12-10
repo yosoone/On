@@ -4179,6 +4179,48 @@
   "summary": "",
   "title": "Reality"
  },
+ "vault:https://one.yoso.one/Other/Quotes/Quotes+Index": {
+  "alt": "Quotes Index",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Quotes/Quotes+Index",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Quotes/Quotes+Index",
+  "source": "vault",
+  "summary": "",
+  "title": "Quotes Index"
+ },
+ "vault:https://one.yoso.one/Other/Trails/Thomas+Merton": {
+  "alt": "Thomas Merton",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Trails/Thomas+Merton",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Trails/Thomas+Merton",
+  "source": "vault",
+  "summary": "",
+  "title": "Thomas Merton"
+ },
+ "vault:https://one.yoso.one/Other/Trails/_+Trails": {
+  "alt": "_ Trails",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Trails/_+Trails",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Trails/_+Trails",
+  "source": "vault",
+  "summary": "",
+  "title": "_ Trails"
+ },
  "vault:https://one.yoso.one/Other/Unique+Notes/2026-09-13-shinsei-visual-practice": {
   "alt": "2026-09-13-shinsei-visual-practice",
   "backlog": false,
@@ -6145,7 +6187,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Studies/Buddhism/Esoteric/Shingon/Kukai%2C+the+Letter+A%2C+and+the+Dragon+Girl",
   "image": "",
   "link": "https://one.yoso.one/Studies/Buddhism/Esoteric/Shingon/Kukai%2C+the+Letter+A%2C+and+the+Dragon+Girl",
@@ -9793,6 +9835,20 @@
   "summary": "",
   "title": "Japanese Color Harmony Dictionary"
  },
+ "vault:https://one.yoso.one/japanese-concepts-index": {
+  "alt": "Japanese Concepts Index",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/japanese-concepts-index",
+  "image": "",
+  "link": "https://one.yoso.one/japanese-concepts-index",
+  "source": "vault",
+  "summary": "",
+  "title": "Japanese Concepts Index"
+ },
  "vault:https://one.yoso.one/jing": {
   "alt": "Jing",
   "backlog": false,
@@ -9975,6 +10031,20 @@
   "summary": "",
   "title": "2026-11-21-kougenji-mind"
  },
+ "vault:https://one.yoso.one/kukai-the-letter-a-and-the-dragon-girl": {
+  "alt": "Kukai, the Letter A, and the Dragon Girl",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/kukai-the-letter-a-and-the-dragon-girl",
+  "image": "",
+  "link": "https://one.yoso.one/kukai-the-letter-a-and-the-dragon-girl",
+  "source": "vault",
+  "summary": "",
+  "title": "Kukai, the Letter A, and the Dragon Girl"
+ },
  "vault:https://one.yoso.one/kundalini-and-naga-links": {
   "alt": "kundalini and Naga - Links",
   "backlog": false,
@@ -10002,6 +10072,20 @@
   "source": "vault",
   "summary": "",
   "title": "Lotus Position - Padmasana"
+ },
+ "vault:https://one.yoso.one/ma": {
+  "alt": "Ma 間",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/ma",
+  "image": "",
+  "link": "https://one.yoso.one/ma",
+  "source": "vault",
+  "summary": "",
+  "title": "Ma 間"
  },
  "vault:https://one.yoso.one/mandala": {
   "alt": "Mandala",
@@ -10913,6 +10997,20 @@
   "summary": "",
   "title": "Seed Syllable of Compassion"
  },
+ "vault:https://one.yoso.one/seiza": {
+  "alt": "Seiza 正座",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/seiza",
+  "image": "",
+  "link": "https://one.yoso.one/seiza",
+  "source": "vault",
+  "summary": "",
+  "title": "Seiza 正座"
+ },
  "vault:https://one.yoso.one/self-cultivation": {
   "alt": "self-cultivation",
   "backlog": false,
@@ -11123,6 +11221,34 @@
   "summary": "",
   "title": "8 Yohaku and Ma"
  },
+ "vault:https://one.yoso.one/silence": {
+  "alt": "Silence 沈黙",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/silence",
+  "image": "",
+  "link": "https://one.yoso.one/silence",
+  "source": "vault",
+  "summary": "",
+  "title": "Silence 沈黙"
+ },
+ "vault:https://one.yoso.one/silence-and-natural-sounds": {
+  "alt": "Silence and Natural Sounds",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/silence-and-natural-sounds",
+  "image": "",
+  "link": "https://one.yoso.one/silence-and-natural-sounds",
+  "source": "vault",
+  "summary": "",
+  "title": "Silence and Natural Sounds"
+ },
  "vault:https://one.yoso.one/site-map": {
   "alt": "Site Map",
   "backlog": false,
@@ -11179,6 +11305,20 @@
   "summary": "",
   "title": "Soul"
  },
+ "vault:https://one.yoso.one/sound-and-the-awakening-mind": {
+  "alt": "Sound and the Awakening Mind",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/sound-and-the-awakening-mind",
+  "image": "",
+  "link": "https://one.yoso.one/sound-and-the-awakening-mind",
+  "source": "vault",
+  "summary": "",
+  "title": "Sound and the Awakening Mind"
+ },
  "vault:https://one.yoso.one/spirit": {
   "alt": "Spirit",
   "backlog": false,
@@ -11192,6 +11332,20 @@
   "source": "vault",
   "summary": "",
   "title": "Spirit"
+ },
+ "vault:https://one.yoso.one/spiritual-practice": {
+  "alt": "Spiritual Practice",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/spiritual-practice",
+  "image": "",
+  "link": "https://one.yoso.one/spiritual-practice",
+  "source": "vault",
+  "summary": "",
+  "title": "Spiritual Practice"
  },
  "vault:https://one.yoso.one/subtle-body-across-traditions": {
   "alt": "Subtle Body Across Traditions",
@@ -11612,6 +11766,20 @@
   "source": "vault",
   "summary": "",
   "title": "The Trident Symbol, Past, Present, and Future Applications"
+ },
+ "vault:https://one.yoso.one/thomas-merton-gift-of-silence": {
+  "alt": "Thomas Merton — The Gift of Silence",
+  "backlog": false,
+  "date": "2026-12-11T07:53:02+09:00",
+  "first_seen": "2026-12-11T07:53:02+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/thomas-merton-gift-of-silence",
+  "image": "",
+  "link": "https://one.yoso.one/thomas-merton-gift-of-silence",
+  "source": "vault",
+  "summary": "",
+  "title": "Thomas Merton — The Gift of Silence"
  },
  "vault:https://one.yoso.one/unite-in-kokoro": {
   "alt": "Unite in Kokoro - 心 - Generic Tone",

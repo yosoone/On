@@ -1,7 +1,163 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-10T12:10:08+09:00";
+window.ON_UPDATED = "2026-12-11T07:53:02+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/thomas-merton-gift-of-silence",
+"source": "vault",
+"title": "Thomas Merton — The Gift of Silence",
+"link": "https://one.yoso.one/thomas-merton-gift-of-silence",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Thomas Merton — The Gift of Silence",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/spiritual-practice",
+"source": "vault",
+"title": "Spiritual Practice",
+"link": "https://one.yoso.one/spiritual-practice",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Spiritual Practice",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/sound-and-the-awakening-mind",
+"source": "vault",
+"title": "Sound and the Awakening Mind",
+"link": "https://one.yoso.one/sound-and-the-awakening-mind",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Sound and the Awakening Mind",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/silence-and-natural-sounds",
+"source": "vault",
+"title": "Silence and Natural Sounds",
+"link": "https://one.yoso.one/silence-and-natural-sounds",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Silence and Natural Sounds",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/silence",
+"source": "vault",
+"title": "Silence 沈黙",
+"link": "https://one.yoso.one/silence",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Silence 沈黙",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/seiza",
+"source": "vault",
+"title": "Seiza 正座",
+"link": "https://one.yoso.one/seiza",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Seiza 正座",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/ma",
+"source": "vault",
+"title": "Ma 間",
+"link": "https://one.yoso.one/ma",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Ma 間",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/kukai-the-letter-a-and-the-dragon-girl",
+"source": "vault",
+"title": "Kukai, the Letter A, and the Dragon Girl",
+"link": "https://one.yoso.one/kukai-the-letter-a-and-the-dragon-girl",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Kukai, the Letter A, and the Dragon Girl",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/japanese-concepts-index",
+"source": "vault",
+"title": "Japanese Concepts Index",
+"link": "https://one.yoso.one/japanese-concepts-index",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Japanese Concepts Index",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Trails/_+Trails",
+"source": "vault",
+"title": "_ Trails",
+"link": "https://one.yoso.one/Other/Trails/_+Trails",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "_ Trails",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Trails/Thomas+Merton",
+"source": "vault",
+"title": "Thomas Merton",
+"link": "https://one.yoso.one/Other/Trails/Thomas+Merton",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Thomas Merton",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Quotes/Quotes+Index",
+"source": "vault",
+"title": "Quotes Index",
+"link": "https://one.yoso.one/Other/Quotes/Quotes+Index",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Quotes Index",
+"date": "2026-12-11T07:53:02+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/the-hour-before-dawn",
 "source": "vault",
@@ -5667,7 +5823,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Kukai, the Letter A, and the Dragon Girl",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
