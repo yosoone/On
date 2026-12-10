@@ -1,7 +1,33 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-09T20:31:23+09:00";
+window.ON_UPDATED = "2026-12-10T12:10:08+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/the-hour-before-dawn",
+"source": "vault",
+"title": "The Hour Before Dawn",
+"link": "https://one.yoso.one/the-hour-before-dawn",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Hour Before Dawn",
+"date": "2026-12-10T12:10:08+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+White+Dot+to+Black+Dot",
+"source": "vault",
+"title": "Series - White Dot to Black Dot",
+"link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+White+Dot+to+Black+Dot",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Series - White Dot to Black Dot",
+"date": "2026-12-10T12:10:08+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/spirit",
 "source": "vault",
@@ -6070,7 +6096,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shinsei x Kokoro - Exhibition Concept (Claude proposal, Soseki)",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {

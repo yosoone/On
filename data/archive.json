@@ -5299,6 +5299,20 @@
   "summary": "",
   "title": "Series - Gradations of Consciousness"
  },
+ "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+White+Dot+to+Black+Dot": {
+  "alt": "Series - White Dot to Black Dot",
+  "backlog": false,
+  "date": "2026-12-10T12:10:08+09:00",
+  "first_seen": "2026-12-10T12:10:08+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+White+Dot+to+Black+Dot",
+  "image": "",
+  "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+White+Dot+to+Black+Dot",
+  "source": "vault",
+  "summary": "",
+  "title": "Series - White Dot to Black Dot"
+ },
  "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Sumi+Splash+with+Gold+Leaf": {
   "alt": "Sumi Splash with Gold Leaf",
   "backlog": true,
@@ -5655,7 +5669,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/_to_delete/Shinsei+x+Kokoro+-+Exhibition+Concept+(Claude+proposal%2C+Soseki)",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/_to_delete/Shinsei+x+Kokoro+-+Exhibition+Concept+(Claude+proposal%2C+Soseki)",
@@ -11458,6 +11472,20 @@
   "source": "vault",
   "summary": "",
   "title": "The Gift of Presence"
+ },
+ "vault:https://one.yoso.one/the-hour-before-dawn": {
+  "alt": "The Hour Before Dawn",
+  "backlog": false,
+  "date": "2026-12-10T12:10:08+09:00",
+  "first_seen": "2026-12-10T12:10:08+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/the-hour-before-dawn",
+  "image": "",
+  "link": "https://one.yoso.one/the-hour-before-dawn",
+  "source": "vault",
+  "summary": "",
+  "title": "The Hour Before Dawn"
  },
  "vault:https://one.yoso.one/the-lure-of-stuff": {
   "alt": "The Lure of Stuff",
