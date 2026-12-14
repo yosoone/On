@@ -1,7 +1,59 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-11T07:53:02+09:00";
+window.ON_UPDATED = "2026-12-14T23:15:00+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/meeting-the-crane",
+"source": "vault",
+"title": "27 Meeting the Crane [27]",
+"link": "https://one.yoso.one/meeting-the-crane",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "27 Meeting the Crane [27]",
+"date": "2026-12-14T23:15:00+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Writings/Soul+Journey/Desk/Draft/26+The+Heart+Sutra+as+a+Love+Letter+%5B26%5D",
+"source": "vault",
+"title": "26 The Heart Sutra as a Love Letter [26]",
+"link": "https://one.yoso.one/Writings/Soul+Journey/Desk/Draft/26+The+Heart+Sutra+as+a+Love+Letter+%5B26%5D",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "26 The Heart Sutra as a Love Letter [26]",
+"date": "2026-12-14T23:15:00+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Studies/Mind/Clean+UP/Ja+463+The+Birth+Story+about+(the+Wise+Mariner)+Supp%C4%81raka+(11s)",
+"source": "vault",
+"title": "Ja 463 The Birth Story about (the Wise Mariner) Suppāraka (11s)",
+"link": "https://one.yoso.one/Studies/Mind/Clean+UP/Ja+463+The+Birth+Story+about+(the+Wise+Mariner)+Supp%C4%81raka+(11s)",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Ja 463 The Birth Story about (the Wise Mariner) Suppāraka (11s)",
+"date": "2026-12-14T23:15:00+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/Other/Unique+Notes/2026-12-11-vibration-of-being",
+"source": "vault",
+"title": "2026-12-11-vibration-of-being",
+"link": "https://one.yoso.one/Other/Unique+Notes/2026-12-11-vibration-of-being",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "2026-12-11-vibration-of-being",
+"date": "2026-12-14T23:15:00+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/thomas-merton-gift-of-silence",
 "source": "vault",
@@ -5095,7 +5147,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "The Heart Sutra as a Love Letter",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
