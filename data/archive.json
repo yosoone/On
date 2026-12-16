@@ -5809,7 +5809,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Shinsho+-+Mind-Nature",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Shinsho+-+Mind-Nature",
@@ -10717,6 +10717,20 @@
   "summary": "",
   "title": "Nagas in Buddhism"
  },
+ "vault:https://one.yoso.one/neijing-tu-structure-diagram": {
+  "alt": "Neijing tu 內經圖 - Structure Diagram",
+  "backlog": false,
+  "date": "2026-12-16T17:37:34+09:00",
+  "first_seen": "2026-12-16T17:37:34+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/neijing-tu-structure-diagram",
+  "image": "",
+  "link": "https://one.yoso.one/neijing-tu-structure-diagram",
+  "source": "vault",
+  "summary": "",
+  "title": "Neijing tu 內經圖 - Structure Diagram"
+ },
  "vault:https://one.yoso.one/neijing-tu-the-map-and-its-elements": {
   "alt": "Neijing tu 內經圖 - The Map and Its Elements",
   "backlog": false,
@@ -10730,6 +10744,20 @@
   "source": "vault",
   "summary": "",
   "title": "Neijing tu 內經圖 - The Map and Its Elements"
+ },
+ "vault:https://one.yoso.one/neijing-tu-versions-and-relatives": {
+  "alt": "Neijing tu 內經圖 - Versions and Relatives",
+  "backlog": false,
+  "date": "2026-12-16T17:37:34+09:00",
+  "first_seen": "2026-12-16T17:37:34+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/neijing-tu-versions-and-relatives",
+  "image": "",
+  "link": "https://one.yoso.one/neijing-tu-versions-and-relatives",
+  "source": "vault",
+  "summary": "",
+  "title": "Neijing tu 內經圖 - Versions and Relatives"
  },
  "vault:https://one.yoso.one/neotopia": {
   "alt": "Neotopia",
@@ -11766,6 +11794,20 @@
   "source": "vault",
   "summary": "",
   "title": "8 Yohaku and Ma"
+ },
+ "vault:https://one.yoso.one/shinsho-mind-nature": {
+  "alt": "Shinsho - Mind-Nature",
+  "backlog": false,
+  "date": "2026-12-16T17:37:34+09:00",
+  "first_seen": "2026-12-16T17:37:34+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsho-mind-nature",
+  "image": "",
+  "link": "https://one.yoso.one/shinsho-mind-nature",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsho - Mind-Nature"
  },
  "vault:https://one.yoso.one/silence": {
   "alt": "Silence 沈黙",

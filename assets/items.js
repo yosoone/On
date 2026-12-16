@@ -1,7 +1,46 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-15T22:59:10+09:00";
+window.ON_UPDATED = "2026-12-16T17:37:34+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/shinsho-mind-nature",
+"source": "vault",
+"title": "Shinsho - Mind-Nature",
+"link": "https://one.yoso.one/shinsho-mind-nature",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Shinsho - Mind-Nature",
+"date": "2026-12-16T17:37:34+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/neijing-tu-versions-and-relatives",
+"source": "vault",
+"title": "Neijing tu 內經圖 - Versions and Relatives",
+"link": "https://one.yoso.one/neijing-tu-versions-and-relatives",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Neijing tu 內經圖 - Versions and Relatives",
+"date": "2026-12-16T17:37:34+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/neijing-tu-structure-diagram",
+"source": "vault",
+"title": "Neijing tu 內經圖 - Structure Diagram",
+"link": "https://one.yoso.one/neijing-tu-structure-diagram",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Neijing tu 內經圖 - Structure Diagram",
+"date": "2026-12-16T17:37:34+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/xiuzhen-tu-organ-animals-and-moon-phases",
 "source": "vault",
@@ -6889,7 +6928,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "Shinsho - Mind-Nature",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {
