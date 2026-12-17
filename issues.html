@@ -3,10 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>On: issues</title>
-<meta name="description" content="On: a magazine gathering new work from the Yoso sites: notes, photographs, paintings and short texts.">
-<meta property="og:title" content="On: issues">
+<!-- seo: written by build_pages.py -->
+<title>On · All issues of Yoso&#x27;s magazine</title>
+<meta name="description" content="Every issue of On, Yoso&#x27;s magazine: one for each moon, gathering new notes, photographs, paintings and short texts.">
+<meta name="author" content="Yoso">
+<meta name="theme-color" content="#ECEBE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181A" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://on.yoso.one/issues.html">
+<link rel="icon" type="image/png" href="images/yoso-mark.png">
+<link rel="apple-touch-icon" href="images/yoso-mark.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="On">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="On · All issues of Yoso&#x27;s magazine">
+<meta property="og:description" content="Every issue of On, Yoso&#x27;s magazine: one for each moon, gathering new notes, photographs, paintings and short texts.">
 <meta property="og:url" content="https://on.yoso.one/issues.html">
+<meta property="og:image" content="https://on.yoso.one/images/yoso-mark.png">
+<meta property="og:image:width" content="128">
+<meta property="og:image:height" content="128">
+<meta property="og:image:alt" content="Yoso&#x27;s gold kanji mark">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="On · All issues of Yoso&#x27;s magazine">
+<meta name="twitter:description" content="Every issue of On, Yoso&#x27;s magazine: one for each moon, gathering new notes, photographs, paintings and short texts.">
+<meta name="twitter:image" content="https://on.yoso.one/images/yoso-mark.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://on.yoso.one/#website",
+   "name": "On",
+   "url": "https://on.yoso.one/",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://hub.yoso.one/#yoso"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://hub.yoso.one/#yoso",
+   "name": "Yoso",
+   "url": "https://hub.yoso.one/",
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Miyazaki, Japan"
+   }
+  },
+  {
+   "@type": "Periodical",
+   "@id": "https://on.yoso.one/#periodical",
+   "name": "On",
+   "url": "https://on.yoso.one/",
+   "inLanguage": "en-GB",
+   "description": "On is Yoso's magazine: each moon gathers new notes, photographs, paintings and short texts from his sites in Miyazaki, Japan.",
+   "author": {
+    "@id": "https://hub.yoso.one/#yoso"
+   },
+   "publisher": {
+    "@id": "https://hub.yoso.one/#yoso"
+   },
+   "hasPart": [
+    {
+     "@id": "https://on.yoso.one/issue-2.html#issue"
+    },
+    {
+     "@id": "https://on.yoso.one/issue-1.html#issue"
+    },
+    {
+     "@id": "https://on.yoso.one/issue-0.html#issue"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- /seo -->
 <link rel="alternate" type="application/rss+xml" title="On" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +96,7 @@
 
   <section aria-labelledby="issues-h">
     <div class="section-head"><h2 class="label" id="issues-h">All issues</h2><a class="updated" href="./">This moon →</a></div>
-    <ul class="issues" id="issues"></ul>
+    <ul class="issues" id="issues"><!-- prerender:issues --><li><a href="issue-2.html"><span class="no">No. 2</span><span class="t">霜月 Shimotsuki</span><span class="d">9 December 2026</span></a></li><li><a href="issue-1.html"><span class="no">No. 1</span><span class="t">神無月 Kannazuki</span><span class="d">9 November 2026</span></a></li><li><a href="issue-0.html"><span class="no">No. 0</span><span class="t">長月 Nagatsuki</span><span class="d">30 October 2026</span></a></li><!-- /prerender:issues --></ul>
   </section>
 
   <section aria-labelledby="follow-h">
@@ -61,7 +133,7 @@
 
   <footer>
     <span>&copy; 2026 <a class="hub-link" href="https://hub.yoso.one">Yoso</a> · Miyazaki, Japan</span>
-    <nav aria-label="On"><a href="./">This moon</a> · <a href="issues.html">Issues</a> · <a href="moons.html">Moons</a> · <span class="version" data-version>Beta 0.52</span></nav>
+    <nav aria-label="On"><a href="./">This moon</a> · <a href="issues.html">Issues</a> · <a href="moons.html">Moons</a> · <span class="version" data-version>Beta 0.53</span></nav>
   </footer>
 </main>
 <script src="assets/items.js"></script>

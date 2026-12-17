@@ -24,19 +24,32 @@ Sites it reads (set at the top of `build.py`):
 | Shinsei | `shinsei.yoso.one/assets/works.js` (works with a photo only; placeholders are skipped) |
 | River | `river.yoso.one/feed.xml` |
 
+## Search engines
+
+On's pages are drawn in the browser, so `build_pages.py` also writes them out for search engines and link previews:
+
+- every issue gets its own page, `on.yoso.one/issue-2.html` (older `issue.html?n=2` links still work, and are not indexed);
+- every page gets its title, description, canonical address, social-media preview and structured data (the magazine as a `Periodical`, each issue as a `PublicationIssue`, linked to Yoso on the hub), between the `<!-- seo -->` marks;
+- the front page and `issues.html` carry the current issue and the list of issues as plain text, between the `<!-- prerender -->` marks;
+- `sitemap.xml` lists every page and the pictures shown on it (named in `robots.txt`).
+
+`build.py` runs it after every gathering, so a new issue appears by itself. After editing `issues.js` by hand, run `python3 build_pages.py` before `check.py`. Do not edit the `issue-<number>.html` pages or `sitemap.xml` by hand. It needs Node.
+
+To tell Google about the site once: in Google Search Console, add `on.yoso.one` and submit `https://on.yoso.one/sitemap.xml`. Bing Webmaster Tools can import it from Google.
+
 ## Making an issue
 
 1. Open `assets/issues.js`.
 2. Copy the example inside it, remove the `//` at the start of each line, and fill in the number, title, date and a few lines of introduction.
 3. Under `pieces`, paste the link of each piece, in order. The easiest way to get a link: on On's front page, right-click a piece's 'Read on …' and copy the link address.
-4. Run `python3 check.py`, then commit and push.
+4. Run `python3 build_pages.py` and `python3 check.py`, then commit and push.
 5. Open the issue on the site, press **Copy the letter**, and paste it into a new email in Buttondown. To send it only to On's readers, choose the tag `on`; to send it to everyone, choose all subscribers.
 
 ## Files
 
 - `index.html`: the front page, always the latest issue. Its 'This moon so far' section fills itself with new work dated between the issue's `opens` and `closes`; 'Moons ago' holds work from the same moon in earlier years
 - `moons.html`: the year of moons, one old lunar year per page (`moons.html?y=2027`), with a **Print** button for one A4 landscape sheet
-- `issues.html`, `issue.html`: the list of issues and a single issue (`issue.html?n=1`)
+- `issues.html`, `issue.html`: the list of issues and a single issue; `build_pages.py` makes one page per issue from it (`issue-1.html`)
 - Texts chosen for an issue are kept in the vault, one folder per issue: `Writings/On/` (see `_ On Issues.md` there)
 - `assets/issues.js`: **your list of issues**, the one file you edit
 - `assets/items.js`, `feed.xml`, `data/archive.json`: made by `build.py`; do not edit by hand

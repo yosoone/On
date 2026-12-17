@@ -108,7 +108,7 @@
   }
 
   function issueLink(issue) {
-    return "issue.html?n=" + encodeURIComponent(issue.number);
+    return "issue-" + encodeURIComponent(issue.number) + ".html";
   }
 
   // A piece written straight into the issue (an object in issues.js, not a link):
@@ -288,6 +288,7 @@
       ul.replaceWith(el("p", "empty-note", "No issues yet. The first one is in preparation; the stream on the front page fills itself in the meantime."));
       return;
     }
+    ul.replaceChildren();   // the list written in by build_pages.py, drawn again here
     ISSUES.forEach(function (is) {
       var li = el("li"), a = el("a");
       a.href = issueLink(is);
@@ -336,7 +337,7 @@
   function issue() {
     var root = document.getElementById("issue");
     if (!root) return;
-    var param = new URLSearchParams(location.search).get("n");
+    var param = document.documentElement.getAttribute("data-issue") || new URLSearchParams(location.search).get("n");
     var is = param === null || param === "" ? ISSUES[0]
       : ISSUES.filter(function (x) { return x.number === Number(param); })[0];
     var head = document.getElementById("issue-head");

@@ -22,6 +22,7 @@ import argparse
 import html
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -395,4 +396,8 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    # Issue pages, head blocks and sitemap.xml: rewritten every run, so a new issue
+    # in issues.js appears even when no site has anything new.
+    subprocess.run([sys.executable, str(HERE / "build_pages.py")], check=True)
+    sys.exit(code)

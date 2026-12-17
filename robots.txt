@@ -13,3 +13,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://on.yoso.one/sitemap.xml
