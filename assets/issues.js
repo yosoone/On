@@ -48,6 +48,16 @@
 */
 window.ON_ISSUES = [
   {
+    number: 2,
+    title: "霜月 Shimotsuki",
+    date: "2026-12-09",
+    opens: "2026-12-09",
+    closes: "2027-01-07",
+    intro: "",
+    pieces: [],
+    past: []
+  },
+  {
     number: 1,
     title: "神無月 Kannazuki",
     date: "2026-11-09",
