@@ -1,7 +1,59 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-16T17:37:34+09:00";
+window.ON_UPDATED = "2026-12-17T14:05:11+09:00";
 window.ON_ITEMS = [
+{
+"uid": "river:river-t322",
+"source": "river",
+"title": "Shimmering surface",
+"link": "https://river.yoso.one/t/322/",
+"summary": "Shimmering surface,\nBlinding reflections of forgotten desires.\nHidden in the shadow’s depths.\nYoso",
+"image": "",
+"full": "",
+"alt": "Shimmering surface",
+"date": "2026-12-17T14:00:24+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "river:river-t118",
+"source": "river",
+"title": "Exploring the abyss",
+"link": "https://river.yoso.one/t/118/",
+"summary": "Exploring the abyss…\nI have found you…\nYoso",
+"image": "",
+"full": "",
+"alt": "Exploring the abyss",
+"date": "2026-12-17T14:00:16+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "river:river-t327",
+"source": "river",
+"title": "Through the breath and the mindset",
+"link": "https://river.yoso.one/t/327/",
+"summary": "A calm current within an ocean of vibrations.\nYoso",
+"image": "",
+"full": "",
+"alt": "Through the breath and the mindset",
+"date": "2026-12-17T14:00:15+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "river:river-t297",
+"source": "river",
+"title": "Hidden in darkness",
+"link": "https://river.yoso.one/t/297/",
+"summary": "Hidden in darkness, I feel you in my chest. Bright in the sky, you make me blind.\nYoso",
+"image": "",
+"full": "",
+"alt": "Hidden in darkness",
+"date": "2026-12-17T14:00:14+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/shinsho-mind-nature",
 "source": "vault",
