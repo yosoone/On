@@ -1,7 +1,33 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-17T22:12:20+09:00";
+window.ON_UPDATED = "2026-12-18T14:28:28+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/the-gentle-way-a-research-note",
+"source": "vault",
+"title": "The Gentle Way 柔道 - A Research Note",
+"link": "https://one.yoso.one/the-gentle-way-a-research-note",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "The Gentle Way 柔道 - A Research Note",
+"date": "2026-12-18T14:28:28+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/do-essence-of-the-japanese-ways",
+"source": "vault",
+"title": "道 Dō - The Essence of the Japanese Ways",
+"link": "https://one.yoso.one/do-essence-of-the-japanese-ways",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "道 Dō - The Essence of the Japanese Ways",
+"date": "2026-12-18T14:28:28+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/river-through-the-breath-and-the-mindset-japanese",
 "source": "vault",
@@ -493,7 +519,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "River 川 - Timeline",
 "date": "2026-12-15T22:59:10+09:00",
-"gone": false,
+"gone": true,
 "backlog": false
 },
 {

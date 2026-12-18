@@ -9597,6 +9597,20 @@
   "summary": "",
   "title": "Disclaimer"
  },
+ "vault:https://one.yoso.one/do-essence-of-the-japanese-ways": {
+  "alt": "道 Dō - The Essence of the Japanese Ways",
+  "backlog": false,
+  "date": "2026-12-18T14:28:28+09:00",
+  "first_seen": "2026-12-18T14:28:28+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/do-essence-of-the-japanese-ways",
+  "image": "",
+  "link": "https://one.yoso.one/do-essence-of-the-japanese-ways",
+  "source": "vault",
+  "summary": "",
+  "title": "道 Dō - The Essence of the Japanese Ways"
+ },
  "vault:https://one.yoso.one/dogen-on-language-and-experience": {
   "alt": "Dogen on Language and Experience",
   "backlog": false,
@@ -11787,7 +11801,7 @@
   "date": "2026-12-15T22:59:10+09:00",
   "first_seen": "2026-12-15T22:59:10+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/river-timeline",
   "image": "",
   "link": "https://one.yoso.one/river-timeline",
@@ -12592,6 +12606,20 @@
   "source": "vault",
   "summary": "",
   "title": "The Etymological and Cultural Relationship Between Nymph and Nymphomaniac"
+ },
+ "vault:https://one.yoso.one/the-gentle-way-a-research-note": {
+  "alt": "The Gentle Way 柔道 - A Research Note",
+  "backlog": false,
+  "date": "2026-12-18T14:28:28+09:00",
+  "first_seen": "2026-12-18T14:28:28+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/the-gentle-way-a-research-note",
+  "image": "",
+  "link": "https://one.yoso.one/the-gentle-way-a-research-note",
+  "source": "vault",
+  "summary": "",
+  "title": "The Gentle Way 柔道 - A Research Note"
  },
  "vault:https://one.yoso.one/the-gift-of-presence": {
   "alt": "The Gift of Presence",
