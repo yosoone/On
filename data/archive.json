@@ -4277,6 +4277,20 @@
   "summary": "",
   "title": "Kokoro - Quotes & Passages"
  },
+ "vault:https://one.yoso.one/Other/Nodes/Moon+Reflection": {
+  "alt": "Moon Reflection",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Nodes/Moon+Reflection",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Nodes/Moon+Reflection",
+  "source": "vault",
+  "summary": "",
+  "title": "Moon Reflection"
+ },
  "vault:https://one.yoso.one/Other/Nodes/Reality": {
   "alt": "Reality",
   "backlog": true,
@@ -4290,6 +4304,20 @@
   "source": "vault",
   "summary": "",
   "title": "Reality"
+ },
+ "vault:https://one.yoso.one/Other/Nodes/Sun+Moon+Perception": {
+  "alt": "Sun Moon Perception",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Other/Nodes/Sun+Moon+Perception",
+  "image": "",
+  "link": "https://one.yoso.one/Other/Nodes/Sun+Moon+Perception",
+  "source": "vault",
+  "summary": "",
+  "title": "Sun Moon Perception"
  },
  "vault:https://one.yoso.one/Other/Nodes/Truth+-+Unique+Notes": {
   "alt": "Truth - Unique Notes",
@@ -5515,7 +5543,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Rainbow+-+Light+Divided",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Rainbow+-+Light+Divided",
@@ -5529,7 +5557,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+Gradations+of+Consciousness",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+Gradations+of+Consciousness",
@@ -5543,7 +5571,7 @@
   "date": "2026-12-10T12:10:08+09:00",
   "first_seen": "2026-12-10T12:10:08+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+White+Dot+to+Black+Dot",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Series+-+White+Dot+to+Black+Dot",
@@ -5557,7 +5585,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Sumi+Splash+with+Gold+Leaf",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Artwork+Concepts/Sumi+Splash+with+Gold+Leaf",
@@ -5886,6 +5914,20 @@
   "source": "vault",
   "summary": "",
   "title": "Shinsho - Mind-Nature"
+ },
+ "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Sources/01+Raw/Shinsei+-+Working+Notes": {
+  "alt": "Shinsei - Working Notes",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Sources/01+Raw/Shinsei+-+Working+Notes",
+  "image": "",
+  "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Sources/01+Raw/Shinsei+-+Working+Notes",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei - Working Notes"
  },
  "vault:https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Unique+Notes/_Shinsei+Unique+Notes+Index": {
   "alt": "_Shinsei Unique Notes Index",
@@ -8925,6 +8967,20 @@
   "summary": "",
   "title": "Artists"
  },
+ "vault:https://one.yoso.one/artwork-concepts": {
+  "alt": "_Artwork Concepts",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/artwork-concepts",
+  "image": "",
+  "link": "https://one.yoso.one/artwork-concepts",
+  "source": "vault",
+  "summary": "",
+  "title": "_Artwork Concepts"
+ },
  "vault:https://one.yoso.one/asahi": {
   "alt": "Asahi",
   "backlog": true,
@@ -9204,6 +9260,34 @@
   "source": "vault",
   "summary": "",
   "title": "_Cherry blossoms - Sakura to clean up"
+ },
+ "vault:https://one.yoso.one/child-and-partner-in-the-scroll": {
+  "alt": "Child and Partner in the Scroll",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/child-and-partner-in-the-scroll",
+  "image": "",
+  "link": "https://one.yoso.one/child-and-partner-in-the-scroll",
+  "source": "vault",
+  "summary": "",
+  "title": "Child and Partner in the Scroll"
+ },
+ "vault:https://one.yoso.one/child-in-the-scroll": {
+  "alt": "Child in the Scroll",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/child-in-the-scroll",
+  "image": "",
+  "link": "https://one.yoso.one/child-in-the-scroll",
+  "source": "vault",
+  "summary": "",
+  "title": "Child in the Scroll"
  },
  "vault:https://one.yoso.one/china-power-off": {
   "alt": "China Power Off",
@@ -9603,7 +9687,7 @@
   "date": "2026-12-18T14:28:28+09:00",
   "first_seen": "2026-12-18T14:28:28+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/do-essence-of-the-japanese-ways",
   "image": "",
   "link": "https://one.yoso.one/do-essence-of-the-japanese-ways",
@@ -9961,6 +10045,20 @@
   "summary": "",
   "title": "The Future of Consciousness"
  },
+ "vault:https://one.yoso.one/generations-in-the-heart": {
+  "alt": "Generations in the Heart",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/generations-in-the-heart",
+  "image": "",
+  "link": "https://one.yoso.one/generations-in-the-heart",
+  "source": "vault",
+  "summary": "",
+  "title": "Generations in the Heart"
+ },
  "vault:https://one.yoso.one/genjokoan": {
   "alt": "Genjokoan",
   "backlog": false,
@@ -10143,6 +10241,20 @@
   "summary": "",
   "title": "The Heart Sutra, Also known as the PrajnaParamita"
  },
+ "vault:https://one.yoso.one/heaven-and-earth-meet-at-the-heart": {
+  "alt": "Heaven and Earth Meet at the Heart",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/heaven-and-earth-meet-at-the-heart",
+  "image": "",
+  "link": "https://one.yoso.one/heaven-and-earth-meet-at-the-heart",
+  "source": "vault",
+  "summary": "",
+  "title": "Heaven and Earth Meet at the Heart"
+ },
  "vault:https://one.yoso.one/hn": {
   "alt": "HN",
   "backlog": false,
@@ -10184,6 +10296,20 @@
   "source": "vault",
   "summary": "",
   "title": "Honour Each Cell in Your Body"
+ },
+ "vault:https://one.yoso.one/honshi": {
+  "alt": "Honshi",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/honshi",
+  "image": "",
+  "link": "https://one.yoso.one/honshi",
+  "source": "vault",
+  "summary": "",
+  "title": "Honshi"
  },
  "vault:https://one.yoso.one/how-humans-rewrite-their-own-memories": {
   "alt": "How Humans Rewrite Their Own Memories",
@@ -10380,6 +10506,20 @@
   "source": "vault",
   "summary": "",
   "title": "Jodo shinshu sect honganji school"
+ },
+ "vault:https://one.yoso.one/ju-a-research-note": {
+  "alt": "Jū 柔 - A Research Note",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/ju-a-research-note",
+  "image": "",
+  "link": "https://one.yoso.one/ju-a-research-note",
+  "source": "vault",
+  "summary": "",
+  "title": "Jū 柔 - A Research Note"
  },
  "vault:https://one.yoso.one/kaji-kito": {
   "alt": "kaji kito",
@@ -10604,6 +10744,20 @@
   "source": "vault",
   "summary": "",
   "title": "Ma 間"
+ },
+ "vault:https://one.yoso.one/man-and-woman-in-the-scroll": {
+  "alt": "Man and Woman in the Scroll",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/man-and-woman-in-the-scroll",
+  "image": "",
+  "link": "https://one.yoso.one/man-and-woman-in-the-scroll",
+  "source": "vault",
+  "summary": "",
+  "title": "Man and Woman in the Scroll"
  },
  "vault:https://one.yoso.one/mandala": {
   "alt": "Mandala",
@@ -11164,6 +11318,34 @@
   "source": "vault",
   "summary": "",
   "title": "Privacy and the Safe Space"
+ },
+ "vault:https://one.yoso.one/proportions": {
+  "alt": "_Proportions",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/proportions",
+  "image": "",
+  "link": "https://one.yoso.one/proportions",
+  "source": "vault",
+  "summary": "",
+  "title": "_Proportions"
+ },
+ "vault:https://one.yoso.one/rainbow-light-divided": {
+  "alt": "Rainbow - Light Divided",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/rainbow-light-divided",
+  "image": "",
+  "link": "https://one.yoso.one/rainbow-light-divided",
+  "source": "vault",
+  "summary": "",
+  "title": "Rainbow - Light Divided"
  },
  "vault:https://one.yoso.one/refining-the-breath-into-spirit": {
   "alt": "Refining the Breath into Spirit 煉氣化神",
@@ -11921,6 +12103,20 @@
   "summary": "",
   "title": "sakura - Project Flow"
  },
+ "vault:https://one.yoso.one/scales": {
+  "alt": "_Scales",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/scales",
+  "image": "",
+  "link": "https://one.yoso.one/scales",
+  "source": "vault",
+  "summary": "",
+  "title": "_Scales"
+ },
  "vault:https://one.yoso.one/secondary-nature": {
   "alt": "Secondary Nature - The Made World and the Body",
   "backlog": false,
@@ -11977,6 +12173,34 @@
   "summary": "",
   "title": "self-cultivation"
  },
+ "vault:https://one.yoso.one/series-gradations-of-consciousness": {
+  "alt": "Series - Gradations of Consciousness",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/series-gradations-of-consciousness",
+  "image": "",
+  "link": "https://one.yoso.one/series-gradations-of-consciousness",
+  "source": "vault",
+  "summary": "",
+  "title": "Series - Gradations of Consciousness"
+ },
+ "vault:https://one.yoso.one/series-white-dot-to-black-dot": {
+  "alt": "Series - White Dot to Black Dot",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/series-white-dot-to-black-dot",
+  "image": "",
+  "link": "https://one.yoso.one/series-white-dot-to-black-dot",
+  "source": "vault",
+  "summary": "",
+  "title": "Series - White Dot to Black Dot"
+ },
  "vault:https://one.yoso.one/shingon-and-vajrayana": {
   "alt": "Shingon and Vajrayana",
   "backlog": false,
@@ -12005,6 +12229,20 @@
   "summary": "",
   "title": "Shinsei video teaser"
  },
+ "vault:https://one.yoso.one/shinsei-one-life": {
+  "alt": "Shinsei One Life",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei-one-life",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei-one-life",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei One Life"
+ },
  "vault:https://one.yoso.one/shinsei-rebirth": {
   "alt": "Shinsei 心性",
   "backlog": false,
@@ -12018,6 +12256,90 @@
   "source": "vault",
   "summary": "",
   "title": "Shinsei 心性"
+ },
+ "vault:https://one.yoso.one/shinsei-scroll-proportions": {
+  "alt": "Shinsei Scroll Proportions",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei-scroll-proportions",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei-scroll-proportions",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei Scroll Proportions"
+ },
+ "vault:https://one.yoso.one/shinsei-scroll-proportions-38-mm": {
+  "alt": "Shinsei Scroll Proportions 38 mm",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei-scroll-proportions-38-mm",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei-scroll-proportions-38-mm",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei Scroll Proportions 38 mm"
+ },
+ "vault:https://one.yoso.one/shinsei-scroll-proportions-golden": {
+  "alt": "Shinsei Scroll Proportions - Golden",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei-scroll-proportions-golden",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei-scroll-proportions-golden",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei Scroll Proportions - Golden"
+ },
+ "vault:https://one.yoso.one/shinsei-scroll-proportions-jaanus": {
+  "alt": "Shinsei Scroll Proportions - JAANUS",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei-scroll-proportions-jaanus",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei-scroll-proportions-jaanus",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei Scroll Proportions - JAANUS"
+ },
+ "vault:https://one.yoso.one/shinsei-scroll-proportions-yokomono": {
+  "alt": "Shinsei Scroll Proportions - Yokomono",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei-scroll-proportions-yokomono",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei-scroll-proportions-yokomono",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei Scroll Proportions - Yokomono"
+ },
+ "vault:https://one.yoso.one/shinsei-spiral": {
+  "alt": "Shinsei Spiral",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/shinsei-spiral",
+  "image": "",
+  "link": "https://one.yoso.one/shinsei-spiral",
+  "source": "vault",
+  "summary": "",
+  "title": "Shinsei Spiral"
  },
  "vault:https://one.yoso.one/shinsei-visual-language-absorbent-washi": {
   "alt": "4 Absorbent Washi",
@@ -12368,6 +12690,20 @@
   "source": "vault",
   "summary": "",
   "title": "Suffering"
+ },
+ "vault:https://one.yoso.one/sumi-splash-with-gold-leaf": {
+  "alt": "Sumi Splash with Gold Leaf",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/sumi-splash-with-gold-leaf",
+  "image": "",
+  "link": "https://one.yoso.one/sumi-splash-with-gold-leaf",
+  "source": "vault",
+  "summary": "",
+  "title": "Sumi Splash with Gold Leaf"
  },
  "vault:https://one.yoso.one/sunrise": {
   "alt": "Sunrise",
@@ -12788,6 +13124,20 @@
   "source": "vault",
   "summary": "",
   "title": "Thomas Merton — The Gift of Silence"
+ },
+ "vault:https://one.yoso.one/three-circles-in-the-scroll": {
+  "alt": "Three Circles in the Scroll",
+  "backlog": false,
+  "date": "2026-12-21T06:39:50+09:00",
+  "first_seen": "2026-12-21T06:39:50+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/three-circles-in-the-scroll",
+  "image": "",
+  "link": "https://one.yoso.one/three-circles-in-the-scroll",
+  "source": "vault",
+  "summary": "",
+  "title": "Three Circles in the Scroll"
  },
  "vault:https://one.yoso.one/turtle-and-snake-spirit-of-the-gallbladder": {
   "alt": "Turtle and Snake 龜蛇 - Spirit of the Gallbladder",
