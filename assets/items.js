@@ -1,7 +1,20 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-21T06:39:50+09:00";
+window.ON_UPDATED = "2026-12-28T15:44:04+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/isobe-roshi-why-zen-could-never-be-destroyed-transcript",
+"source": "vault",
+"title": "Why Zen Buddhism Could Never Be Destroyed - Isobe Rōshi",
+"link": "https://one.yoso.one/isobe-roshi-why-zen-could-never-be-destroyed-transcript",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Why Zen Buddhism Could Never Be Destroyed - Isobe Rōshi",
+"date": "2026-12-28T15:44:04+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/three-circles-in-the-scroll",
 "source": "vault",
