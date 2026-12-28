@@ -1,6 +1,6 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-28T15:44:04+09:00";
+window.ON_UPDATED = "2026-12-29T07:32:19+09:00";
 window.ON_ITEMS = [
 {
 "uid": "vault:https://one.yoso.one/isobe-roshi-why-zen-could-never-be-destroyed-transcript",
@@ -363,7 +363,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "道 Dō - The Essence of the Japanese Ways",
 "date": "2026-12-18T14:28:28+09:00",
-"gone": true,
+"gone": false,
 "backlog": false
 },
 {
