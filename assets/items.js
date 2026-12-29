@@ -1,7 +1,72 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-29T07:32:19+09:00";
+window.ON_UPDATED = "2026-12-30T05:00:18+09:00";
 window.ON_ITEMS = [
+{
+"uid": "shinsei:shinsei-shinsei-03.jpg",
+"source": "shinsei",
+"title": "Shinsei 03",
+"link": "https://shinsei.yoso.one/works.html",
+"summary": "Original Shinsei Seeds, work on paper",
+"image": "https://shinsei.yoso.one/images/shinsei-03.jpg",
+"full": "https://shinsei.yoso.one/images/shinsei-03.jpg",
+"alt": "Shinsei 03, Original Shinsei Seeds, work on paper",
+"date": "2026-12-30T05:00:18+09:00",
+"gone": false,
+"backlog": true
+},
+{
+"uid": "shinsei:shinsei-shinsei-02.jpg",
+"source": "shinsei",
+"title": "Shinsei 02",
+"link": "https://shinsei.yoso.one/works.html",
+"summary": "Original Shinsei Seeds, work on paper",
+"image": "https://shinsei.yoso.one/images/shinsei-02.jpg",
+"full": "https://shinsei.yoso.one/images/shinsei-02.jpg",
+"alt": "Shinsei 02, Original Shinsei Seeds, work on paper",
+"date": "2026-12-30T05:00:18+09:00",
+"gone": false,
+"backlog": true
+},
+{
+"uid": "shinsei:shinsei-shinsei-01.jpg",
+"source": "shinsei",
+"title": "Shinsei 01",
+"link": "https://shinsei.yoso.one/works.html",
+"summary": "Original Shinsei Seeds, work on paper",
+"image": "https://shinsei.yoso.one/images/shinsei-01.jpg",
+"full": "https://shinsei.yoso.one/images/shinsei-01.jpg",
+"alt": "Shinsei 01, Original Shinsei Seeds, work on paper",
+"date": "2026-12-30T05:00:18+09:00",
+"gone": false,
+"backlog": true
+},
+{
+"uid": "shinsei:shinsei-love.jpg",
+"source": "shinsei",
+"title": "Love",
+"link": "https://shinsei.yoso.one/works.html",
+"summary": "c. 2011, Work on paper",
+"image": "https://shinsei.yoso.one/images/love.jpg",
+"full": "https://shinsei.yoso.one/images/love.jpg",
+"alt": "Love, Work on paper",
+"date": "2026-12-30T05:00:18+09:00",
+"gone": false,
+"backlog": true
+},
+{
+"uid": "shinsei:shinsei-austria.jpg",
+"source": "shinsei",
+"title": "Austria",
+"link": "https://shinsei.yoso.one/works.html",
+"summary": "Hanging scroll",
+"image": "https://shinsei.yoso.one/images/austria.jpg",
+"full": "https://shinsei.yoso.one/images/austria.jpg",
+"alt": "Austria, Hanging scroll",
+"date": "2026-12-30T05:00:18+09:00",
+"gone": false,
+"backlog": true
+},
 {
 "uid": "vault:https://one.yoso.one/isobe-roshi-why-zen-could-never-be-destroyed-transcript",
 "source": "vault",
