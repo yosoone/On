@@ -1,6 +1,6 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-30T05:00:18+09:00";
+window.ON_UPDATED = "2026-12-30T15:36:17+09:00";
 window.ON_ITEMS = [
 {
 "uid": "shinsei:shinsei-shinsei-03.jpg",
@@ -44,12 +44,12 @@ window.ON_ITEMS = [
 {
 "uid": "shinsei:shinsei-love.jpg",
 "source": "shinsei",
-"title": "Love",
+"title": "Love 愛",
 "link": "https://shinsei.yoso.one/works.html",
-"summary": "c. 2011, Work on paper",
+"summary": "c. 2011, Sumi ink and gold paint on paper",
 "image": "https://shinsei.yoso.one/images/love.jpg",
 "full": "https://shinsei.yoso.one/images/love.jpg",
-"alt": "Love, Work on paper",
+"alt": "Love 愛, Sumi ink and gold paint on paper",
 "date": "2026-12-30T05:00:18+09:00",
 "gone": false,
 "backlog": true
