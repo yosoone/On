@@ -9719,6 +9719,20 @@
   "summary": "",
   "title": "Dependent Origination and Emptiness"
  },
+ "vault:https://one.yoso.one/devotion": {
+  "alt": "Devotion",
+  "backlog": false,
+  "date": "2026-12-31T15:30:32+09:00",
+  "first_seen": "2026-12-31T15:30:32+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/devotion",
+  "image": "",
+  "link": "https://one.yoso.one/devotion",
+  "source": "vault",
+  "summary": "",
+  "title": "Devotion"
+ },
  "vault:https://one.yoso.one/dharma": {
   "alt": "Dharma",
   "backlog": false,
@@ -9872,6 +9886,20 @@
   "source": "vault",
   "summary": "",
   "title": "Each drop is consciousness"
+ },
+ "vault:https://one.yoso.one/emanation": {
+  "alt": "Emanation",
+  "backlog": false,
+  "date": "2026-12-31T15:30:32+09:00",
+  "first_seen": "2026-12-31T15:30:32+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/emanation",
+  "image": "",
+  "link": "https://one.yoso.one/emanation",
+  "source": "vault",
+  "summary": "",
+  "title": "Emanation"
  },
  "vault:https://one.yoso.one/embodiment": {
   "alt": "Embodiment 身体",

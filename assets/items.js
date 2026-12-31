@@ -1,7 +1,33 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-30T15:36:17+09:00";
+window.ON_UPDATED = "2026-12-31T15:30:32+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/emanation",
+"source": "vault",
+"title": "Emanation",
+"link": "https://one.yoso.one/emanation",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Emanation",
+"date": "2026-12-31T15:30:32+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/devotion",
+"source": "vault",
+"title": "Devotion",
+"link": "https://one.yoso.one/devotion",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Devotion",
+"date": "2026-12-31T15:30:32+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "shinsei:shinsei-shinsei-03.jpg",
 "source": "shinsei",
