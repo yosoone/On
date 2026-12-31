@@ -1,7 +1,33 @@
 /* Made by build.py: do not edit by hand. */
 window.ON_SOURCES = [{"key": "vault", "name": "One", "kanji": "一", "site": "https://one.yoso.one/"}, {"key": "kuro", "name": "Kuro", "kanji": "黒", "site": "https://kuro.yoso.one/"}, {"key": "shinsei", "name": "Shinsei", "kanji": "心", "site": "https://shinsei.yoso.one/"}, {"key": "river", "name": "River", "kanji": "川", "site": "https://river.yoso.one/"}, {"key": "pics", "name": "Seen", "kanji": "見", "site": "https://on.yoso.one/"}];
-window.ON_UPDATED = "2026-12-31T15:30:32+09:00";
+window.ON_UPDATED = "2027-01-01T04:53:56+09:00";
 window.ON_ITEMS = [
+{
+"uid": "vault:https://one.yoso.one/sunago",
+"source": "vault",
+"title": "Sunago 砂子",
+"link": "https://one.yoso.one/sunago",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "Sunago 砂子",
+"date": "2027-01-01T04:53:56+09:00",
+"gone": false,
+"backlog": false
+},
+{
+"uid": "vault:https://one.yoso.one/on-the-use-of-gold",
+"source": "vault",
+"title": "_On the use of gold",
+"link": "https://one.yoso.one/on-the-use-of-gold",
+"summary": "",
+"image": "",
+"full": "",
+"alt": "_On the use of gold",
+"date": "2027-01-01T04:53:56+09:00",
+"gone": false,
+"backlog": false
+},
 {
 "uid": "vault:https://one.yoso.one/emanation",
 "source": "vault",
@@ -7903,7 +7929,7 @@ window.ON_ITEMS = [
 "full": "",
 "alt": "_On the use of gold",
 "date": "2026-11-30T13:41:47+09:00",
-"gone": false,
+"gone": true,
 "backlog": true
 },
 {

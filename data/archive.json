@@ -5791,7 +5791,7 @@
   "date": "2026-11-30T13:41:47+09:00",
   "first_seen": "2026-11-30T13:41:47+09:00",
   "full": "",
-  "gone": false,
+  "gone": true,
   "id": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/On+the+use+of+gold/_On+the+use+of+gold",
   "image": "",
   "link": "https://one.yoso.one/Shinsei+%E5%BF%83%E6%80%A7+%E2%80%94+Rebirth/Painting+process/On+the+use+of+gold/_On+the+use+of+gold",
@@ -11245,6 +11245,20 @@
   "summary": "",
   "title": "On the Use of AI"
  },
+ "vault:https://one.yoso.one/on-the-use-of-gold": {
+  "alt": "_On the use of gold",
+  "backlog": false,
+  "date": "2027-01-01T04:53:56+09:00",
+  "first_seen": "2027-01-01T04:53:56+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/on-the-use-of-gold",
+  "image": "",
+  "link": "https://one.yoso.one/on-the-use-of-gold",
+  "source": "vault",
+  "summary": "",
+  "title": "_On the use of gold"
+ },
  "vault:https://one.yoso.one/online-resources": {
   "alt": "Online Resources",
   "backlog": false,
@@ -12826,6 +12840,20 @@
   "source": "vault",
   "summary": "",
   "title": "Sumi Splash with Gold Leaf"
+ },
+ "vault:https://one.yoso.one/sunago": {
+  "alt": "Sunago 砂子",
+  "backlog": false,
+  "date": "2027-01-01T04:53:56+09:00",
+  "first_seen": "2027-01-01T04:53:56+09:00",
+  "full": "",
+  "gone": false,
+  "id": "https://one.yoso.one/sunago",
+  "image": "",
+  "link": "https://one.yoso.one/sunago",
+  "source": "vault",
+  "summary": "",
+  "title": "Sunago 砂子"
  },
  "vault:https://one.yoso.one/sunrise": {
   "alt": "Sunrise",
