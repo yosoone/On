@@ -48,7 +48,6 @@ To tell Google about the site once: in Google Search Console, add `on.yoso.one` 
 ## Files
 
 - `index.html`: the front page, always the latest issue. Its 'This moon so far' section fills itself with new work dated between the issue's `opens` and `closes`; 'Moons ago' holds work from the same moon in earlier years
-- `moons.html`: the year of moons, one old lunar year per page (`moons.html?y=2027`), with a **Print** button for one A4 landscape sheet
 - `issues.html`, `issue.html`: the list of issues and a single issue; `build_pages.py` makes one page per issue from it (`issue-1.html`)
 - Texts chosen for an issue are kept in the vault, one folder per issue: `Writings/On/` (see `_ On Issues.md` there)
 - `assets/issues.js`: **your list of issues**, the one file you edit
@@ -64,7 +63,7 @@ To tell Google about the site once: in Google Search Console, add `on.yoso.one` 
 
 ## The moon calendar
 
-The front page carries **tonight's moon** as a widget beside the title (below it on phones): the moon, the old date (for example 長月 二十日), the named night where there is one, the solar term and *kō* in force, and the days to the next new moon. It links to the year of moons. Any page can show it with `<div data-moon-widget="medium"></div>` (or `small`, `large`), loading `issues.js`, `moons.js` and `moon.js`. **The year of moons** (`moons.html`) shows a whole old lunar year, from 睦月 Mutsuki to 師走 Shiwasu, and prints on one A4 landscape sheet.
+The front page carries **tonight's moon** as a widget beside the title (below it on phones): the moon, the old date (for example 長月 二十日), the named night where there is one, the solar term and *kō* in force, and the days to the next new moon. It links to the year of moons on [calendar.yoso.one](https://calendar.yoso.one/), which took over On's own moons page on 2 January 2027. Any page can show it with `<div data-moon-widget="medium"></div>` (or `small`, `large`), loading `issues.js`, `moons.js` and `moon.js`.
 
 Everything is in Japan time. Each moon is drawn as it looks at 9 pm, waxing on the right. Months begin on the day of the new moon and take their number from the principal solar term that falls in them; a month without one is a leap month (閏月). A month's name links to its issue when an issue in `issues.js` has the same `opens` date.
 

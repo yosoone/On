@@ -328,16 +328,7 @@ def main():
     p.write_text(page, encoding="utf-8")
     sitemap.insert(1, (SITE + "issues.html", [], issues[0].get("date") if issues else None))
 
-    # the year of moons
-    p = HERE / "moons.html"
-    page = p.read_text(encoding="utf-8")
-    page = set_head(page, head("On · The year of moons", "The old Japanese lunar year, month by month: each moon's "
-                               "name, its nights, the 24 solar terms and the 72 seasons, from On, Yoso's magazine.",
-                               SITE + "moons.html", preview_image([]),
-                               BASE_GRAPH + [{"@type": "WebPage", "@id": SITE + "moons.html", "url": SITE + "moons.html",
-                                              "name": "The year of moons", "isPartOf": {"@id": SITE + "#website"}}]))
-    p.write_text(page, encoding="utf-8")
-    sitemap.insert(2, (SITE + "moons.html", [], None))
+    # the year of moons now lives on calendar.yoso.one (moons.html removed, 2 January 2027)
 
     # sitemap.xml
     x = ['<?xml version="1.0" encoding="UTF-8"?>',
