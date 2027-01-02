@@ -54,7 +54,15 @@ window.ON_ISSUES = [
     opens: "2026-12-09",
     closes: "2027-01-07",
     intro: "",
-    pieces: [],
+    pieces: [
+      {
+        title: "Noble Legacy",
+        date: "2027-01-01",
+        original: "高貴な遺産\n温かい心と確かな手をもって、共に明るい未来を築きます",
+        text: "With warm hearts and steady hands, we build a bright future together.\n\n🙏",
+        sign: "Yoso"
+      }
+    ],
     past: []
   },
   {
