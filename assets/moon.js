@@ -263,7 +263,7 @@
     var ko = kouOn(today), ki = ko.cur ? ko.cur[1] : null;
 
     var w = el("a", "moon-widget");
-    w.href = "moons.html";
+    w.href = "https://calendar.yoso.one/";
     w.dataset.size = size;
     var words = ["Tonight's moon", name.k + " " + kanjiNum(n) + "日", name.r + ", night " + n, phaseName(e), Math.round(lit(e) * 100) + "% lit"];
     if (night) words.push(night[0] + " " + night[1]);
